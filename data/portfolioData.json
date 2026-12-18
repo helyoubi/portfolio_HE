@@ -53,6 +53,7 @@
         },
         "certifications": {
             "en": [
+                "Claude Certified Associate – Foundations (Anthropic)",
                 "GitHub Copilot Certification",
                 "Claude Code in Action",
                 "Professional Scrum Master I (PSM1)",
@@ -62,6 +63,7 @@
                 "Connecting Things (IoT - Cisco)"
             ],
             "fr": [
+                "Claude Certified Associate – Foundations (Anthropic)",
                 "Certification GitHub Copilot",
                 "Claude Code in Action",
                 "Scrum Master Professionnel I (PSM1)",
@@ -353,6 +355,13 @@
     "trainings": {
         "en": [
             {
+                "institution": "Anthropic",
+                "title": "Claude Certified Associate – Foundations",
+                "date": "December 06, 2026",
+                "badgeUrl": "https://www.credly.com/badges/cc92aa5a-eb86-4854-b3f6-a64f5e6b58b0",
+                "badgeImg": "https://images.credly.com/size/340x340/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob.png"
+            },
+            {
                 "institution": "Capgemini Institut",
                 "title": "Android, develop mobile applications",
                 "date": "July 04, 2025",
@@ -473,6 +482,13 @@
             }
         ],
         "fr": [
+            {
+                "institution": "Anthropic",
+                "title": "Claude Certified Associate – Foundations",
+                "date": "6 décembre 2026",
+                "badgeUrl": "https://www.credly.com/badges/cc92aa5a-eb86-4854-b3f6-a64f5e6b58b0",
+                "badgeImg": "https://images.credly.com/size/340x340/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob.png"
+            },
             {
                 "institution": "Capgemini Institut",
                 "title": "Android, développer des applications pour mobiles",
