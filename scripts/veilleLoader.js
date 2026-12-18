@@ -10,7 +10,7 @@ export async function initializeVeillePage() {
         initializeThemeToggle();
         initializeHamburgerMenu();
 
-        const response = await fetch('./data/portfolioData.json');
+        const response = await fetch('./data/portfolioData.json', { cache: 'no-cache' });
         portfolioData = await response.json();
 
         const currentLanguage = getCurrentLanguage();

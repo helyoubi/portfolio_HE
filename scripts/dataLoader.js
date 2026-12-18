@@ -1,10 +1,10 @@
 // dataLoader.js
 import { renderHomeHighlights } from './homeHighlights.js';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261218T1555';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261218T1558';
 
 export async function loadPortfolioData() {
     try {
-        const response = await fetch('data/portfolioData.json');
+        const response = await fetch('data/portfolioData.json', { cache: 'no-cache' });
         if (!response.ok) {
             throw new Error('Network response was not ok');
         }

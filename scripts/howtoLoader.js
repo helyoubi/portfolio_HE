@@ -14,7 +14,7 @@ export async function initializeHowToPage() {
         initializeHamburgerMenu();
 
         // Load portfolio data
-        const response = await fetch('./data/portfolioData.json');
+        const response = await fetch('./data/portfolioData.json', { cache: 'no-cache' });
         portfolioData = await response.json();
 
         // Get current language
