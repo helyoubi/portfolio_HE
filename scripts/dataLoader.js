@@ -1,6 +1,6 @@
 // dataLoader.js
 import { renderHomeHighlights } from './homeHighlights.js';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261218T1309';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261218T1320';
 
 export async function loadPortfolioData() {
     try {
@@ -213,7 +213,7 @@ export async function initializePortfolio(language) {
             <div class="skills-container">
                 <div class="skill-card">
                     <a href="https://www.credly.com/badges/cc92aa5a-eb86-4854-b3f6-a64f5e6b58b0" target="_blank" rel="noopener noreferrer" aria-label="${language === 'fr' ? 'Voir le badge Claude Certified Associate sur Credly' : 'View the Claude Certified Associate badge on Credly'}">
-                        <img src="https://images.credly.com/size/340x340/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob.png" alt="Claude Certified Associate – Foundations" loading="lazy" decoding="async" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/linkedin_thumb_blob';">
+                        <img src="https://images.credly.com/size/340x340/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob.png" alt="Claude Certified Associate – Foundations" loading="lazy" decoding="async" style="width:176px;height:auto;display:block;margin:-38px auto -22px;" onerror="this.onerror=null;this.src='https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/linkedin_thumb_blob';">
                     </a>
                     <h3>Claude Certified Associate – Foundations</h3>
                     <p>${language === 'fr' ? 'Certifié par Anthropic (décembre 2026).' : 'Certified by Anthropic (December 2026).'}</p>
