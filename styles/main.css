@@ -778,18 +778,10 @@ body.career-lightbox-open {
 }
 
 /* Skills Section */
-.skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    justify-content: center;
-    margin-bottom: 2rem;
-    /* Add space between sections */
-}
+.cert-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (min-width: 1024px) { .cert-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 .skill-card {
-    flex: 1 1 calc(33.333% - 1rem);
-    /* Make skill-card smaller */
     background: var(--card-bg);
     padding: 1.5rem 1rem;
     border: 1px solid var(--border-color);
@@ -806,8 +798,8 @@ body.career-lightbox-open {
 }
 
 .skill-card h3 {
-    font-size: 1.2rem;
-    /* Adjust font size to fit smaller card */
+    font-size: 1.05rem;
+    line-height: 1.35;
     margin-bottom: 0.5rem;
 }
 
@@ -1307,6 +1299,7 @@ body.career-lightbox-open {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    min-height: 44px;
     padding: 0.65rem 1.1rem;
     background: var(--card-bg);
     border: 1px solid var(--border-color);
@@ -2003,7 +1996,6 @@ body {
 /* Responsive Design */
 @media (max-width: 768px) {
 
-    .skill-card,
     .project-card {
         flex: 1 1 calc(100% - 1rem);
     }
@@ -2780,7 +2772,6 @@ body {
 .quick-nav__mark { display: none; width: 36px; height: 36px; flex-shrink: 0; color: var(--text-color, inherit); }
 .quick-nav__links { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-left: -56px; }
 .quick-nav__links a, .quick-nav__links a:first-child { display: inline-flex; justify-content: center; margin: 0; padding: 0 16px; border-radius: 8px; font-size: .9rem; transition: background 150ms ease-out, color 150ms ease-out; }
-.quick-nav__links a.quick-nav__experience { display: none; }
 .quick-nav a:hover { text-decoration: none; }
 .quick-nav__links a:hover, .quick-nav__links a[aria-current="page"] { background: var(--primary-light, transparent); color: var(--career-accent, inherit); }
 .quick-nav__links .quick-nav__contact { background: var(--hero-action, var(--primary-color)); color: var(--hero-action-text, var(--text-color)); }
@@ -2806,8 +2797,7 @@ main section[id], .project-card { scroll-margin-top: 140px; }
     main section[id], .project-card { scroll-margin-top: 108px; }
 }
 @media (min-width: 1024px) {
-    .quick-nav__links a.quick-nav__experience { display: inline-flex; }
-    .quick-nav__links { gap: 12px; }
+    .quick-nav__links { gap: 4px; }
 }
 
 /* Current role: the first thing a recruiter checks after the name. */
@@ -2852,4 +2842,48 @@ main section[id], .project-card { scroll-margin-top: 140px; }
     .career-postcard { grid-area: card; align-self: center; }
     .career-highlight__quote { grid-area: quote; }
     .career-highlight__actions { grid-area: actions; }
+}
+
+/* Top bar: one compact row on phones, every destination in view on desktop. */
+.quick-nav__links a.quick-nav__desktop, .quick-nav__more { display: none; }
+.quick-nav__links a[aria-current] { background: var(--primary-light, transparent); color: var(--career-accent, inherit); }
+.quick-nav__links a.quick-nav__contact[aria-current] { background: var(--hero-action, var(--primary-color)); color: var(--hero-action-text, var(--text-color)); }
+.quick-nav__more { position: relative; }
+.quick-nav__more > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: .9rem; font-weight: 600; cursor: pointer; list-style: none; transition: background 150ms ease-out; }
+.quick-nav__more > summary::-webkit-details-marker { display: none; }
+.quick-nav__more > summary::after { content: ''; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.quick-nav__more > summary:hover, .quick-nav__more[open] > summary, .quick-nav__more > summary.is-current { background: var(--primary-light, transparent); color: var(--career-accent, inherit); }
+.quick-nav__more > summary:focus-visible { outline: 2px solid var(--career-accent, currentColor); outline-offset: 2px; }
+.quick-nav__panel { position: absolute; top: calc(100% + 8px); right: 0; min-width: 180px; padding: 8px; display: grid; gap: 4px; background: var(--card-bg, var(--bg-color)); border: 1px solid var(--border-color, currentColor); border-radius: 12px; box-shadow: var(--shadow-lg, none); }
+.quick-nav__links .quick-nav__panel a { justify-content: flex-start; }
+@media (max-width: 767px) {
+    .quick-nav { inset-inline: 8px; min-height: 68px; padding: 12px 60px 12px 60px; display: flex; align-items: center; }
+    .hamburger-menu { left: 16px; }
+    .top-right-buttons { right: 16px; }
+    .quick-nav a.quick-nav__brand, .quick-nav__links a.quick-nav__projects { display: none; }
+    .quick-nav__links { flex: 1; margin: 0; justify-content: space-between; gap: 2px; }
+    .quick-nav__links a, .quick-nav__links a:first-child { min-width: 44px; padding-inline: 8px; font-size: .85rem; }
+    .quick-nav__links .quick-nav__contact { padding-inline: 10px; }
+    /* The theme switch lives next to the open menu, leaving room for the links. */
+    .top-right-buttons { flex-direction: row-reverse; }
+    .nav-menu:not(.active) ~ .top-right-buttons .theme-toggle { display: none; }
+    body:has(.nav-menu.active) .quick-nav__links { visibility: hidden; }
+    .recruiter-hero, .project-page, .page-hero { padding-top: 104px; }
+    .recruiter-hero::before { inset-block-start: 80px; }
+    main section[id], .project-card { scroll-margin-top: 96px; }
+    /* Contact is already in the bar above, so the hero keeps three actions in two rows. */
+    .recruiter-hero .hero-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .recruiter-hero .hero-cta .cta-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding-inline: 12px; }
+    .recruiter-hero .hero-resume { grid-column: 1 / -1; }
+    .recruiter-hero .hero-cta .hero-contact { display: none; }
+    .skill-card { padding: 16px 12px; }
+}
+@media (max-width: 359px) {
+    .quick-nav__links a.quick-nav__experience { display: none; }
+}
+@media (min-width: 1024px) {
+    .hamburger-menu, .nav-menu { display: none !important; }
+    .quick-nav { padding-left: 16px; }
+    .quick-nav__links a.quick-nav__desktop { display: inline-flex; }
+    .quick-nav__more { display: block; }
 }

@@ -2,6 +2,7 @@
 
 import fs from 'fs';
 import { renderExperience, renderHomeHighlights, renderSkills } from './scripts/homeHighlights.js';
+import { renderQuickNav } from './scripts/hamburgerMenu.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -26,8 +27,8 @@ const homePreview = `<!-- portfolio-preview:start -->
                 <p>${escapeHtml(profile.bio.fr)}</p>
                 <p>${escapeHtml(profile.location)}</p>
                 <div class="hero-cta">
-                    <a class="cta-btn cta-secondary" href="projects.html">Voir mes projets</a>
                     <a class="cta-btn cta-primary hero-resume" href="${escapeHtml(profile.resume)}" target="_blank" rel="noopener noreferrer">Consulter le CV (PDF, français)</a>
+                    <a class="cta-btn cta-secondary" href="projects.html">Voir mes projets</a>
                     <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
@@ -55,6 +56,8 @@ const filesToUpdate = [
     'scripts/main.js',
     'scripts/dataLoader.js',
     'scripts/pageLoader.js',
+    'scripts/howtoLoader.js',
+    'scripts/veilleLoader.js',
     'sw.js'
 ];
 
@@ -68,6 +71,10 @@ filesToUpdate.forEach(file => {
             content = content.replace(/<!-- portfolio-preview:start -->[\s\S]*?<!-- portfolio-preview:end -->|<!-- Sections will be loaded dynamically -->/, homePreview);
         }
         
+        if (file.endsWith('.html')) {
+            content = content.replace(/(<nav class="quick-nav"[^>]*>)[\s\S]*?<\/nav>/, (_, open) => `${open}${renderQuickNav('fr', file)}\n    </nav>`);
+        }
+
         // Update version parameters in all occurrences
         content = content.replace(/\?v=[\w\d]+/g, `?v=${newVersion}`);
         

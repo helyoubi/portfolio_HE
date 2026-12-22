@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1841';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1841';
+import { renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1852';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1852';
 
 export async function loadPortfolioData() {
     try {
@@ -193,13 +193,13 @@ export async function initializePortfolio(language) {
                 <p>${personalInfo.bio[language]}</p>
                 <p class="hero-location">${personalInfo.location}</p>
                 <div class="hero-cta">
-                    <a class="cta-btn cta-secondary" href="projects.html">${language === 'fr' ? 'Voir mes projets' : 'View my projects'}</a>
                     <a class="cta-btn cta-primary hero-resume" href="${personalInfo.resume}" target="_blank" rel="noopener noreferrer">${language === 'fr' ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}</a>
+                    <a class="cta-btn cta-secondary" href="projects.html">${language === 'fr' ? 'Voir mes projets' : 'View my projects'}</a>
                     <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <span>LinkedIn</span>
                     </a>
-                    <a class="cta-btn cta-secondary" href="#contact">
+                    <a class="cta-btn cta-secondary hero-contact" href="#contact">
                         <i class="fas fa-envelope" aria-hidden="true"></i>
                         <span>${language === 'fr' ? 'Me contacter' : 'Contact me'}</span>
                     </a>
@@ -217,7 +217,7 @@ export async function initializePortfolio(language) {
 
         <section id="certifications" class="section visible">
             <h2 class="section-title">${language === 'fr' ? 'Certifications' : 'Certifications'}</h2>
-            <div class="skills-container">
+            <div class="cert-grid">
                 <div class="skill-card">
                     <a href="https://www.credly.com/badges/cc92aa5a-eb86-4854-b3f6-a64f5e6b58b0" target="_blank" rel="noopener noreferrer" aria-label="${language === 'fr' ? 'Voir le badge Claude Certified Associate sur Credly' : 'View the Claude Certified Associate badge on Credly'}">
                         <img src="https://images.credly.com/size/340x340/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" alt="Claude Certified Associate – Foundations" loading="lazy" decoding="async" width="100" height="100" style="width:100px;height:100px;object-fit:contain;display:block;margin:0 auto 1rem;">
@@ -269,6 +269,10 @@ export async function initializePortfolio(language) {
         <section id="contact" class="contact">
             <h2 class="section-title">${language === 'fr' ? 'Contactez-moi' : 'Get in Touch'}</h2>
             <div class="contact-channels">
+                <a class="contact-channel" href="mailto:${personalInfo.email}">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>${personalInfo.email}</span>
+                </a>
                 <a class="contact-channel" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-linkedin" aria-hidden="true"></i>
                     <span>LinkedIn</span>

@@ -9,9 +9,10 @@
             "en": "Senior Java Software Engineer & Tech Lead"
         },
         "location": "Nantes, France",
+        "email": "hamzaelyoubi1993@gmail.com",
         "bio": {
-            "fr": "Plus de 9 ans en développement logiciel depuis octobre 2016, avec un rôle de Tech Lead depuis octobre 2022. Chez Capgemini, j’accompagne 6 développeurs tout en concevant et développant des applications Java, Spring Boot et Quarkus, avec Kafka, Kubernetes et Angular selon les missions. Je privilégie une architecture maintenable, la qualité du code et des livraisons fiables.",
-            "en": "Over 9 years in software development since October 2016, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
+            "fr": "Plus de 10 ans en développement logiciel depuis octobre 2016, avec un rôle de Tech Lead depuis octobre 2022. Chez Capgemini, j’accompagne 6 développeurs tout en concevant et développant des applications Java, Spring Boot et Quarkus, avec Kafka, Kubernetes et Angular selon les missions. Je privilégie une architecture maintenable, la qualité du code et des livraisons fiables.",
+            "en": "Over 10 years in software development since October 2016, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
         "resume": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20260926",
         "profileImage": "assets/images/profile.jpg",
@@ -1512,7 +1513,7 @@
         "fr": {
             "stats": [
                 {
-                    "value": "9+",
+                    "value": "10+",
                     "label": "ans de développement logiciel"
                 },
                 {
@@ -1550,7 +1551,7 @@
         "en": {
             "stats": [
                 {
-                    "value": "9+",
+                    "value": "10+",
                     "label": "years in software development"
                 },
                 {

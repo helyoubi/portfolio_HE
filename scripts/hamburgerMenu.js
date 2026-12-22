@@ -1,4 +1,63 @@
 // hamburgerMenu.js - Version ultra-simple
+
+// Single source for the top bar: the live pages and the static HTML both use it.
+export function renderQuickNav(language, page) {
+    const fr = language === 'fr';
+    const home = page === 'index.html' ? '' : 'index.html';
+    const current = href => (href === page ? ' aria-current="page"' : '');
+    const more = [
+        ['trainings.html', fr ? 'Formations' : 'Courses'],
+        ['howto.html', fr ? 'Pratiques IA' : 'AI practices'],
+        ['veille.html', fr ? 'Veille tech' : 'Tech Watch']
+    ];
+    return `
+            <a class="quick-nav__brand" href="index.html"><svg class="quick-nav__mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><use href="assets/icons/signature.svg#signature"></use></svg><span>Hamza Elyoubi</span></a>
+            <div class="quick-nav__links">
+                <a class="quick-nav__experience" href="${home}#experience">${fr ? 'Expérience' : 'Experience'}</a>
+                <a class="quick-nav__desktop" href="${home}#skills">${fr ? 'Compétences' : 'Skills'}</a>
+                <a class="quick-nav__projects" href="projects.html"${current('projects.html')}>${fr ? 'Projets' : 'Projects'}</a>
+                <a class="quick-nav__desktop" href="ai.html"${current('ai.html')}>${fr ? 'Expertise IA' : 'AI Expertise'}</a>
+                <details class="quick-nav__more quick-nav__desktop">
+                    <summary${more.some(([href]) => href === page) ? ' class="is-current"' : ''}>${fr ? 'Plus' : 'More'}</summary>
+                    <div class="quick-nav__panel">${more.map(([href, label]) => `<a href="${href}"${current(href)}>${label}</a>`).join('')}</div>
+                </details>
+                <a class="quick-nav__resume" href="assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf" target="_blank" rel="noopener noreferrer" aria-label="${fr ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}">CV</a>
+                <a class="quick-nav__contact" href="${home}#contact">Contact</a>
+            </div>`;
+}
+
+// Highlight the homepage section being read. Links are re-rendered on language change.
+function initializeQuickNav() {
+    let pending = false;
+    const updateCurrentSection = () => {
+        pending = false;
+        const line = window.innerHeight * 0.35;
+        let active = null;
+        document.querySelectorAll('main section[id]').forEach(section => {
+            if (section.getBoundingClientRect().top <= line) active = section.id;
+        });
+        document.querySelectorAll('.quick-nav__links a[href^="#"]').forEach(link => {
+            if (link.getAttribute('href') === `#${active}`) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+        });
+    };
+    window.addEventListener('scroll', () => {
+        if (pending) return;
+        pending = true;
+        window.requestAnimationFrame(updateCurrentSection);
+    }, { passive: true });
+
+    document.addEventListener('click', event => {
+        const more = document.querySelector('.quick-nav__more[open]');
+        if (more && !more.contains(event.target)) more.open = false;
+    });
+    document.addEventListener('keydown', event => {
+        const more = document.querySelector('.quick-nav__more[open]');
+        if (event.key !== 'Escape' || !more) return;
+        more.open = false;
+        more.querySelector('summary').focus();
+    });
+}
 export function initializeHamburgerMenu() {
     console.log('Initializing simple hamburger menu...');
     
@@ -13,6 +72,7 @@ export function initializeHamburgerMenu() {
     if (hamburgerMenu.dataset.initialized) return;
     hamburgerMenu.dataset.initialized = 'true';
     navMenu.inert = true;
+    initializeQuickNav();
 
     // Nettoyer l'état au chargement (au cas où il resterait des classes active)
     hamburgerMenu.classList.remove('active');
@@ -40,6 +100,11 @@ export function initializeHamburgerMenu() {
         document.body.style.overflow = '';
     }
 
+    // Le hamburger disparaît sur grand écran : ne pas laisser le scroll bloqué
+    window.matchMedia?.('(min-width: 1024px)').addEventListener('change', event => {
+        if (event.matches && navMenu.classList.contains('active')) closeMenuAction();
+    });
+
     // Événements - le hamburger ouvre ET ferme le menu
     hamburgerMenu.addEventListener('click', () => {
         if (navMenu.classList.contains('active')) {
@@ -61,7 +126,7 @@ export function initializeHamburgerMenu() {
     // Fermer avec Escape
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Tab' && navMenu.classList.contains('active')) {
-            const controls = [hamburgerMenu, ...navMenu.querySelectorAll('a, button')].filter(element => element.getClientRects().length);
+            const controls = [hamburgerMenu, ...navMenu.querySelectorAll('a, button'), ...document.querySelectorAll('.top-right-buttons button')].filter(element => element.getClientRects().length);
             if (e.shiftKey && document.activeElement === controls[0]) { e.preventDefault(); controls.at(-1).focus(); }
             else if (!e.shiftKey && document.activeElement === controls.at(-1)) { e.preventDefault(); controls[0].focus(); }
         }
@@ -124,14 +189,7 @@ export function updateNavigationLanguage(language) {
     const quickLinks = document.querySelector('.quick-nav');
     if (quickLinks) {
         quickLinks.setAttribute('aria-label', language === 'fr' ? 'Accès rapide' : 'Quick navigation');
-        quickLinks.innerHTML = `
-            <a class="quick-nav__brand" href="index.html"><svg class="quick-nav__mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><use href="assets/icons/signature.svg#signature"></use></svg><span>Hamza Elyoubi</span></a>
-            <div class="quick-nav__links">
-                <a class="quick-nav__experience" href="index.html#experience">${language === 'fr' ? 'Expérience' : 'Experience'}</a>
-                <a href="projects.html"${page === 'projects.html' ? ' aria-current="page"' : ''}>${language === 'fr' ? 'Projets' : 'Projects'}</a>
-                <a href="assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf" target="_blank" rel="noopener noreferrer" aria-label="${language === 'fr' ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}">${language === 'fr' ? 'CV' : 'Résumé'}</a>
-                <a class="quick-nav__contact" href="index.html#contact">Contact</a>
-            </div>`;
+        quickLinks.innerHTML = renderQuickNav(language, page);
     }
     const theme = document.getElementById('themeToggle');
     if (theme) theme.setAttribute('aria-label', language === 'fr'

@@ -9,7 +9,8 @@
 | Menu hamburger mobile | `scripts/hamburgerMenu.js` |
 | Smooth scroll & scroll-to-top | `scripts/main.js` |
 | Traduction du menu | `hamburgerMenu.js → updateNavigationLanguage()` |
-| Markup nav | `index.html` (et autres pages) |
+| Barre du haut (toutes pages) | `hamburgerMenu.js → renderQuickNav()`, recopiée dans les HTML par `npm run update-cache` |
+| Markup menu hamburger | `index.html` (et autres pages), affiché sous 1024px |
 
 ## Règles invariantes
 
@@ -35,7 +36,8 @@
 
 ## Mobile
 
-- Le menu se ferme au resize >768px (sécurité)
+- Le hamburger n'existe que sous 1024px ; le menu se ferme au passage à cette largeur
+- Sous 768px, le bouton thème n'apparaît que menu ouvert
 - Hauteur viewport calculée dynamiquement (`--vh` custom property) pour iOS Safari
 - Tester en mode paysage et portrait
 

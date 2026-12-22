@@ -36,4 +36,17 @@ describe('hamburgerMenu.js', () => {
     button.click();
     expect(button.getAttribute('aria-expanded')).toBe('false');
   });
+
+  test.each(['fr', 'en'])('top bar marks the current page and stays complete (%s)', async language => {
+    const { renderQuickNav } = await import('../scripts/hamburgerMenu.js');
+    document.body.innerHTML = renderQuickNav(language, 'veille.html');
+    expect(document.querySelectorAll('[aria-current="page"]').length).toBe(1);
+    expect(document.querySelector('[aria-current="page"]').getAttribute('href')).toBe('veille.html');
+    expect(document.querySelector('.quick-nav__experience').getAttribute('href')).toBe('index.html#experience');
+    for (const page of ['projects.html', 'ai.html', 'trainings.html', 'howto.html']) {
+      expect(document.querySelector(`a[href="${page}"]`)).not.toBeNull();
+    }
+    document.body.innerHTML = renderQuickNav(language, 'index.html');
+    expect(document.querySelector('.quick-nav__experience').getAttribute('href')).toBe('#experience');
+  });
 });
