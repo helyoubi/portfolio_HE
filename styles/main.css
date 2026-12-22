@@ -409,8 +409,7 @@ body {
 
 /* Career milestone — one editorial reveal built around the physical postcard. */
 .career-highlight {
-    grid-area: milestone;
-    width: min(100%, 480px);
+    width: 100%;
     padding: 1.25rem;
     background: var(--card-bg);
     border: 1px solid var(--career-accent-border);
@@ -448,7 +447,7 @@ body {
     text-transform: uppercase;
 }
 
-.career-highlight h2 {
+.career-highlight h4 {
     margin-bottom: 0.5rem;
     font-size: clamp(1.25rem, 3vw, 1.6rem);
     line-height: 1.2;
@@ -773,85 +772,6 @@ body.career-lightbox-open {
     background: darken(var(--primary-color), 10%);
 }
 
-/* Timeline Section */
-.timeline {
-    position: relative;
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 0 20px;
-}
-
-.timeline::after {
-    content: '';
-    position: absolute;
-    width: 4px;
-    background: var(--primary-color);
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    margin-left: -2px;
-}
-
-.timeline-item {
-    padding: 24px 32px;
-    background: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
-    margin: 20px 0;
-    position: relative;
-    width: 45%;
-    opacity: 1;
-    /* Ensure items are visible */
-    transform: translateY(0);
-    /* Ensure items are visible */
-    transition: var(--transition-normal);
-}
-
-.timeline-item:hover {
-    transform: translateY(-5px) !important;
-    box-shadow: var(--shadow-lg);
-    border-color: var(--border-hover);
-}
-
-.timeline-item.left {
-    left: 0;
-}
-
-.timeline-item.right {
-    left: 55%;
-}
-
-.achievement {
-    margin-bottom: 12px;
-    line-height: 1.6;
-}
-
-.achievement:last-child {
-    margin-bottom: 0;
-}
-
-@media (max-width: 768px) {
-    .timeline::after {
-        left: 10px;
-        /* Move the separator to the left */
-    }
-
-    .timeline-item {
-        width: calc(100% - 40px);
-        /* Adjust width to fit within the container */
-        left: 20px;
-        /* Center the items */
-    }
-
-    .timeline-item.left,
-    .timeline-item.right {
-        left: 20px;
-        /* Center the items */
-    }
-}
-
-/* Center section titles */
 .section-title {
     text-align: center;
     margin-bottom: 2rem;
@@ -889,13 +809,6 @@ body.career-lightbox-open {
     font-size: 1.2rem;
     /* Adjust font size to fit smaller card */
     margin-bottom: 0.5rem;
-}
-
-.skill-icon {
-    font-size: 2.5rem;
-    /* Adjust icon size to fit smaller card */
-    color: var(--career-accent);
-    margin-top: 0.5rem;
 }
 
 /* Generative AI expertise — an evidence-led workflow, not a logo wall. */
@@ -1334,31 +1247,6 @@ body.career-lightbox-open {
     font-size: 1rem;
     margin-bottom: 0.5rem;
     flex-grow: 0;
-}
-
-/* Languages Section */
-.languages-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    justify-content: center;
-}
-
-.language-card {
-    flex: 1 1 calc(50% - 1rem);
-    background: var(--card-bg);
-    padding: 1.5rem;
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    text-align: center;
-    box-shadow: var(--shadow-sm);
-    transition: var(--transition-normal);
-}
-
-.language-card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
-    border-color: var(--border-hover);
 }
 
 /* Education Section */
@@ -2116,7 +2004,6 @@ body {
 @media (max-width: 768px) {
 
     .skill-card,
-    .language-card,
     .project-card {
         flex: 1 1 calc(100% - 1rem);
     }
@@ -2128,8 +2015,7 @@ body {
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
             "intro"
-            "details"
-            "milestone";
+            "details";
         align-items: stretch;
         gap: 2rem;
     }
@@ -2170,22 +2056,6 @@ body {
         width: 100%;
     }
 
-
-    .timeline-item {
-        width: 100%;
-        left: 0 !important;
-    }
-
-    .timeline-item::before {
-        left: 50%;
-        transform: translateX(-50%);
-    }
-
-    .timeline-item.left::before,
-    .timeline-item.right::before {
-        left: 50%;
-        transform: translateX(-50%);
-    }
 
     /* Modal responsive styles */
     .project-modal {
@@ -2748,7 +2618,6 @@ body {
 .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
 .project-actions .view-details-btn { margin: 0; width: auto; min-height: 44px; }
 .project-actions a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; color: var(--career-accent); }
-.expertise-tags { justify-content: center; }
 .form-status { min-height: 1.5em; margin-top: 16px; color: var(--text-color); }
 button:disabled { cursor: wait; opacity: .65; }
 section[id] { scroll-margin-top: 92px; }
@@ -2829,7 +2698,7 @@ section[id] { scroll-margin-top: 92px; }
 .recruiter-hero {
     isolation: isolate;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "intro" "details" "proof" "milestone";
+    grid-template-areas: "intro" "details" "current" "proof";
     padding: 112px 0 40px;
     gap: 24px;
     background: var(--bg-color, #0f1115);
@@ -2878,8 +2747,7 @@ section[id] { scroll-margin-top: 92px; }
     .hero-proof dt { font-size: .95rem; }
 }
 @media (min-width: 1024px) {
-    .recruiter-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); grid-template-areas: "intro milestone" "details milestone" "proof proof"; padding: 128px 32px 48px; column-gap: 48px; }
-    .recruiter-hero .career-highlight { width: 100%; }
+    .recruiter-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); grid-template-areas: "intro current" "details current" "proof proof"; padding: 128px 32px 48px; column-gap: 48px; }
 }
 @media (prefers-reduced-motion: no-preference) {
     .recruiter-hero .hero-content { animation: recruiter-intro 280ms ease-out; }
@@ -2940,4 +2808,48 @@ main section[id], .project-card { scroll-margin-top: 140px; }
 @media (min-width: 1024px) {
     .quick-nav__links a.quick-nav__experience { display: inline-flex; }
     .quick-nav__links { gap: 12px; }
+}
+
+/* Current role: the first thing a recruiter checks after the name. */
+.current-role { grid-area: current; align-self: center; display: flex; flex-direction: column; gap: 12px; padding: 24px; background: var(--card-bg, transparent); border: 1px solid var(--border-color, currentColor); border-radius: 12px; }
+.current-role__label, .current-role__meta { color: var(--text-secondary, inherit); }
+.current-role__label { font-size: .9rem; }
+.current-role h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); line-height: 1.2; letter-spacing: -.02em; }
+.current-role h3 { margin-top: 8px; font-size: 1rem; }
+.current-role a { display: inline-flex; align-items: center; min-height: 44px; width: fit-content; color: var(--career-accent, inherit); font-weight: 600; text-underline-offset: 4px; }
+
+/* Experience: one column, grouped by company, no empty half-screen. */
+.xp { max-width: 880px; margin: 0 auto 48px; display: grid; gap: 24px; }
+.xp-company { padding: 24px 16px; background: var(--card-bg, transparent); border: 1px solid var(--border-color, currentColor); border-radius: 12px; }
+.xp-company__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 20px; }
+.xp-company__header h3 { font-size: 1.4rem; line-height: 1.2; }
+.xp-duration { color: var(--text-secondary, inherit); font-size: .95rem; }
+.xp-roles { list-style: none; margin: 0; padding: 0; display: grid; gap: 32px; }
+.xp-role { position: relative; padding-left: 24px; border-left: 2px solid var(--border-color, currentColor); }
+.xp-role::before { content: ''; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--career-accent, currentColor); }
+.xp-role h4 { font-size: 1.15rem; line-height: 1.35; }
+.xp-achievements { margin: 12px 0 16px; padding-left: 20px; display: grid; gap: 8px; line-height: 1.6; }
+.xp-early > summary { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 12px 16px; border: 1px solid var(--border-color, currentColor); border-radius: 12px; font-weight: 600; cursor: pointer; list-style: none; transition: background 150ms ease-out; }
+.xp-early > summary::-webkit-details-marker { display: none; }
+.xp-early > summary::after { content: '+'; margin-left: auto; color: var(--career-accent, inherit); font-size: 1.4rem; line-height: 1; }
+.xp-early[open] > summary::after { content: '\2212'; }
+.xp-early > summary:hover { background: var(--primary-light, transparent); }
+.xp-early > summary:focus-visible { outline: 2px solid var(--career-accent, currentColor); outline-offset: 2px; }
+.xp-early .xp-company { margin-top: 16px; }
+.xp-company .career-highlight { margin-top: 32px; background: var(--section-bg, transparent); box-shadow: none; }
+
+/* Skills: scannable rows, main stack first and highlighted. */
+.skill-groups { max-width: 880px; margin: 0 auto 32px; }
+.skill-group { display: grid; gap: 12px; padding: 16px 0; border-top: 1px solid var(--border-color, currentColor); }
+.skill-group:first-child { border-top: 0; }
+.skill-group h3 { font-size: 1rem; line-height: 1.5; }
+.project-stack li.is-core { background: var(--career-accent-soft, transparent); border-color: var(--career-accent-border, currentColor); color: var(--career-accent, inherit); font-weight: 600; }
+@media (min-width: 768px) {
+    .xp-company { padding: 32px; }
+    .skill-group { grid-template-columns: 200px minmax(0, 1fr); gap: 24px; }
+    .xp-company .career-highlight { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); grid-template-areas: "card copy" "card quote" "card actions"; column-gap: 24px; }
+    .career-highlight__copy { grid-area: copy; margin-bottom: 0; }
+    .career-postcard { grid-area: card; align-self: center; }
+    .career-highlight__quote { grid-area: quote; }
+    .career-highlight__actions { grid-area: actions; }
 }

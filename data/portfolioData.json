@@ -84,8 +84,17 @@
                     "Technical lead for 6 developers on the MASA SINEMA program, contributing directly to design, development and code reviews.",
                     "Contributed to technical design and client workshops on technology and solution choices for Build projects.",
                     "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube.",
-                    "Conducted GitHub Copilot training and adoption sessions with development teams",
-                    "Stack: Java 21, Quarkus, Kafka, Kubernetes, Jenkins, Argo CD, Rancher, SonarQube"
+                    "Conducted GitHub Copilot training and adoption sessions with development teams"
+                ],
+                "stack": [
+                    "Java 21",
+                    "Quarkus",
+                    "Kafka",
+                    "Kubernetes",
+                    "Jenkins",
+                    "Argo CD",
+                    "Rancher",
+                    "SonarQube"
                 ]
             },
             {
@@ -95,8 +104,14 @@
                 "achievements": [
                     "Architectural decisions, coordination with client architects, and service continuity assurance",
                     "Complete technical design and development of backend/frontend portal redesign (from scratch)",
-                    "Full-stack implementation with modern architecture patterns",
-                    "Stack: Java 17, Spring Boot 3.3, Angular 17, GitLab, Jenkins"
+                    "Full-stack implementation with modern architecture patterns"
+                ],
+                "stack": [
+                    "Java 17",
+                    "Spring Boot 3.3",
+                    "Angular 17",
+                    "GitLab",
+                    "Jenkins"
                 ]
             },
             {
@@ -107,8 +122,14 @@
                     "Technical leadership contributing to the evolution and modernization of mission-critical high-volume applications",
                     "Mentored 5 junior developers through code reviews, technical coaching and shared engineering practices.",
                     "GenAI champion for the department, responsible for adoption of development assistance tools (GitHub Copilot, Codestral)",
-                    "Code reviews, technical specifications, and CI/CD pipeline supervision",
-                    "Stack: Java 8/11, Hibernate, Oracle, Jenkins, GIS"
+                    "Code reviews, technical specifications, and CI/CD pipeline supervision"
+                ],
+                "stack": [
+                    "Java 8/11",
+                    "Hibernate",
+                    "Oracle",
+                    "Jenkins",
+                    "GIS"
                 ]
             },
             {
@@ -117,8 +138,14 @@
                 "duration": "October 2019 - September 2022",
                 "achievements": [
                     "Development and maintenance of business applications for the Agence de Services et de Paiement (ASP).",
-                    "Contributed to technical design, requirements analysis and component reliability.",
-                    "Stack: Java 8/11, Hibernate, Oracle, Jenkins, GIS."
+                    "Contributed to technical design, requirements analysis and component reliability."
+                ],
+                "stack": [
+                    "Java 8/11",
+                    "Hibernate",
+                    "Oracle",
+                    "Jenkins",
+                    "GIS"
                 ]
             },
             {
@@ -127,8 +154,16 @@
                 "duration": "September 2018 - September 2019",
                 "achievements": [
                     "Dynamic interface development for SCOPIOM software using JavaFX",
-                    "Migration of client/server API from EJB3.0 to REST architecture using Jersey",
-                    "Stack: Java 7, EJB 3.0, REST, Jersey, JavaFX, Maven, Git"
+                    "Migration of client/server API from EJB3.0 to REST architecture using Jersey"
+                ],
+                "stack": [
+                    "Java 7",
+                    "EJB 3.0",
+                    "REST",
+                    "Jersey",
+                    "JavaFX",
+                    "Maven",
+                    "Git"
                 ]
             },
             {
@@ -138,7 +173,8 @@
                 "achievements": [
                     "Development of a dynamic JavaEE/PrimeFaces platform for regional sampling data analysis",
                     "Central database management for the Nouvelle-Aquitaine region"
-                ]
+                ],
+                "early": true
             },
             {
                 "company": "BMA Biarritz School",
@@ -147,7 +183,8 @@
                 "achievements": [
                     "Joomla-based triathlon online registration system development",
                     "Online payment integration and real-time ranking system"
-                ]
+                ],
+                "early": true
             },
             {
                 "company": "Alpha Bureau S.A.R.L",
@@ -157,7 +194,8 @@
                     "System maintenance, troubleshooting, and technical support",
                     "Hardware and software installation and configuration",
                     "Data security management and backup procedures"
-                ]
+                ],
+                "early": true
             }
         ],
         "fr": [
@@ -169,8 +207,17 @@
                     "Référent technique de 6 développeurs sur le programme MASA SINEMA, avec contribution directe à la conception, au développement et aux revues de code.",
                     "Participation à la conception technique et aux ateliers client pour les choix de technologies et de solutions sur les projets Build.",
                     "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube.",
-                    "Animation de sessions de présentation et de formation autour de GitHub Copilot auprès des développeurs",
-                    "Stack : Java 21, Quarkus, Kafka, Kubernetes, Jenkins, Argo CD, Rancher, SonarQube"
+                    "Animation de sessions de présentation et de formation autour de GitHub Copilot auprès des développeurs"
+                ],
+                "stack": [
+                    "Java 21",
+                    "Quarkus",
+                    "Kafka",
+                    "Kubernetes",
+                    "Jenkins",
+                    "Argo CD",
+                    "Rancher",
+                    "SonarQube"
                 ]
             },
             {
@@ -180,8 +227,14 @@
                 "achievements": [
                     "Prise de décisions d'architecture, coordination avec les architectes client et garantie de la continuité de service",
                     "Conception technique et développement de bout en bout de la refonte du portail de connexion backend/frontend",
-                    "Implémentation full-stack avec des patterns d'architecture modernes",
-                    "Stack : Java 17, Spring Boot 3.3, Angular 17, GitLab, Jenkins"
+                    "Implémentation full-stack avec des patterns d'architecture modernes"
+                ],
+                "stack": [
+                    "Java 17",
+                    "Spring Boot 3.3",
+                    "Angular 17",
+                    "GitLab",
+                    "Jenkins"
                 ]
             },
             {
@@ -192,8 +245,14 @@
                     "Contribution à l'évolution et à la modernisation d'applications critiques à forte volumétrie dans un environnement à fortes contraintes métier",
                     "Accompagnement et montée en compétences de 5 développeurs juniors, revues de code et partage des bonnes pratiques.",
                     "Référent GenAI du pôle, responsable de l'adoption des outils d'assistance au développement (GitHub Copilot, Codestral)",
-                    "Réalisation de revues de code, rédaction des spécifications techniques et supervision des pipelines CI/CD",
-                    "Stack : Java 8/11, Hibernate, Oracle, Jenkins, SIG"
+                    "Réalisation de revues de code, rédaction des spécifications techniques et supervision des pipelines CI/CD"
+                ],
+                "stack": [
+                    "Java 8/11",
+                    "Hibernate",
+                    "Oracle",
+                    "Jenkins",
+                    "SIG"
                 ]
             },
             {
@@ -202,8 +261,14 @@
                 "duration": "Octobre 2019 - Septembre 2022",
                 "achievements": [
                     "Développement et maintenance d’applications métier pour l’Agence de Services et de Paiement (ASP).",
-                    "Participation à la conception technique, à l’analyse des besoins et à la fiabilisation des composants.",
-                    "Stack : Java 8/11, Hibernate, Oracle, Jenkins, SIG."
+                    "Participation à la conception technique, à l’analyse des besoins et à la fiabilisation des composants."
+                ],
+                "stack": [
+                    "Java 8/11",
+                    "Hibernate",
+                    "Oracle",
+                    "Jenkins",
+                    "SIG"
                 ]
             },
             {
@@ -212,8 +277,16 @@
                 "duration": "Septembre 2018 - Septembre 2019",
                 "achievements": [
                     "Développement d'interfaces dynamiques pour le logiciel SCOPIOM en JavaFX",
-                    "Migration de l'API client/serveur d'EJB3.0 vers une architecture REST avec Jersey",
-                    "Stack : Java 7, EJB 3.0, REST, Jersey, JavaFX, Maven, Git"
+                    "Migration de l'API client/serveur d'EJB3.0 vers une architecture REST avec Jersey"
+                ],
+                "stack": [
+                    "Java 7",
+                    "EJB 3.0",
+                    "REST",
+                    "Jersey",
+                    "JavaFX",
+                    "Maven",
+                    "Git"
                 ]
             },
             {
@@ -223,7 +296,8 @@
                 "achievements": [
                     "Développement d'une plateforme dynamique en JavaEE/PrimeFaces pour l'analyse des données de prélèvements en Nouvelle-Aquitaine",
                     "Gestion d'une base de données centrale pour la région"
-                ]
+                ],
+                "early": true
             },
             {
                 "company": "BMA Biarritz School",
@@ -232,7 +306,8 @@
                 "achievements": [
                     "Développement d'un système d'inscription en ligne au triathlon basé sur Joomla",
                     "Intégration du paiement en ligne et système de classement en temps réel"
-                ]
+                ],
+                "early": true
             },
             {
                 "company": "Alpha Bureau S.A.R.L",
@@ -242,7 +317,8 @@
                     "Maintenance et dépannage des systèmes informatiques",
                     "Installation et configuration de matériels et logiciels",
                     "Gestion de la sécurité des données et des sauvegardes"
-                ]
+                ],
+                "early": true
             }
         ]
     },
@@ -611,55 +687,92 @@
         ]
     },
     "technicalExpertise": {
-        "languages": [
+        "core": [
             "Java 21",
-            "JavaScript",
-            "TypeScript",
-            "SQL",
-            "PL/SQL",
-            "HTML/CSS"
-        ],
-        "frameworks": [
             "Spring Boot",
-            "Spring",
             "Quarkus",
-            "Hibernate",
-            "Angular 17–20",
-            "Java EE",
-            "PrimeFaces",
-            "Jersey",
-            "JavaFX"
-        ],
-        "tools": [
-            "Git",
-            "Maven",
-            "GitLab",
-            "Jenkins",
-            "SonarQube",
-            "Jira",
-            "Confluence",
-            "IntelliJ",
-            "Eclipse",
-            "Docker",
+            "Kafka",
             "Kubernetes",
-            "Argo CD",
-            "Rancher"
+            "Angular 17–20"
         ],
-        "databases": [
-            "PostgreSQL",
-            "Oracle",
-            "SQL"
-        ],
-        "messaging": [
-            "Kafka"
-        ],
-        "architectures": [
-            "Microservices",
-            "Event-Driven Architecture",
-            "REST APIs",
-            "SOAP",
-            "Clean Architecture",
-            "DDD"
+        "groups": [
+            {
+                "label": {
+                    "en": "Backend",
+                    "fr": "Backend"
+                },
+                "items": [
+                    "Java 21",
+                    "Spring Boot",
+                    "Quarkus",
+                    "Spring",
+                    "Hibernate",
+                    "Java EE",
+                    "Jersey"
+                ]
+            },
+            {
+                "label": {
+                    "en": "Frontend",
+                    "fr": "Frontend"
+                },
+                "items": [
+                    "Angular 17–20",
+                    "TypeScript",
+                    "JavaScript",
+                    "HTML/CSS",
+                    "PrimeFaces",
+                    "JavaFX"
+                ]
+            },
+            {
+                "label": {
+                    "en": "Data and messaging",
+                    "fr": "Données et messagerie"
+                },
+                "items": [
+                    "PostgreSQL",
+                    "Oracle",
+                    "SQL",
+                    "PL/SQL",
+                    "Kafka"
+                ]
+            },
+            {
+                "label": {
+                    "en": "DevOps and tools",
+                    "fr": "DevOps et outils"
+                },
+                "items": [
+                    "Kubernetes",
+                    "Docker",
+                    "Jenkins",
+                    "Argo CD",
+                    "Rancher",
+                    "GitLab",
+                    "SonarQube",
+                    "Git",
+                    "Maven",
+                    "Jira",
+                    "Confluence",
+                    "IntelliJ",
+                    "Eclipse"
+                ]
+            },
+            {
+                "label": {
+                    "en": "Architecture",
+                    "fr": "Architecture"
+                },
+                "items": [
+                    "Microservices",
+                    "Event-Driven Architecture",
+                    "REST APIs",
+                    "SOAP",
+                    "Clean Architecture",
+                    "DDD"
+                ]
+            }
         ],
         "methodologies": [
             "Agile Scrum",
@@ -1424,7 +1537,15 @@
                     "title": "Jebna",
                     "detail": "Fil communautaire, recherche par ville et catégorie, votes et commentaires. Interfaces en français et en arabe."
                 }
-            ]
+            ],
+            "currentRole": "Poste actuel",
+            "coreStack": "Stack principale",
+            "viewExperience": "Voir mon expérience",
+            "experienceTitle": "Expérience professionnelle",
+            "earlyExperience": "Début de parcours, 2011 à 2018",
+            "skillsTitle": "Compétences",
+            "softSkills": "Leadership",
+            "languages": "Langues"
         },
         "en": {
             "stats": [
@@ -1454,7 +1575,15 @@
                     "title": "Jebna",
                     "detail": "Community feed, city and category filters, voting and comments. French and Arabic interfaces."
                 }
-            ]
+            ],
+            "currentRole": "Current role",
+            "coreStack": "Core stack",
+            "viewExperience": "View my experience",
+            "experienceTitle": "Professional experience",
+            "earlyExperience": "Early career, 2011 to 2018",
+            "skillsTitle": "Skills",
+            "softSkills": "Leadership",
+            "languages": "Languages"
         }
     }
 }

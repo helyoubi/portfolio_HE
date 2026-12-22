@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'fs';
-import { renderHomeHighlights } from './scripts/homeHighlights.js';
+import { renderExperience, renderHomeHighlights, renderSkills } from './scripts/homeHighlights.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -31,8 +31,11 @@ const homePreview = `<!-- portfolio-preview:start -->
                     <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
+            ${highlights.currentRole}
             ${highlights.stats}
         </section>
+        ${renderExperience(data, 'fr')}
+        ${renderSkills(data, 'fr')}
         ${highlights.projects}
         <!-- portfolio-preview:end -->`.replace(/^[ \t]+$/gm, '');
 
@@ -51,6 +54,7 @@ const filesToUpdate = [
     'veille.html',
     'scripts/main.js',
     'scripts/dataLoader.js',
+    'scripts/pageLoader.js',
     'sw.js'
 ];
 

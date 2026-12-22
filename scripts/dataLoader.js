@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderHomeHighlights } from './homeHighlights.js';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261218T1558';
+import { renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1841';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1841';
 
 export async function loadPortfolioData() {
     try {
@@ -31,11 +31,8 @@ export async function initializePortfolio(language) {
 
     const personalInfo = data.personalInfo;
     const highlights = document.body.dataset.page === "ai-expertise" ? null : renderHomeHighlights(data, language);
-    const experience = data.experience[language];
     const education = data.education[language];
     const aiExpertise = data.aiExpertise[language];
-    const spokenLanguages = data.languages[language];
-    const softSkills = data.softSkills[language];
     const careerHighlight = personalInfo.careerHighlight;
     const careerHighlightContent = careerHighlight?.[language];
     const renderAiTools = (tools) => tools.map(tool => `
@@ -132,39 +129,12 @@ export async function initializePortfolio(language) {
 
     ` : "";
 
-    // Main Content
-    document.getElementById('main-content').innerHTML = isAiPage ? aiContent : `
-        <section id="home" class="hero recruiter-hero">
-            <div class="hero-content">
-                <a href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Hamza Elyoubi">
-                    <img src="${personalInfo.profileImage}" alt="${personalInfo.name[language]}" class="profile-img" width="200" height="200" fetchpriority="high">
-                </a>
-                <h1><span>${personalInfo.name[language]}</span></h1>
-                <p class="hero-role">${personalInfo.title[language]}</p>
-            </div>
-            <div class="hero-details">
-                ${personalInfo.titleNote ? `<p class="title-note" style="font-size:0.95em;opacity:0.8;margin-bottom:1rem;">${personalInfo.titleNote[language]}</p>` : ''}
-                <p>${personalInfo.bio[language]}</p>
-                <p class="hero-location">${personalInfo.location}</p>
-                <div class="hero-cta">
-                    <a class="cta-btn cta-secondary" href="projects.html">${language === 'fr' ? 'Voir mes projets' : 'View my projects'}</a>
-                    <a class="cta-btn cta-primary hero-resume" href="${personalInfo.resume}" target="_blank" rel="noopener noreferrer">${language === 'fr' ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}</a>
-                    <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
-                        <i class="fab fa-linkedin" aria-hidden="true"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a class="cta-btn cta-secondary" href="#contact">
-                        <i class="fas fa-envelope" aria-hidden="true"></i>
-                        <span>${language === 'fr' ? 'Me contacter' : 'Contact me'}</span>
-                    </a>
-                </div>
-            </div>
-            ${highlights.stats}
-            ${careerHighlight && careerHighlightContent ? `
+    const hasMilestone = Boolean(careerHighlight && careerHighlightContent);
+    const milestone = hasMilestone ? `
                 <aside class="career-highlight" aria-labelledby="career-highlight-title">
                     <div class="career-highlight__copy">
                         <span class="career-highlight__eyebrow">${careerHighlightContent.eyebrow}</span>
-                        <h2 id="career-highlight-title">${careerHighlightContent.title}</h2>
+                        <h4 id="career-highlight-title">${careerHighlightContent.title}</h4>
                         <p>${careerHighlightContent.summary}</p>
                     </div>
                     <button id="career-postcard" class="career-postcard" type="button" aria-pressed="false" aria-label="${careerHighlightContent.revealLabel}">
@@ -192,6 +162,9 @@ export async function initializePortfolio(language) {
                         </button>
                     </div>
                 </aside>
+    ` : '';
+    // Kept outside the experience block so the dialog is never clipped by it.
+    const milestoneDialog = hasMilestone ? `
                 <div id="career-lightbox" class="career-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="career-lightbox-title" style="display: none;">
                         <div class="career-lightbox__content">
                             <div class="career-lightbox__header">
@@ -203,8 +176,42 @@ export async function initializePortfolio(language) {
                             <img class="career-lightbox__image" src="${careerHighlight.images.front}" alt="${careerHighlightContent.frontAlt}" width="1200" height="828" decoding="async">
                         </div>
                 </div>
-            ` : ''}
+    ` : '';
+
+    // Main Content
+    document.getElementById('main-content').innerHTML = isAiPage ? aiContent : `
+        <section id="home" class="hero recruiter-hero">
+            <div class="hero-content">
+                <a href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Hamza Elyoubi">
+                    <img src="${personalInfo.profileImage}" alt="${personalInfo.name[language]}" class="profile-img" width="200" height="200" fetchpriority="high">
+                </a>
+                <h1><span>${personalInfo.name[language]}</span></h1>
+                <p class="hero-role">${personalInfo.title[language]}</p>
+            </div>
+            <div class="hero-details">
+                ${personalInfo.titleNote ? `<p class="title-note" style="font-size:0.95em;opacity:0.8;margin-bottom:1rem;">${personalInfo.titleNote[language]}</p>` : ''}
+                <p>${personalInfo.bio[language]}</p>
+                <p class="hero-location">${personalInfo.location}</p>
+                <div class="hero-cta">
+                    <a class="cta-btn cta-secondary" href="projects.html">${language === 'fr' ? 'Voir mes projets' : 'View my projects'}</a>
+                    <a class="cta-btn cta-primary hero-resume" href="${personalInfo.resume}" target="_blank" rel="noopener noreferrer">${language === 'fr' ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}</a>
+                    <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a class="cta-btn cta-secondary" href="#contact">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <span>${language === 'fr' ? 'Me contacter' : 'Contact me'}</span>
+                    </a>
+                </div>
+            </div>
+            ${highlights.currentRole}
+            ${highlights.stats}
         </section>
+
+        ${renderExperience(data, language, milestone)}
+
+        ${renderSkills(data, language)}
 
         ${highlights.projects}
 
@@ -219,36 +226,20 @@ export async function initializePortfolio(language) {
                     <p>${language === 'fr' ? 'Certifié par Anthropic (décembre 2026).' : 'Certified by Anthropic (December 2026).'}</p>
                 </div>
                 <div class="skill-card">
-                    <img src="assets/icons/github-copilot.png" alt="GitHub Copilot Certification" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/githubcopilot_icon.png';">
+                    <img src="assets/icons/github-copilot.png" alt="GitHub Copilot Certification" width="100" height="100" loading="lazy" decoding="async" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/githubcopilot_icon.png';">
                     <h3>${language === 'fr' ? 'Certification GitHub Copilot' : 'GitHub Copilot Certification'}</h3>
                     <p>${language === 'fr' ? 'Certifié par le programme de certification GitHub Copilot.' : 'Certified by GitHub Copilot Certification Program.'}</p>
                 </div>
                 <div class="skill-card">
-                    <img src="assets/icons/l1_sofo.png" alt="SE L1 Certification" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/placeholder.png';">
+                    <img src="assets/icons/l1_sofo.png" alt="SE L1 Certification" width="100" height="100" loading="lazy" decoding="async" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/placeholder.png';">
                     <h3>${language === 'fr' ? 'SE L1' : 'SE L1'}</h3>
                     <p>${language === 'fr' ? 'Certifié Ingénierie Logicielle Niveau 1.' : 'Software Engineering Level 1 Certified.'}</p>
                 </div>
                 <div class="skill-card">
-                    <img src="assets/icons/psm1.png" alt="PSM I Certification" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/placeholder.png';">
+                    <img src="assets/icons/psm1.png" alt="PSM I Certification" width="100" height="100" loading="lazy" decoding="async" style="width:100px;height:auto;display:block;margin:0 auto 1rem;" onerror="this.onerror=null;this.src='assets/icons/placeholder.png';">
                     <h3>${language === 'fr' ? 'PSM I' : 'PSM I'}</h3>
                     <p>${language === 'fr' ? 'Professional Scrum Master I (PSM I) certifié par Scrum.org.' : 'Professional Scrum Master I (PSM I) Certified by Scrum.org.'}</p>
                 </div>
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2 class="section-title">${language === 'fr' ? 'Expérience Professionnelle' : 'Professional Experience'}</h2>
-            <div class="timeline">
-                ${experience.map((exp, index) => `
-                    <div class="timeline-item ${index % 2 === 0 ? 'left' : 'right'}">
-                        <h3>${exp.positions ? exp.positions.map(pos => pos.title).join(', ') : exp.position}</h3>
-                        <h4>${exp.company}</h4>
-                        <p class="duration">${exp.positions ? exp.positions.map(pos => pos.duration).join(', ') : exp.duration}</p>
-                        <div class="description">
-                            ${exp.positions ? exp.positions.map(pos => pos.achievements.map(ach => `<div class="achievement">${ach}</div>`).join('')).join('') : exp.achievements.map(ach => `<div class="achievement">${ach}</div>`).join('')}
-                        </div>
-                    </div>
-                `).join('')}
             </div>
         </section>
 
@@ -273,94 +264,7 @@ export async function initializePortfolio(language) {
 
         <!-- Trainings section moved to separate page: trainings.html -->
 
-        <section id="skills">
-            <h2 class="section-title">${language === 'fr' ? 'Compétences Techniques' : 'Technical Skills'}</h2>
-            <div class="skills-container">
-                ${data.technicalExpertise.languages.map(skill => `
-                    <div class="skill-card">
-                        <h3>${skill}</h3>
-                        <div class="skill-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
-
-        <section id="frameworks">
-            <h2 class="section-title">${language === 'fr' ? 'Frameworks' : 'Frameworks'}</h2>
-            <div class="skills-container">
-                ${data.technicalExpertise.frameworks.map(framework => `
-                    <div class="skill-card">
-                        <h3>${framework}</h3>
-                        <div class="skill-icon">
-                            <i class="fas fa-cogs"></i>
-                        </div>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
-
-        <section id="tools">
-            <h2 class="section-title">${language === 'fr' ? 'Outils' : 'Tools'}</h2>
-            <div class="skills-container">
-                ${data.technicalExpertise.tools.map(tool => `
-                    <div class="skill-card">
-                        <h3>${tool}</h3>
-                        <div class="skill-icon">
-                            <i class="fas fa-wrench"></i>
-                        </div>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
-
-        <section id="data-platforms">
-            <h2 class="section-title">${language === 'fr' ? 'Données & messagerie' : 'Data & messaging'}</h2>
-            <ul class="project-stack expertise-tags">${[...data.technicalExpertise.databases, ...data.technicalExpertise.messaging].map(item => `<li>${item}</li>`).join('')}</ul>
-        </section>
-
-        <section id="architectures">
-            <h2 class="section-title">${language === 'fr' ? 'Architectures' : 'Architectures'}</h2>
-            <div class="skills-container">
-                ${data.technicalExpertise.architectures.map(architecture => `
-                    <div class="skill-card">
-                        <h3>${architecture}</h3>
-                        <div class="skill-icon">
-                            <i class="fas fa-network-wired"></i>
-                        </div>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
-
-        <section id="softSkills">
-            <h2 class="section-title">${language === 'fr' ? 'Compétences Transversales' : 'Soft Skills'}</h2>
-            <div class="skills-container">
-                ${softSkills.map(skill => `
-                    <div class="skill-card">
-                        <h3>${skill}</h3>
-                        <div class="skill-icon">
-                            <i class="fas fa-lightbulb"></i>
-                        </div>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
-
         <!-- Projects section moved to separate page: projects.html -->
-
-        <section id="languages">
-            <h2 class="section-title">${language === 'fr' ? 'Langues' : 'Languages'}</h2>
-            <div class="languages-container">
-                ${spokenLanguages.map(spokenLanguage => `
-                    <div class="language-card">
-                        <h3>${spokenLanguage.name}</h3>
-                        <p>${spokenLanguage.level}</p>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
 
         <section id="contact" class="contact">
             <h2 class="section-title">${language === 'fr' ? 'Contactez-moi' : 'Get in Touch'}</h2>
@@ -391,6 +295,7 @@ export async function initializePortfolio(language) {
                 <p class="form-status" role="status" aria-live="polite"></p>
             </form>
         </section>
+        ${milestoneDialog}
     `;
 
     const aiMotionItems = document.querySelectorAll(
@@ -480,10 +385,6 @@ export async function initializePortfolio(language) {
                 careerLightboxDismiss.focus();
             }
         });
-
-        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            window.setTimeout(() => setPostcardState(true), 1400);
-        }
     }
 
     // Language switcher functionality - use the new language manager

@@ -39,6 +39,15 @@ Images dans `data/projects/<slug>/`. Le rendu modal est automatique via [modal-g
 ```
 `badgeImg` ET `badgeUrl` requis ensemble.
 
+### Expérience
+- `stack` : tableau de tags, séparé de `achievements` (ne plus écrire de ligne « Stack : … »).
+- `early: true` : poste replié dans « Début de parcours ».
+- Les postes consécutifs d'une même `company` sont regroupés ; la première entrée alimente « Poste actuel ».
+
+### Compétences
+- `technicalExpertise.groups[]` : `{ label: { en, fr }, items: [] }`.
+- `technicalExpertise.core` : stack mise en avant ; chaque valeur doit exister à l'identique dans un groupe.
+
 ## Checklist avant commit
 
 - [ ] Entrées ajoutées dans `en` et `fr` (même ordre, même longueur)

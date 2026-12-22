@@ -1,5 +1,6 @@
 // pageLoader.js
 import { loadPortfolioData } from './dataLoader.js';
+import { projectId } from './homeHighlights.js?v=20261222T1841';
 import { updateNavigationLanguage } from './hamburgerMenu.js';
 import { modalManager } from './modalManager.js';
 
@@ -47,6 +48,7 @@ export async function loadTrainingsPage(language) {
 
 // Load projects page
 export async function loadProjectsPage(language) {
+    const isFirstLoad = !language;
     // Import language manager to get current language if not provided
     if (!language) {
         const { getCurrentLanguage } = await import('./languageManager.js');
@@ -89,6 +91,11 @@ export async function loadProjectsPage(language) {
     // Setup language switcher
     setupLanguageSwitcher(language, 'projects');
 
+    // Cards are rendered after load, so the browser cannot resolve the anchor itself.
+    if (isFirstLoad && window.location.hash) {
+        document.getElementById(decodeURIComponent(window.location.hash.slice(1)))?.scrollIntoView();
+    }
+
 }
 
 // Render all trainings without pagination
@@ -112,7 +119,7 @@ function renderAllProjects(projects, language = 'fr') {
         ? { details: 'Explorer le projet', site: 'Ouvrir le site', contact: 'En discuter', technologies: 'Technologies' }
         : { details: 'Explore project', site: 'Open website', contact: 'Discuss this project', technologies: 'Technologies' };
     return projects.map((project, index) => `
-        <article class="project-card">
+        <article class="project-card" id="${projectId(project.title)}">
             <img src="${project.image}" alt="${project.title}" class="project-image" width="640" height="360" loading="lazy" decoding="async">
             <div class="project-card__body">
                 <p class="project-category">${project.category}</p>
