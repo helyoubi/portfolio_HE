@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio-cache-v20261222T1916';
+const CACHE_NAME = 'portfolio-cache-v20261222T1939';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -105,7 +105,10 @@ self.addEventListener('fetch', event => {
                     }
                     return response;
                 })
-                .catch(() => caches.match(event.request))
+                .catch(async () =>
+                    // Pages request `file.js?v=…` while the install step caches `file.js`.
+                    (await caches.match(event.request)) || caches.match(event.request, { ignoreSearch: true })
+                )
         );
     } else {
         // Use cache-first strategy for other assets

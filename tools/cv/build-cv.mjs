@@ -24,7 +24,7 @@ const cvs = {
             ['Leadership', 'conception technique, choix d’architecture, mentoring, coaching, partage de bonnes pratiques']
         ],
         aiTitle: 'IA & outils',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. Usage de Claude Code et Codex pour le développement assisté par IA.',
+        ai: 'GenAI Champion, GitHub Copilot Expert Certified. Usage de Claude Code et Codex pour le développement assisté par IA. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, déc. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Formation',
         education: [
@@ -47,7 +47,8 @@ const cvs = {
             ['Tech Lead Java (Oct. 2022 - Juil. 2025) | Software Engineer (Oct. 2019 - Sept. 2022) | Capgemini', 'Projet ASP - Agence de Services et de Paiement', 'Java 8/11 | Hibernate | Oracle | Jenkins | SIG', [
                 'Évolution et modernisation d’applications critiques à fort volume dans un environnement métier complexe.',
                 'Référent technique : code reviews, partage des bonnes pratiques et montée en compétences de 5 développeurs juniors.',
-                'Participation à la conception technique, à l’analyse des besoins et à la fiabilisation des composants essentiels.']],
+                'Participation à la conception technique, à l’analyse des besoins et à la fiabilisation des composants essentiels.',
+                'Chiffrage des évolutions et des dizaines d’entretiens techniques menés pour évaluer des candidats développeurs.']],
             ['Développeur Java (alternance) | Data Syscom, Le Mans | Sept. 2018 - Sept. 2019', 'Projet ScopIOM - Gestion centralisée de flux documentaires', 'Java 7 | EJB 3.0 | REST Jersey | JavaFX | Maven | Git', [
                 'Migration de la communication client-serveur d’une architecture EJB 3.0 vers des services REST avec Jersey.',
                 'Développement d’interfaces JavaFX et amélioration des échanges client-serveur.']]
@@ -58,7 +59,7 @@ const cvs = {
     en: {
         file: 'Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf',
         title: 'Java Backend Tech Lead | Senior Software Engineer',
-        summary: 'Java Backend Tech Lead with 9+ years of experience since October 2017 (apprenticeships included), including 4 years in technical leadership since October 2022. Java/JVM expertise: Java 21, Spring Boot, Quarkus, Kafka, REST APIs, Kubernetes and CI/CD/GitOps. Technical lead for a team of 6 developers, involved in design, coding, reviews and mentoring. Takes part in client workshops on technology and solution choices for Build projects. Experienced with business-critical applications, with a focus on reliability and maintainability.',
+        summary: 'Java Backend Tech Lead with 9+ years of experience since October 2017 (apprenticeships included), including 4 years in technical leadership since October 2022. Java/JVM expertise: Java 21, Spring Boot, Quarkus, Kafka, REST APIs, Kubernetes and CI/CD/GitOps. Technical lead for a team of 6 developers, hands-on in design, coding, code reviews and mentoring. Contributor to client workshops on technology and solution choices for new projects. Experienced in business-critical applications, with a focus on reliability and maintainability.',
         skillsTitle: 'Technical skills',
         skills: [
             ['Backend', 'Java 21, Spring Boot, Quarkus, Spring, REST APIs, Hibernate, Kafka'],
@@ -66,36 +67,37 @@ const cvs = {
             ['Frontend', 'Angular 17-20, JavaScript/TypeScript, HTML/CSS'],
             ['Data', 'PostgreSQL, Oracle, SQL, PL/SQL'],
             ['Engineering', 'Clean Code, DDD, TDD, BDD, code reviews, CI/CD, APIs, Agile/Scrum'],
-            ['Leadership', 'technical design, architecture choices, mentoring, coaching, sharing best practices']
+            ['Leadership', 'technical design, architecture decisions, mentoring, coaching, knowledge sharing']
         ],
         aiTitle: 'AI & tools',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. Uses Claude Code and Codex for AI-assisted development.',
+        ai: 'GenAI Champion, GitHub Copilot Expert Certified. AI-assisted development with Claude Code and Codex. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, Dec. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Education',
         education: [
             ['Master’s degree - Industry 4.0', 'Université de Pau et des Pays de l’Adour | 2020', 'IoT, microservices, cloud computing, software architecture'],
-            ['First-year Master’s - Information Systems (SIGLIS)', 'Université de Pau et des Pays de l’Adour | 2018']
+            ['Master’s, first year - Information Systems (SIGLIS)', 'Université de Pau et des Pays de l’Adour | 2018']
         ],
         languagesTitle: 'Languages',
-        languages: [['French', 'Native'], ['English', 'Professional - EF SET 82/100, C2 (2024)'], ['Arabic', 'Native']],
+        languages: [['French', 'Native'], ['English', 'Professional proficiency - EF SET 82/100, C2 (2024)'], ['Arabic', 'Native']],
         scan: 'Scan to view the portfolio',
         experienceTitle: 'Professional experience',
         experience: [
             ['Java Tech Lead | Capgemini, Nantes | May 2026 - Present', 'MASA SINEMA program - French Ministry of Agriculture', 'Java 21 | Quarkus | Kafka | Kubernetes | Jenkins | Argo CD | Rancher | SonarQube', [
-                'Technical leadership for 6 developers, with direct involvement in design, development and code reviews.',
-                'Takes part, as Tech Lead, in client meetings and workshops on technology and solution choices for Build projects. Contributes to the Java 21 / Quarkus backend, with Kafka and Kubernetes.',
-                'Supports the team on code quality, best practices and complex technical issues.',
-                'Contributes to releases and to the CI/CD / GitOps pipeline with Jenkins, Argo CD, Rancher and SonarQube.']],
+                'Lead 6 developers on technical matters, with hands-on involvement in design, development and code reviews.',
+                'Take part in client meetings and workshops on technology and solution choices for new projects. Contribute to the Java 21 / Quarkus backend, with Kafka and Kubernetes.',
+                'Support the team on code quality, best practices and complex technical issues.',
+                'Contribute to releases and the CI/CD / GitOps pipeline with Jenkins, Argo CD, Rancher and SonarQube.']],
             ['Java Tech Lead | Capgemini, Nantes | Aug. 2025 - May 2026', 'CNAF MCP project - Partner account portal', 'Java 17 | Spring Boot 3.3 | Angular 17 | GitLab | Jenkins', [
-                'Led the technical design and development of a portal replatformed from scratch, from the backend to the Angular interfaces.',
-                'Worked with client architects to strengthen technical choices, maintainability and service continuity.']],
-            ['Java Tech Lead (Oct. 2022 - July 2025) | Software Engineer (Oct. 2019 - Sept. 2022) | Capgemini', 'ASP project - French public services and payment agency', 'Java 8/11 | Hibernate | Oracle | Jenkins | GIS', [
+                'Led the technical design and development of a portal rebuilt from scratch, from the backend to the Angular UI.',
+                'Worked with client architects to ensure sound technical choices, maintainability and service continuity.']],
+            ['Java Tech Lead (Oct. 2022 - July 2025) | Software Engineer (Oct. 2019 - Sept. 2022) | Capgemini', 'ASP project - Agence de Services et de Paiement (French public payment agency)', 'Java 8/11 | Hibernate | Oracle | Jenkins | GIS', [
                 'Enhanced and modernized business-critical, high-volume applications in a complex business environment.',
-                'Technical lead: code reviews, sharing of best practices and upskilling of 5 junior developers.',
-                'Contributed to technical design, requirements analysis and the reliability of core components.']],
+                'Acted as technical lead: ran code reviews, shared best practices and mentored 5 junior developers.',
+                'Contributed to technical design, requirements analysis and the reliability of core components.',
+                'Estimated project costs and conducted dozens of technical interviews to assess developer candidates.']],
             ['Java Developer (apprenticeship) | Data Syscom, Le Mans | Sept. 2018 - Sept. 2019', 'ScopIOM project - Centralized document flow management', 'Java 7 | EJB 3.0 | REST Jersey | JavaFX | Maven | Git', [
                 'Migrated client-server communication from an EJB 3.0 architecture to REST services with Jersey.',
-                'Built JavaFX interfaces and improved client-server exchanges.']]
+                'Built JavaFX interfaces and improved client-server communication.']]
         ],
         earlyTitle: 'Web and Java development | Oct. 2016 - Sept. 2018',
         early: 'FRC Nouvelle-Aquitaine (apprenticeship, 2017-2018): JavaEE / PrimeFaces platform, from business requirements to deployment. BMA Biarritz School (internship, 2016-2017): online registration platform for the Côte Basque Triathlon, payment and production launch.'

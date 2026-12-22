@@ -2891,3 +2891,6 @@ main section[id], .project-card { scroll-margin-top: 140px; }
     .quick-nav__links a.quick-nav__desktop { display: inline-flex; }
     .quick-nav__more { display: block; }
 }
+
+/* Touch target */
+#contactForm [type="submit"] { min-height: 44px; }

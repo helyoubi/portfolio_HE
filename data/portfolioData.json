@@ -15,8 +15,8 @@
             "en": "Over 9 years in software development since October 2017, apprenticeships included, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
         "resume": {
-            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222",
-            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222"
+            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222c",
+            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222c"
         },
         "profileImage": "assets/images/profile-portrait.jpg",
         "careerHighlight": {
@@ -88,8 +88,7 @@
                 "achievements": [
                     "Technical lead for 6 developers, contributing directly to design, development and code reviews.",
                     "Contributed to technical design and client workshops on technology and solution choices for Build projects.",
-                    "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube.",
-                    "Conducted GitHub Copilot training and adoption sessions with development teams"
+                    "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube."
                 ],
                 "stack": [
                     "Java 21",
@@ -124,7 +123,7 @@
                 "company": "Capgemini",
                 "position": "Java Tech Lead",
                 "duration": "October 2022 - July 2025",
-                "client": "ASP project, French public services and payment agency",
+                "client": "ASP project, French public payment agency disbursing about €27.5 billion in aid a year",
                 "achievements": [
                     "Technical leadership contributing to the evolution and modernization of mission-critical high-volume applications",
                     "Mentored 5 junior developers through code reviews, technical coaching and shared engineering practices.",
@@ -206,8 +205,7 @@
                 "achievements": [
                     "Référent technique de 6 développeurs, avec contribution directe à la conception, au développement et aux revues de code.",
                     "Participation à la conception technique et aux ateliers client pour les choix de technologies et de solutions sur les projets Build.",
-                    "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube.",
-                    "Animation de sessions de présentation et de formation autour de GitHub Copilot auprès des développeurs"
+                    "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube."
                 ],
                 "stack": [
                     "Java 21",
@@ -242,7 +240,7 @@
                 "company": "Capgemini",
                 "position": "Tech Lead Java",
                 "duration": "Octobre 2022 - Juillet 2025",
-                "client": "Projet ASP, Agence de Services et de Paiement",
+                "client": "Projet ASP, Agence de Services et de Paiement : environ 27,5 Md€ d’aides versées par an par l’agence",
                 "achievements": [
                     "Contribution à l'évolution et à la modernisation d'applications critiques à forte volumétrie dans un environnement à fortes contraintes métier",
                     "Accompagnement et montée en compétences de 5 développeurs juniors, revues de code et partage des bonnes pratiques.",
@@ -660,7 +658,7 @@
             "evidence": [
                 {
                     "title": "Team adoption",
-                    "description": "GenAI Champion: rolled out GitHub Copilot and SovBox across several Capgemini projects and ran training sessions for developers."
+                    "description": "GenAI Champion: rolled out GitHub Copilot and SovBox across several Capgemini projects, and worked on pre-sales for a Copilot developer training program for a major airline-sector client."
                 },
                 {
                     "title": "Context-aware practice",
@@ -676,8 +674,8 @@
             "professionalTools": [
                 {
                     "name": "GitHub Copilot",
-                    "role": "Daily development & team adoption",
-                    "description": "Context-aware coding, test generation, refactoring, pull-request support and developer enablement."
+                    "role": "Daily development & pre-sales",
+                    "description": "Context-aware coding, test generation, refactoring and pull-request support."
                 },
                 {
                     "name": "SovBox",
@@ -745,7 +743,7 @@
             "evidence": [
                 {
                     "title": "Adoption en équipe",
-                    "description": "Champion GenAI : intégration de GitHub Copilot et de SovBox sur plusieurs projets Capgemini, et animation de sessions de formation auprès des développeurs."
+                    "description": "Champion GenAI : intégration de GitHub Copilot et de SovBox sur plusieurs projets Capgemini, et avant-vente d’un dispositif de formation des développeurs à Copilot pour un grand compte du secteur aérien."
                 },
                 {
                     "title": "Pratique adaptée au contexte",
@@ -761,8 +759,8 @@
             "professionalTools": [
                 {
                     "name": "GitHub Copilot",
-                    "role": "Développement quotidien & adoption en équipe",
-                    "description": "Développement contextualisé, génération de tests, refactoring, assistance aux pull requests et accompagnement des développeurs."
+                    "role": "Développement quotidien & avant-vente",
+                    "description": "Développement contextualisé, génération de tests, refactoring et assistance aux pull requests."
                 },
                 {
                     "name": "SovBox",
@@ -1462,7 +1460,9 @@
                 "Led complex architecture overhauls, including the move to an event-driven architecture for scalability and resilience.",
                 "Tech Lead within teams of 5 to 9 developers, on business-critical, high-volume public sector applications.",
                 "GenAI Champion: rolled out GitHub Copilot and SovBox across several Capgemini projects, with shared best practices.",
-                "Handled blocking critical incidents and coordinated releases."
+                "Pre-sales for a major airline-sector client, with teams in India: setting up a team to train developers on GitHub Copilot.",
+                "Handled blocking critical incidents and coordinated releases.",
+                "Conducted dozens of technical interviews to assess developer candidates, and estimated project costs."
             ]
         },
         "fr": {
@@ -1472,7 +1472,9 @@
                 "Conduite de refontes architecturales complexes, dont la transition vers une architecture événementielle pour gagner en scalabilité et en résilience.",
                 "Tech Lead au sein d’équipes de 5 à 9 développeurs, sur des applications critiques à fort volume du secteur public.",
                 "Champion GenAI : intégration de GitHub Copilot et de SovBox sur plusieurs projets Capgemini, avec des bonnes pratiques partagées.",
-                "Gestion des anomalies critiques bloquantes et coordination des livraisons."
+                "Avant-vente pour un grand compte du secteur aérien, avec des équipes en Inde : création d’une équipe chargée de former les développeurs à GitHub Copilot.",
+                "Gestion des anomalies critiques bloquantes et coordination des livraisons.",
+                "Des dizaines d’entretiens techniques menés pour évaluer des candidats développeurs, et chiffrage des projets."
             ]
         }
     }
