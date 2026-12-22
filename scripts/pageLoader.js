@@ -1,7 +1,7 @@
 // pageLoader.js
 import { loadPortfolioData } from './dataLoader.js';
-import { projectId } from './homeHighlights.js?v=20261222T2012';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T2012';
+import { projectId } from './homeHighlights.js?v=20261222T2022';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T2022';
 import { modalManager } from './modalManager.js';
 
 // Load trainings page

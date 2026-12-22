@@ -15,8 +15,8 @@
             "en": "Over 9 years in software development since October 2017, apprenticeships included, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
         "resume": {
-            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222f",
-            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222f"
+            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222g",
+            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222g"
         },
         "profileImage": "assets/images/profile-portrait.jpg",
         "careerHighlight": {
@@ -89,7 +89,7 @@
                     "Technical lead for 6 developers, contributing directly to design, development and code reviews.",
                     "Contributed to technical design and client workshops on technology and solution choices for Build projects.",
                     "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube.",
-                    "Project GenAI Champion: led the integration of SovBox (Capgemini’s sovereign agentic AI), covering workflow design, beta testing, coordination and deployment for every team."
+                    "Project GenAI Champion: led the integration of the agentic version of SovBox (OpenCode and Mistral AI models), covering workflow design, beta testing, coordination and deployment for every team."
                 ],
                 "stack": [
                     "Java 21",
@@ -128,7 +128,7 @@
                 "achievements": [
                     "Technical leadership contributing to the evolution and modernization of mission-critical high-volume applications",
                     "Mentored 5 junior developers through code reviews, technical coaching and shared engineering practices.",
-                    "Project GenAI Champion: led the integration of SovBox (Capgemini’s sovereign agentic AI), covering workflow design, beta testing, coordination and deployment for every team.",
+                    "Project GenAI Champion (early 2025): integrated the first version of SovBox, Capgemini’s sovereign coding assistant for IntelliJ, covering beta testing, coordination and deployment for every team.",
                     "Code reviews, technical specifications, and CI/CD pipeline supervision"
                 ],
                 "stack": [
@@ -207,7 +207,7 @@
                     "Référent technique de 6 développeurs, avec contribution directe à la conception, au développement et aux revues de code.",
                     "Participation à la conception technique et aux ateliers client pour les choix de technologies et de solutions sur les projets Build.",
                     "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube.",
-                    "Champion GenAI du projet : pilotage de l’intégration de SovBox (IA agentique souveraine de Capgemini), organisation du workflow, bêta-tests, coordination et déploiement pour toutes les équipes."
+                    "Champion GenAI du projet : pilotage de l’intégration de SovBox dans sa version agentique (OpenCode et modèles Mistral AI), organisation du workflow, bêta-tests, coordination et déploiement pour toutes les équipes."
                 ],
                 "stack": [
                     "Java 21",
@@ -246,7 +246,7 @@
                 "achievements": [
                     "Contribution à l'évolution et à la modernisation d'applications critiques à forte volumétrie dans un environnement à fortes contraintes métier",
                     "Accompagnement et montée en compétences de 5 développeurs juniors, revues de code et partage des bonnes pratiques.",
-                    "Champion GenAI du projet : pilotage de l’intégration de SovBox (IA agentique souveraine de Capgemini), organisation du workflow, bêta-tests, coordination et déploiement pour toutes les équipes.",
+                    "Champion GenAI du projet (début 2025) : intégration de la première version de SovBox, l’assistant de code souverain de Capgemini dans IntelliJ, avec bêta-tests, coordination et déploiement pour toutes les équipes.",
                     "Réalisation de revues de code, rédaction des spécifications techniques et supervision des pipelines CI/CD"
                 ],
                 "stack": [
@@ -677,7 +677,7 @@
                 {
                     "name": "SovBox",
                     "role": "Capgemini’s sovereign agentic AI",
-                    "description": "Coding agent built by Capgemini from a fork of OpenCode. It runs on Mistral AI models for sovereignty reasons. I led its integration on the ASP and MAASA SINEMA projects."
+                    "description": "The first version was an assistant integrated into IntelliJ. The current version is an agent forked from OpenCode, running on Mistral AI models for sovereignty reasons. I led its integration on ASP, then on MAASA SINEMA."
                 }
             ],
             "personalToolsTitle": "Tools used on personal projects",
@@ -757,7 +757,7 @@
                 {
                     "name": "SovBox",
                     "role": "IA agentique souveraine de Capgemini",
-                    "description": "Agent de développement conçu par Capgemini à partir d’un fork d’OpenCode. Il s’appuie sur les modèles de Mistral AI, pour des raisons de souveraineté. J’ai piloté son intégration sur les projets ASP et MAASA SINEMA."
+                    "description": "La première version était un assistant intégré à IntelliJ. La version actuelle est un agent issu d’un fork d’OpenCode, qui s’appuie sur les modèles de Mistral AI pour des raisons de souveraineté. J’ai piloté son intégration sur ASP, puis sur MAASA SINEMA."
                 }
             ],
             "personalToolsTitle": "Outils utilisés sur mes projets personnels",
@@ -1451,7 +1451,7 @@
             "items": [
                 "Led complex architecture overhauls, including the move to an event-driven architecture for scalability and resilience.",
                 "Tech Lead within teams of 5 to 9 developers, on business-critical, high-volume public sector applications.",
-                "GenAI Champion on the ASP and MAASA SINEMA projects: led the integration of SovBox, Capgemini’s sovereign agentic AI, from beta testing to deployment for every team.",
+                "GenAI Champion on the ASP then MAASA SINEMA projects: led the integration of SovBox, Capgemini’s sovereign development AI, from the IntelliJ assistant to the agentic version.",
                 "Pre-sales for a major airline-sector client, with teams in India: setting up a team to train developers on GitHub Copilot.",
                 "Handled blocking critical incidents and coordinated releases.",
                 "Conducted dozens of technical interviews to assess developer candidates, and estimated project costs."
@@ -1463,7 +1463,7 @@
             "items": [
                 "Conduite de refontes architecturales complexes, dont la transition vers une architecture événementielle pour gagner en scalabilité et en résilience.",
                 "Tech Lead au sein d’équipes de 5 à 9 développeurs, sur des applications critiques à fort volume du secteur public.",
-                "Champion GenAI sur les projets ASP et MAASA SINEMA : pilotage de l’intégration de SovBox, l’IA agentique souveraine de Capgemini, des bêta-tests au déploiement pour toutes les équipes.",
+                "Champion GenAI sur les projets ASP puis MAASA SINEMA : pilotage de l’intégration de SovBox, l’IA de développement souveraine de Capgemini, de l’assistant IntelliJ à la version agentique.",
                 "Avant-vente pour un grand compte du secteur aérien, avec des équipes en Inde : création d’une équipe chargée de former les développeurs à GitHub Copilot.",
                 "Gestion des anomalies critiques bloquantes et coordination des livraisons.",
                 "Des dizaines d’entretiens techniques menés pour évaluer des candidats développeurs, et chiffrage des projets."

@@ -24,7 +24,7 @@ const cvs = {
             ['Leadership', 'conception technique, choix d’architecture, mentoring, coaching, partage de bonnes pratiques']
         ],
         aiTitle: 'IA & outils',
-        ai: 'GenAI Champion sur ASP et MAASA SINEMA : pilotage de l’intégration de SovBox, l’IA agentique souveraine de Capgemini (modèles Mistral AI), des bêta-tests au déploiement pour toutes les équipes. GitHub Copilot Expert Certified. Usage personnel de Claude Code, Codex et GitHub Copilot. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
+        ai: 'GenAI Champion : intégration de SovBox, l’IA souveraine de Capgemini, sur ASP (assistant IntelliJ, 2025) puis MAASA SINEMA (version agentique, modèles Mistral AI, 2026), des bêta-tests au déploiement. GitHub Copilot Expert Certified. En projet personnel : Claude Code, Codex, Copilot. Avant-vente d’une formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, déc. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Formation',
         education: [
@@ -70,7 +70,7 @@ const cvs = {
             ['Leadership', 'technical design, architecture decisions, mentoring, coaching, knowledge sharing']
         ],
         aiTitle: 'AI & tools',
-        ai: 'GenAI Champion on ASP and MAASA SINEMA: led the integration of SovBox, Capgemini’s sovereign agentic AI (Mistral AI models), from beta testing to deployment for every team. GitHub Copilot Expert Certified. Personal projects with Claude Code, Codex and GitHub Copilot. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
+        ai: 'GenAI Champion: led the integration of SovBox, Capgemini’s sovereign development AI, on ASP (IntelliJ assistant, 2025) then MAASA SINEMA (agentic version, Mistral AI models, 2026), from beta testing to deployment. GitHub Copilot Expert Certified. Personal projects with Claude Code, Codex and GitHub Copilot. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, Dec. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Education',
         education: [
