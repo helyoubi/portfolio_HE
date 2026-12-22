@@ -62,8 +62,8 @@ describe('portfolioData.json — multilingual integrity', () => {
       .toEqual(fr.professionalTools.map(({ name }) => name));
     expect(en.personalTools.map(({ name }) => name))
       .toEqual(fr.personalTools.map(({ name }) => name));
-    expect(en.professionalTools.map(({ name }) => name)).toEqual(['GitHub Copilot', 'SovBox']);
-    expect(en.personalTools.map(({ name }) => name)).toEqual(['Codex', 'Claude Code', 'Cursor']);
+    expect(en.professionalTools.map(({ name }) => name)).toEqual(['SovBox']);
+    expect(en.personalTools.map(({ name }) => name)).toEqual(['Codex', 'Claude Code', 'Cursor', 'GitHub Copilot']);
     expect(en.evidence.length).toBe(fr.evidence.length);
     expect(en.workflow.length).toBe(fr.workflow.length);
     expect(en.principles.length).toBe(fr.principles.length);

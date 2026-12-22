@@ -15,8 +15,8 @@
             "en": "Over 9 years in software development since October 2017, apprenticeships included, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
         "resume": {
-            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222d",
-            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222d"
+            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222f",
+            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222f"
         },
         "profileImage": "assets/images/profile-portrait.jpg",
         "careerHighlight": {
@@ -84,11 +84,12 @@
                 "company": "Capgemini",
                 "position": "Tech Lead Java",
                 "duration": "May 2026 - Present",
-                "client": "MASA SINEMA program, French Ministry of Agriculture",
+                "client": "MAASA SINEMA program, French Ministry of Agriculture",
                 "achievements": [
                     "Technical lead for 6 developers, contributing directly to design, development and code reviews.",
                     "Contributed to technical design and client workshops on technology and solution choices for Build projects.",
-                    "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube."
+                    "Contributed to delivery and CI/CD with Jenkins, Argo CD, Rancher and SonarQube.",
+                    "Project GenAI Champion: led the integration of SovBox (Capgemini’s sovereign agentic AI), covering workflow design, beta testing, coordination and deployment for every team."
                 ],
                 "stack": [
                     "Java 21",
@@ -127,7 +128,7 @@
                 "achievements": [
                     "Technical leadership contributing to the evolution and modernization of mission-critical high-volume applications",
                     "Mentored 5 junior developers through code reviews, technical coaching and shared engineering practices.",
-                    "GenAI champion for the department, responsible for adoption of development assistance tools (GitHub Copilot, SovBox)",
+                    "Project GenAI Champion: led the integration of SovBox (Capgemini’s sovereign agentic AI), covering workflow design, beta testing, coordination and deployment for every team.",
                     "Code reviews, technical specifications, and CI/CD pipeline supervision"
                 ],
                 "stack": [
@@ -201,11 +202,12 @@
                 "company": "Capgemini",
                 "position": "Tech Lead Java",
                 "duration": "Mai 2026 - Présent",
-                "client": "Programme MASA SINEMA, ministère de l’Agriculture",
+                "client": "Programme MAASA SINEMA, ministère de l’Agriculture",
                 "achievements": [
                     "Référent technique de 6 développeurs, avec contribution directe à la conception, au développement et aux revues de code.",
                     "Participation à la conception technique et aux ateliers client pour les choix de technologies et de solutions sur les projets Build.",
-                    "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube."
+                    "Contribution aux livraisons et à la chaîne CI/CD : Jenkins, Argo CD, Rancher et SonarQube.",
+                    "Champion GenAI du projet : pilotage de l’intégration de SovBox (IA agentique souveraine de Capgemini), organisation du workflow, bêta-tests, coordination et déploiement pour toutes les équipes."
                 ],
                 "stack": [
                     "Java 21",
@@ -244,7 +246,7 @@
                 "achievements": [
                     "Contribution à l'évolution et à la modernisation d'applications critiques à forte volumétrie dans un environnement à fortes contraintes métier",
                     "Accompagnement et montée en compétences de 5 développeurs juniors, revues de code et partage des bonnes pratiques.",
-                    "Référent GenAI du pôle, responsable de l'adoption des outils d'assistance au développement (GitHub Copilot, SovBox)",
+                    "Champion GenAI du projet : pilotage de l’intégration de SovBox (IA agentique souveraine de Capgemini), organisation du workflow, bêta-tests, coordination et déploiement pour toutes les équipes.",
                     "Réalisation de revues de code, rédaction des spécifications techniques et supervision des pipelines CI/CD"
                 ],
                 "stack": [
@@ -658,7 +660,7 @@
             "evidence": [
                 {
                     "title": "Team adoption",
-                    "description": "GenAI Champion: rolled out GitHub Copilot and SovBox, Capgemini’s sovereign agentic AI, across several projects, and worked on pre-sales for a Copilot developer training program for a major airline-sector client."
+                    "description": "GenAI Champion on the ASP and MAASA SINEMA projects: organized AI-assisted development, ran beta tests, coordinated teams and deployed SovBox to every team. Pre-sales for a GitHub Copilot training program for a major airline-sector client."
                 },
                 {
                     "title": "Context-aware practice",
@@ -673,14 +675,9 @@
             "professionalToolsNote": "Within Capgemini, I work with the solutions approved for the professional environment.",
             "professionalTools": [
                 {
-                    "name": "GitHub Copilot",
-                    "role": "Daily development & pre-sales",
-                    "description": "Context-aware coding, test generation, refactoring and pull-request support."
-                },
-                {
                     "name": "SovBox",
                     "role": "Capgemini’s sovereign agentic AI",
-                    "description": "Coding agent built by Capgemini from a fork of OpenCode. It runs on Mistral AI models for sovereignty reasons. I support its adoption as part of the GenAI champion role."
+                    "description": "Coding agent built by Capgemini from a fork of OpenCode. It runs on Mistral AI models for sovereignty reasons. I led its integration on the ASP and MAASA SINEMA projects."
                 }
             ],
             "personalToolsTitle": "Tools used on personal projects",
@@ -700,6 +697,11 @@
                     "name": "Cursor",
                     "role": "Fast contextual iteration",
                     "description": "Rapid prototyping, targeted edits and multi-file refactoring with repository context."
+                },
+                {
+                    "name": "GitHub Copilot",
+                    "role": "Assisted development & certification",
+                    "description": "Context-aware coding, test generation, refactoring and pull-request support. Backed by the GitHub Copilot certification."
                 }
             ],
             "projectsLinkLabel": "See the personal projects built with these tools",
@@ -738,7 +740,7 @@
             "evidence": [
                 {
                     "title": "Adoption en équipe",
-                    "description": "Champion GenAI : intégration de GitHub Copilot et de SovBox, l’IA agentique souveraine de Capgemini, sur plusieurs projets, et avant-vente d’un dispositif de formation des développeurs à Copilot pour un grand compte du secteur aérien."
+                    "description": "Champion GenAI sur les projets ASP et MAASA SINEMA : organisation du développement assisté par l’IA, bêta-tests, coordination des équipes et déploiement de SovBox pour toutes les équipes. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien."
                 },
                 {
                     "title": "Pratique adaptée au contexte",
@@ -753,14 +755,9 @@
             "professionalToolsNote": "Chez Capgemini, je travaille avec les solutions approuvées pour l’environnement professionnel.",
             "professionalTools": [
                 {
-                    "name": "GitHub Copilot",
-                    "role": "Développement quotidien & avant-vente",
-                    "description": "Développement contextualisé, génération de tests, refactoring et assistance aux pull requests."
-                },
-                {
                     "name": "SovBox",
                     "role": "IA agentique souveraine de Capgemini",
-                    "description": "Agent de développement conçu par Capgemini à partir d’un fork d’OpenCode. Il s’appuie sur les modèles de Mistral AI, pour des raisons de souveraineté. J’accompagne son adoption dans le cadre du rôle de référent GenAI."
+                    "description": "Agent de développement conçu par Capgemini à partir d’un fork d’OpenCode. Il s’appuie sur les modèles de Mistral AI, pour des raisons de souveraineté. J’ai piloté son intégration sur les projets ASP et MAASA SINEMA."
                 }
             ],
             "personalToolsTitle": "Outils utilisés sur mes projets personnels",
@@ -780,6 +777,11 @@
                     "name": "Cursor",
                     "role": "Itération contextuelle rapide",
                     "description": "Prototypage rapide, modifications ciblées et refactoring multi-fichiers avec le contexte du dépôt."
+                },
+                {
+                    "name": "GitHub Copilot",
+                    "role": "Développement assisté & certification",
+                    "description": "Développement contextualisé, génération de tests, refactoring et assistance aux pull requests. Pratique validée par la certification GitHub Copilot."
                 }
             ],
             "projectsLinkLabel": "Voir les projets personnels réalisés avec ces outils",
@@ -1202,7 +1204,7 @@
                     },
                     {
                         "heading": "Code Review & Quality Assurance",
-                        "content": "AI-generated code always undergoes rigorous validation:\n\n- **Manual Review**: Every AI suggestion is critically reviewed before acceptance\n- **Standards Compliance**: I verify adherence to company coding conventions, security policies, and performance requirements\n- **AI-Assisted Code Reviews**: Copilot helps identify potential issues, suggest improvements, and validate against best practices during PR reviews"
+                        "content": "AI-generated code always undergoes rigorous validation:\n\n- **Manual Review**: Every AI suggestion is critically reviewed before acceptance\n- **Standards Compliance**: I verify adherence to project coding conventions, security policies, and performance requirements\n- **AI-Assisted Code Reviews**: Copilot helps identify potential issues, suggest improvements, and validate against best practices during PR reviews"
                     },
                     {
                         "heading": "CI/CD Pipeline Automation",
@@ -1268,7 +1270,7 @@
                     },
                     {
                         "heading": "Revue de code et assurance qualité",
-                        "content": "Le code généré par IA subit toujours une validation rigoureuse :\n\n- **Revue manuelle** : Chaque suggestion IA est examinée de manière critique avant acceptation\n- **Conformité aux standards** : Je vérifie l'adhésion aux conventions de codage de l'entreprise, politiques de sécurité et exigences de performance\n- **Revues de code assistées par IA** : Copilot aide à identifier les problèmes potentiels, suggérer des améliorations et valider par rapport aux bonnes pratiques lors des revues de PR"
+                        "content": "Le code généré par IA subit toujours une validation rigoureuse :\n\n- **Revue manuelle** : Chaque suggestion IA est examinée de manière critique avant acceptation\n- **Conformité aux standards** : Je vérifie l'adhésion aux conventions de codage du projet, politiques de sécurité et exigences de performance\n- **Revues de code assistées par IA** : Copilot aide à identifier les problèmes potentiels, suggérer des améliorations et valider par rapport aux bonnes pratiques lors des revues de PR"
                     },
                     {
                         "heading": "Automatisation du pipeline CI/CD",
@@ -1449,7 +1451,7 @@
             "items": [
                 "Led complex architecture overhauls, including the move to an event-driven architecture for scalability and resilience.",
                 "Tech Lead within teams of 5 to 9 developers, on business-critical, high-volume public sector applications.",
-                "GenAI Champion: rolled out GitHub Copilot and SovBox, Capgemini’s sovereign agentic AI, across several projects, with shared best practices.",
+                "GenAI Champion on the ASP and MAASA SINEMA projects: led the integration of SovBox, Capgemini’s sovereign agentic AI, from beta testing to deployment for every team.",
                 "Pre-sales for a major airline-sector client, with teams in India: setting up a team to train developers on GitHub Copilot.",
                 "Handled blocking critical incidents and coordinated releases.",
                 "Conducted dozens of technical interviews to assess developer candidates, and estimated project costs."
@@ -1461,7 +1463,7 @@
             "items": [
                 "Conduite de refontes architecturales complexes, dont la transition vers une architecture événementielle pour gagner en scalabilité et en résilience.",
                 "Tech Lead au sein d’équipes de 5 à 9 développeurs, sur des applications critiques à fort volume du secteur public.",
-                "Champion GenAI : intégration de GitHub Copilot et de SovBox, l’IA agentique souveraine de Capgemini, sur plusieurs projets, avec des bonnes pratiques partagées.",
+                "Champion GenAI sur les projets ASP et MAASA SINEMA : pilotage de l’intégration de SovBox, l’IA agentique souveraine de Capgemini, des bêta-tests au déploiement pour toutes les équipes.",
                 "Avant-vente pour un grand compte du secteur aérien, avec des équipes en Inde : création d’une équipe chargée de former les développeurs à GitHub Copilot.",
                 "Gestion des anomalies critiques bloquantes et coordination des livraisons.",
                 "Des dizaines d’entretiens techniques menés pour évaluer des candidats développeurs, et chiffrage des projets."

@@ -1,6 +1,6 @@
 # Hamza Elyoubi - Portfolio
 
-Welcome to my professional portfolio. It presents my experience as a Senior Java Software Engineer and Tech Lead, including professional AI-assisted engineering with GitHub Copilot and SovBox, Capgemini's sovereign agentic AI, plus personal project practice with Codex, Claude Code, and Cursor. The portfolio is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
+Welcome to my professional portfolio. It presents my experience as a Senior Java Software Engineer and Tech Lead, including professional AI-assisted engineering with SovBox, Capgemini's sovereign agentic AI, plus personal project practice with Codex, Claude Code, Cursor, and GitHub Copilot. The portfolio is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
 ## Table of Contents
 

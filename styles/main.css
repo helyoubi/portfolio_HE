@@ -941,6 +941,10 @@ body.career-lightbox-open {
     transition: transform var(--transition-fast), border-color var(--transition-fast);
 }
 
+.ai-tool-card:only-child {
+    grid-column: 1 / -1;
+}
+
 .ai-tool-card:hover {
     transform: translateY(-2px);
     border-color: var(--ai-accent-border);

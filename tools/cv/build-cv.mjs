@@ -24,7 +24,7 @@ const cvs = {
             ['Leadership', 'conception technique, choix d’architecture, mentoring, coaching, partage de bonnes pratiques']
         ],
         aiTitle: 'IA & outils',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. SovBox, l’IA agentique souveraine de Capgemini (modèles Mistral AI). Usage de Claude Code et Codex pour le développement assisté par IA. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
+        ai: 'GenAI Champion sur ASP et MAASA SINEMA : pilotage de l’intégration de SovBox, l’IA agentique souveraine de Capgemini (modèles Mistral AI), des bêta-tests au déploiement pour toutes les équipes. GitHub Copilot Expert Certified. Usage personnel de Claude Code, Codex et GitHub Copilot. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, déc. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Formation',
         education: [
@@ -36,7 +36,7 @@ const cvs = {
         scan: 'Scanner pour voir le portfolio',
         experienceTitle: 'Expérience professionnelle',
         experience: [
-            ['Tech Lead Java | Capgemini, Nantes | Mai 2026 - Aujourd’hui', 'Programme MASA SINEMA - Ministère de l’Agriculture', 'Java 21 | Quarkus | Kafka | Kubernetes | Jenkins | Argo CD | Rancher | SonarQube', [
+            ['Tech Lead Java | Capgemini, Nantes | Mai 2026 - Aujourd’hui', 'Programme MAASA SINEMA - Ministère de l’Agriculture', 'Java 21 | Quarkus | Kafka | Kubernetes | Jenkins | Argo CD | Rancher | SonarQube', [
                 'Leadership technique auprès de 6 développeurs, avec une implication directe dans la conception, le développement et les revues de code.',
                 'Participation, en tant que Tech Lead, aux réunions et ateliers client pour les choix de technologies et de solutions sur les projets Build. Contribution au backend Java 21 / Quarkus, avec Kafka et Kubernetes.',
                 'Accompagnement de l’équipe sur la qualité du code, les bonnes pratiques et la résolution de sujets techniques complexes.',
@@ -70,7 +70,7 @@ const cvs = {
             ['Leadership', 'technical design, architecture decisions, mentoring, coaching, knowledge sharing']
         ],
         aiTitle: 'AI & tools',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. SovBox, Capgemini’s sovereign agentic AI (Mistral AI models). AI-assisted development with Claude Code and Codex. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
+        ai: 'GenAI Champion on ASP and MAASA SINEMA: led the integration of SovBox, Capgemini’s sovereign agentic AI (Mistral AI models), from beta testing to deployment for every team. GitHub Copilot Expert Certified. Personal projects with Claude Code, Codex and GitHub Copilot. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, Dec. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Education',
         education: [
@@ -82,7 +82,7 @@ const cvs = {
         scan: 'Scan to view the portfolio',
         experienceTitle: 'Professional experience',
         experience: [
-            ['Java Tech Lead | Capgemini, Nantes | May 2026 - Present', 'MASA SINEMA program - French Ministry of Agriculture', 'Java 21 | Quarkus | Kafka | Kubernetes | Jenkins | Argo CD | Rancher | SonarQube', [
+            ['Java Tech Lead | Capgemini, Nantes | May 2026 - Present', 'MAASA SINEMA program - French Ministry of Agriculture', 'Java 21 | Quarkus | Kafka | Kubernetes | Jenkins | Argo CD | Rancher | SonarQube', [
                 'Lead 6 developers on technical matters, with hands-on involvement in design, development and code reviews.',
                 'Take part in client meetings and workshops on technology and solution choices for new projects. Contribute to the Java 21 / Quarkus backend, with Kafka and Kubernetes.',
                 'Support the team on code quality, best practices and complex technical issues.',
