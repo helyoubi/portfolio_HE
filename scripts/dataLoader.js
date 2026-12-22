@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1852';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1852';
+import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1908';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1908';
 
 export async function loadPortfolioData() {
     try {
@@ -31,7 +31,6 @@ export async function initializePortfolio(language) {
 
     const personalInfo = data.personalInfo;
     const highlights = document.body.dataset.page === "ai-expertise" ? null : renderHomeHighlights(data, language);
-    const education = data.education[language];
     const aiExpertise = data.aiExpertise[language];
     const careerHighlight = personalInfo.careerHighlight;
     const careerHighlightContent = careerHighlight?.[language];
@@ -243,24 +242,7 @@ export async function initializePortfolio(language) {
             </div>
         </section>
 
-        <section id="education">
-            <h2 class="section-title">${language === 'fr' ? 'Éducation' : 'Education'}</h2>
-            <div class="education-container">
-                ${education.sort((a, b) => {
-                    // Extract years for sorting (descending)
-                    const getYear = str => {
-                        const match = str.match(/(\d{4})/g);
-                        return match ? Math.max(...match.map(Number)) : 0;
-                    };
-                    return getYear(b.degrees.join(' ')) - getYear(a.degrees.join(' '));
-                }).map(edu => `
-                    <div class="education-card">
-                        <h3>${edu.institution}</h3>
-                        <p>${edu.degrees.join(', ')}</p>
-                    </div>
-                `).join('')}
-            </div>
-        </section>
+        ${renderEducation(data, language)}
 
         <!-- Trainings section moved to separate page: trainings.html -->
 
@@ -276,6 +258,10 @@ export async function initializePortfolio(language) {
                 <a class="contact-channel" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-linkedin" aria-hidden="true"></i>
                     <span>LinkedIn</span>
+                </a>
+                <a class="contact-channel" href="https://github.com/helyoubi" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
                 </a>
                 <span class="contact-channel contact-channel--static">
                     <i class="fas fa-location-dot" aria-hidden="true"></i>

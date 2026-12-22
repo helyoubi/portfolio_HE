@@ -2,7 +2,7 @@
 // Renders the homepage blocks from the real data, in both languages.
 
 import { readFileSync } from 'node:fs';
-import { projectId, renderExperience, renderHomeHighlights, renderSkills } from '../scripts/homeHighlights.js';
+import { projectId, renderEducation, renderExperience, renderHomeHighlights, renderSkills } from '../scripts/homeHighlights.js';
 
 const data = JSON.parse(readFileSync(new URL('../data/portfolioData.json', import.meta.url), 'utf-8'));
 
@@ -12,8 +12,16 @@ describe.each(['fr', 'en'])('homeHighlights.js (%s)', language => {
     expect(document.querySelectorAll('.xp-role').length).toBe(data.experience[language].length);
     const names = [...document.querySelectorAll('.xp-company h3')].map(node => node.textContent);
     expect(new Set(names).size).toBe(names.length);
-    expect(document.querySelectorAll('.xp-early .xp-role').length)
-      .toBe(data.experience[language].filter(role => role.early).length);
+    expect(document.querySelectorAll('.xp-highlights').length).toBe(1);
+    expect(document.querySelectorAll('.xp-client').length).toBe(data.experience[language].length);
+  });
+
+  test('shows main degrees first and folds the others without losing any', () => {
+    document.body.innerHTML = renderEducation(data, language);
+    const total = data.education[language].length;
+    const folded = document.querySelectorAll('.fold .education-card').length;
+    expect(document.querySelectorAll('.education-card').length).toBe(total);
+    expect(total - folded).toBe(3);
   });
 
   test('renders all skills and highlights the whole core stack', () => {

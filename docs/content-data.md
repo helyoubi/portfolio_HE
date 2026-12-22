@@ -41,7 +41,9 @@ Images dans `data/projects/<slug>/`. Le rendu modal est automatique via [modal-g
 
 ### Expérience
 - `stack` : tableau de tags, séparé de `achievements` (ne plus écrire de ligne « Stack : … »).
-- `early: true` : poste replié dans « Début de parcours ».
+- `client` : projet et client, affichés sous le poste et dans « Poste actuel ».
+- `experienceHighlights` : faits marquants affichés en tête du bloc de l'entreprise `company`.
+- `education[].main: true` : diplôme visible ; les autres sont repliés.
 - Les postes consécutifs d'une même `company` sont regroupés ; la première entrée alimente « Poste actuel ».
 
 ### Compétences

@@ -16,6 +16,7 @@ function renderCurrentRole(data, language) {
             <p class="current-role__label">${escapeHtml(copy.currentRole)}</p>
             <h2 id="current-role-title">${escapeHtml(role.position)}</h2>
             <p class="current-role__meta">${escapeHtml(role.company)} · ${escapeHtml(role.duration)}</p>
+            ${role.client ? `<p><strong>${escapeHtml(role.client)}</strong></p>` : ''}
             <p>${escapeHtml(role.achievements[0])}</p>
             <h3>${escapeHtml(copy.coreStack)}</h3>
             <ul class="project-stack">${renderTags(data.technicalExpertise.core)}</ul>
@@ -27,13 +28,14 @@ function renderRole(role) {
     return `<li class="xp-role">
                     <h4>${escapeHtml(role.position)}</h4>
                     <p class="xp-duration">${escapeHtml(role.duration)}</p>
+                    ${role.client ? `<p class="xp-client">${escapeHtml(role.client)}</p>` : ''}
                     <ul class="xp-achievements">${role.achievements.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
                     ${role.stack ? `<ul class="project-stack" aria-label="Stack">${renderTags(role.stack)}</ul>` : ''}
                 </li>`;
 }
 
 // Consecutive roles at the same company share one block and one overall period.
-function renderCompanies(roles, slotCompany, slot) {
+function renderCompanies(roles, highlights, milestone) {
     const companies = [];
     roles.forEach(role => {
         const last = companies.at(-1);
@@ -43,31 +45,50 @@ function renderCompanies(roles, slotCompany, slot) {
     return companies.map(({ name, roles }) => {
         const start = roles.at(-1).duration.split(' - ')[0];
         const end = roles[0].duration.split(' - ')[1];
+        const featured = highlights?.company === name;
         return `<article class="xp-company">
                 <header class="xp-company__header">
                     <h3>${escapeHtml(name)}</h3>
                     ${roles.length > 1 ? `<p class="xp-duration">${escapeHtml(start)} - ${escapeHtml(end)}</p>` : ''}
                 </header>
+                ${featured ? `<div class="xp-highlights">
+                    <h4>${escapeHtml(highlights.title)}</h4>
+                    <ul class="xp-achievements">${highlights.items.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
+                </div>` : ''}
                 <ol class="xp-roles">${roles.map(renderRole).join('')}</ol>
-                ${name === slotCompany ? slot : ''}
+                ${featured ? milestone : ''}
             </article>`;
     }).join('');
 }
 
-// `milestone` is optional trusted markup shown inside the current employer's block.
+// `milestone` is optional trusted markup shown inside the highlighted employer's block.
 export function renderExperience(data, language, milestone = '') {
     const copy = data.homepage[language];
-    const roles = data.experience[language];
-    const early = roles.filter(role => role.early);
     return `<section id="experience">
             <h2 class="section-title">${escapeHtml(copy.experienceTitle)}</h2>
             <div class="xp">
-                ${renderCompanies(roles.filter(role => !role.early), roles[0].company, milestone)}
-                ${early.length ? `<details class="xp-early">
-                    <summary>${escapeHtml(copy.earlyExperience)} (${early.length})</summary>
-                    ${renderCompanies(early)}
-                </details>` : ''}
+                ${renderCompanies(data.experience[language], data.experienceHighlights?.[language], milestone)}
             </div>
+        </section>`;
+}
+
+export function renderEducation(data, language) {
+    const copy = data.homepage[language];
+    const cards = items => `<div class="education-container">${items.map(item => `
+                <div class="education-card">
+                    <h3>${escapeHtml(item.institution)}</h3>
+                    <p>${escapeHtml(item.degrees.join(', '))}</p>
+                </div>`).join('')}
+            </div>`;
+    const main = data.education[language].filter(item => item.main);
+    const others = data.education[language].filter(item => !item.main);
+    return `<section id="education">
+            <h2 class="section-title">${escapeHtml(copy.educationTitle)}</h2>
+            ${cards(main)}
+            ${others.length ? `<details class="fold">
+                <summary>${escapeHtml(copy.otherDegrees)} (${others.length})</summary>
+                ${cards(others)}
+            </details>` : ''}
         </section>`;
 }
 
