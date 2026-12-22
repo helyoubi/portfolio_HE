@@ -11,7 +11,7 @@
 - `scripts/dataLoader.js`: Loads and renders all dynamic content, handles pagination, language switching, and section updates.
 - `scripts/main.js`: Handles navigation menu highlighting, scroll-to-top, and section visibility.
 - `scripts/themeToggle.js`: Manages dark/light theme switching and persists user preference.
-- `scripts/formHandler.js`: Handles contact form submission (uses Formspree, no backend code).
+- `scripts/contact.js`: Copy-email button of the contact section.
 - `styles/`: Contains all CSS, with `main.css` for layout, `themes.css` for theme variables, and `layout.css` for responsive design.
 
 ## Developer Workflows
@@ -28,7 +28,6 @@
 - Use only ES module syntax in all test files (`.mjs`).
 
 ## Integration Points
-- **Formspree**: Contact form posts directly to Formspree endpoint (see `formHandler.js`).
 - **Font Awesome**: Used for icons, loaded via CDN in `index.html`.
 - **GitHub Actions**: Workflow defined in `.github/workflows/test.yml` for CI/CD.
 

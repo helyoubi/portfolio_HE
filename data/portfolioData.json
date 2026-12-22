@@ -15,8 +15,8 @@
             "en": "Over 9 years in software development since October 2017, apprenticeships included, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
         "resume": {
-            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222c",
-            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222c"
+            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222d",
+            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222d"
         },
         "profileImage": "assets/images/profile-portrait.jpg",
         "careerHighlight": {
@@ -127,7 +127,7 @@
                 "achievements": [
                     "Technical leadership contributing to the evolution and modernization of mission-critical high-volume applications",
                     "Mentored 5 junior developers through code reviews, technical coaching and shared engineering practices.",
-                    "GenAI champion for the department, responsible for adoption of development assistance tools (GitHub Copilot, Codestral)",
+                    "GenAI champion for the department, responsible for adoption of development assistance tools (GitHub Copilot, SovBox)",
                     "Code reviews, technical specifications, and CI/CD pipeline supervision"
                 ],
                 "stack": [
@@ -244,7 +244,7 @@
                 "achievements": [
                     "Contribution à l'évolution et à la modernisation d'applications critiques à forte volumétrie dans un environnement à fortes contraintes métier",
                     "Accompagnement et montée en compétences de 5 développeurs juniors, revues de code et partage des bonnes pratiques.",
-                    "Référent GenAI du pôle, responsable de l'adoption des outils d'assistance au développement (GitHub Copilot, Codestral)",
+                    "Référent GenAI du pôle, responsable de l'adoption des outils d'assistance au développement (GitHub Copilot, SovBox)",
                     "Réalisation de revues de code, rédaction des spécifications techniques et supervision des pipelines CI/CD"
                 ],
                 "stack": [
@@ -658,7 +658,7 @@
             "evidence": [
                 {
                     "title": "Team adoption",
-                    "description": "GenAI Champion: rolled out GitHub Copilot and SovBox across several Capgemini projects, and worked on pre-sales for a Copilot developer training program for a major airline-sector client."
+                    "description": "GenAI Champion: rolled out GitHub Copilot and SovBox, Capgemini’s sovereign agentic AI, across several projects, and worked on pre-sales for a Copilot developer training program for a major airline-sector client."
                 },
                 {
                     "title": "Context-aware practice",
@@ -679,13 +679,8 @@
                 },
                 {
                     "name": "SovBox",
-                    "role": "Capgemini internal solution",
-                    "description": "Internal development assistant used within the company’s approved environment."
-                },
-                {
-                    "name": "Codestral (Mistral AI)",
-                    "role": "Team adoption",
-                    "description": "Supported the adoption of Codestral across development teams as part of the GenAI champion role."
+                    "role": "Capgemini’s sovereign agentic AI",
+                    "description": "Coding agent built by Capgemini from a fork of OpenCode. It runs on Mistral AI models for sovereignty reasons. I support its adoption as part of the GenAI champion role."
                 }
             ],
             "personalToolsTitle": "Tools used on personal projects",
@@ -743,7 +738,7 @@
             "evidence": [
                 {
                     "title": "Adoption en équipe",
-                    "description": "Champion GenAI : intégration de GitHub Copilot et de SovBox sur plusieurs projets Capgemini, et avant-vente d’un dispositif de formation des développeurs à Copilot pour un grand compte du secteur aérien."
+                    "description": "Champion GenAI : intégration de GitHub Copilot et de SovBox, l’IA agentique souveraine de Capgemini, sur plusieurs projets, et avant-vente d’un dispositif de formation des développeurs à Copilot pour un grand compte du secteur aérien."
                 },
                 {
                     "title": "Pratique adaptée au contexte",
@@ -764,13 +759,8 @@
                 },
                 {
                     "name": "SovBox",
-                    "role": "Solution interne Capgemini",
-                    "description": "Assistant de développement interne utilisé dans l’environnement approuvé de l’entreprise."
-                },
-                {
-                    "name": "Codestral (Mistral AI)",
-                    "role": "Adoption en équipe",
-                    "description": "Accompagnement de l’adoption de Codestral auprès des équipes de développement dans le cadre du rôle de référent GenAI."
+                    "role": "IA agentique souveraine de Capgemini",
+                    "description": "Agent de développement conçu par Capgemini à partir d’un fork d’OpenCode. Il s’appuie sur les modèles de Mistral AI, pour des raisons de souveraineté. J’accompagne son adoption dans le cadre du rôle de référent GenAI."
                 }
             ],
             "personalToolsTitle": "Outils utilisés sur mes projets personnels",
@@ -1459,7 +1449,7 @@
             "items": [
                 "Led complex architecture overhauls, including the move to an event-driven architecture for scalability and resilience.",
                 "Tech Lead within teams of 5 to 9 developers, on business-critical, high-volume public sector applications.",
-                "GenAI Champion: rolled out GitHub Copilot and SovBox across several Capgemini projects, with shared best practices.",
+                "GenAI Champion: rolled out GitHub Copilot and SovBox, Capgemini’s sovereign agentic AI, across several projects, with shared best practices.",
                 "Pre-sales for a major airline-sector client, with teams in India: setting up a team to train developers on GitHub Copilot.",
                 "Handled blocking critical incidents and coordinated releases.",
                 "Conducted dozens of technical interviews to assess developer candidates, and estimated project costs."
@@ -1471,7 +1461,7 @@
             "items": [
                 "Conduite de refontes architecturales complexes, dont la transition vers une architecture événementielle pour gagner en scalabilité et en résilience.",
                 "Tech Lead au sein d’équipes de 5 à 9 développeurs, sur des applications critiques à fort volume du secteur public.",
-                "Champion GenAI : intégration de GitHub Copilot et de SovBox sur plusieurs projets Capgemini, avec des bonnes pratiques partagées.",
+                "Champion GenAI : intégration de GitHub Copilot et de SovBox, l’IA agentique souveraine de Capgemini, sur plusieurs projets, avec des bonnes pratiques partagées.",
                 "Avant-vente pour un grand compte du secteur aérien, avec des équipes en Inde : création d’une équipe chargée de former les développeurs à GitHub Copilot.",
                 "Gestion des anomalies critiques bloquantes et coordination des livraisons.",
                 "Des dizaines d’entretiens techniques menés pour évaluer des candidats développeurs, et chiffrage des projets."

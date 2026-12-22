@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1939';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1939';
+import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1958';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1958';
 
 export async function loadPortfolioData() {
     try {
@@ -250,40 +250,36 @@ export async function initializePortfolio(language) {
 
         <section id="contact" class="contact">
             <h2 class="section-title">${language === 'fr' ? 'Contactez-moi' : 'Get in Touch'}</h2>
-            <div class="contact-channels">
-                <a class="contact-channel" href="mailto:${personalInfo.email}">
-                    <i class="fas fa-envelope" aria-hidden="true"></i>
-                    <span>${personalInfo.email}</span>
-                </a>
-                <a class="contact-channel" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-linkedin" aria-hidden="true"></i>
-                    <span>LinkedIn</span>
-                </a>
-                <a class="contact-channel" href="https://github.com/helyoubi" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github" aria-hidden="true"></i>
-                    <span>GitHub</span>
-                </a>
-                <span class="contact-channel contact-channel--static">
-                    <i class="fas fa-location-dot" aria-hidden="true"></i>
-                    <span>Nantes, France</span>
-                </span>
+            <div class="contact-card">
+                <p class="contact-card__intro">${language === 'fr' ? 'Un poste, une mission ou une question ? Écrivez-moi directement.' : 'A role, a project or a question? Email me directly.'}</p>
+                <p class="contact-card__email">${personalInfo.email}</p>
+                <div class="contact-channels">
+                    <a class="contact-channel contact-channel--primary" href="mailto:${personalInfo.email}">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <span>${language === 'fr' ? 'M’écrire un e-mail' : 'Send me an email'}</span>
+                    </a>
+                    <button type="button" class="contact-channel" data-copy-email="${personalInfo.email}">
+                        <i class="fas fa-copy" aria-hidden="true"></i>
+                        <span>${language === 'fr' ? 'Copier l’adresse' : 'Copy address'}</span>
+                    </button>
+                </div>
+                <p class="contact-status" role="status" aria-live="polite"></p>
+                <div class="contact-channels">
+                    <a class="contact-channel" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a class="contact-channel" href="https://github.com/helyoubi" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a class="contact-channel" href="${personalInfo.resume[language]}" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                        <span>${language === 'fr' ? 'CV (PDF)' : 'Résumé (PDF)'}</span>
+                    </a>
+                </div>
+                <p class="contact-card__location"><i class="fas fa-location-dot" aria-hidden="true"></i> Nantes, France</p>
             </div>
-            <form id="contactForm" action="https://formspree.io/f/mpwqdrdd" method="POST">
-                <div class="form-group">
-                    <label for="name">${language === 'fr' ? 'Nom' : 'Name'}</label>
-                    <input type="text" id="name" name="name" autocomplete="name" maxlength="120" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">${language === 'fr' ? 'Email' : 'Email'}</label>
-                    <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">${language === 'fr' ? 'Message' : 'Message'}</label>
-                    <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" required></textarea>
-                </div>
-                <button type="submit" class="cta-btn">${language === 'fr' ? 'Envoyer le message' : 'Send Message'}</button>
-                <p class="form-status" role="status" aria-live="polite"></p>
-            </form>
         </section>
         ${milestoneDialog}
     `;

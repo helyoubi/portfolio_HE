@@ -1,6 +1,6 @@
 # Hamza Elyoubi - Portfolio
 
-Welcome to my professional portfolio. It presents my experience as a Senior Java Software Engineer and Tech Lead, including professional AI-assisted engineering with GitHub Copilot and Capgemini's internal SovBox solution, plus personal project practice with Codex, Claude Code, and Cursor. The portfolio is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
+Welcome to my professional portfolio. It presents my experience as a Senior Java Software Engineer and Tech Lead, including professional AI-assisted engineering with GitHub Copilot and SovBox, Capgemini's sovereign agentic AI, plus personal project practice with Codex, Claude Code, and Cursor. The portfolio is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
 ## Table of Contents
 
@@ -30,15 +30,14 @@ I am Hamza Elyoubi, a Technical Leader with over 9 years of experience in softwa
 - **Professional Experience**: Timeline of positions and achievements.
 - **Technical Skills & Projects**: Overview of skills, frameworks, and project showcases.
 - **Generative AI Expertise**: Professional practices, tools, delivery workflow, and engineering guardrails for AI-assisted development.
-- **Contact Form**: Contact via Formspree integration.
+- **Direct Contact**: Email link, copy-address button, LinkedIn, GitHub and résumé.
 
 ## Technologies Used
 
 - **HTML5**
 - **CSS3** (with `main.css`, `themes.css`, `layout.css`)
-- **JavaScript** (modular, with `dataLoader.js`, `main.js`, `themeToggle.js`, `formHandler.js`)
+- **JavaScript** (modular, with `dataLoader.js`, `main.js`, `themeToggle.js`, `contact.js`)
 - **Font Awesome** (icons)
-- **Formspree** (contact form)
 - **Jest** (testing)
 - **GitHub Actions** (CI/CD)
 
@@ -68,7 +67,6 @@ I am Hamza Elyoubi, a Technical Leader with over 9 years of experience in softwa
 
 ## Integration Points
 
-- **Formspree**: Contact form posts directly to Formspree endpoint.
 - **Font Awesome**: Icons via CDN in `index.html`.
 - **GitHub Actions**: Workflow in `.github/workflows/test.yml` for CI/CD.
 

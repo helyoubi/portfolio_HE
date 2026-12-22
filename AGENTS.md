@@ -16,7 +16,7 @@ Avant **toute génération ou modification de code**, lire l'agent d'instruction
 | [docs/i18n.md](docs/i18n.md) | Traductions, switch FR/EN, libellés statiques ou dynamiques |
 | [docs/navigation.md](docs/navigation.md) | Menu, hamburger mobile, sous-menus, ancres, smooth scroll |
 | [docs/modal-gallery.md](docs/modal-gallery.md) | Modal projet, galerie d'images, lightbox, focus trap |
-| [docs/forms.md](docs/forms.md) | Formulaire de contact, validation, Formspree |
+| [docs/contact.md](docs/contact.md) | Section contact, e-mail, copie de l’adresse |
 | [docs/pwa-cache.md](docs/pwa-cache.md) | Service worker, manifest, cache busting `?v=...` |
 | [docs/accessibility.md](docs/accessibility.md) | ARIA, navigation clavier, contraste, lecteurs d'écran |
 | [docs/testing.md](docs/testing.md) | Tests Jest `.mjs`, schéma JSON |
@@ -62,7 +62,7 @@ This is a **static portfolio website** built with vanilla HTML, CSS, and JavaScr
 - `dataLoader.js` - Fetches and processes portfolio data
 - `main.js` - DOM interactions, smooth scrolling, section reveals
 - `themeToggle.js` - Dark/light theme management with localStorage
-- `formHandler.js` - Contact form integration with Formspree
+- `contact.js` - Copy-email button of the contact section
 
 **Progressive Enhancement**: The site loads with basic HTML structure, then JavaScript modules enhance it with dynamic content, theme switching, and interactive features.
 
@@ -85,7 +85,6 @@ This is a **static portfolio website** built with vanilla HTML, CSS, and JavaScr
 
 ## Integration Points
 
-- **Formspree**: Contact form posts directly to external service
 - **Font Awesome**: Icons loaded via CDN
 - **GitHub Actions**: CI/CD pipeline runs HTML validation and Jest tests
 - **PWA Support**: Includes service worker (`sw.js`) and manifest for offline functionality
@@ -145,10 +144,10 @@ This is a **static portfolio website** built with vanilla HTML, CSS, and JavaScr
   - Body scroll lock during modal display
   - Responsive and touch-friendly
 
-### 6. **Form Integration**
-- **Implementation**: [scripts/formHandler.js](scripts/formHandler.js)
-- **Service**: Formspree for contact form submissions
-- **Features**: Form validation, submission feedback, error handling
+### 6. **Contact Section**
+- **Implementation**: markup in [scripts/dataLoader.js](scripts/dataLoader.js), copy button in [scripts/contact.js](scripts/contact.js)
+- **Features**: Direct email link, copy-address button with visible feedback, LinkedIn, GitHub and résumé links
+- **Note**: No contact form and no third-party form service
 
 ### 7. **User Experience Enhancements**
 - **Smooth Scrolling**: Anchor links with smooth scroll behavior ([scripts/main.js](scripts/main.js):22-36)

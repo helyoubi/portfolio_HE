@@ -24,7 +24,7 @@ const cvs = {
             ['Leadership', 'conception technique, choix d’architecture, mentoring, coaching, partage de bonnes pratiques']
         ],
         aiTitle: 'IA & outils',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. Usage de Claude Code et Codex pour le développement assisté par IA. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
+        ai: 'GenAI Champion, GitHub Copilot Expert Certified. SovBox, l’IA agentique souveraine de Capgemini (modèles Mistral AI). Usage de Claude Code et Codex pour le développement assisté par IA. Avant-vente d’un dispositif de formation à GitHub Copilot pour un grand compte du secteur aérien, avec des équipes en Inde.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, déc. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Formation',
         education: [
@@ -70,7 +70,7 @@ const cvs = {
             ['Leadership', 'technical design, architecture decisions, mentoring, coaching, knowledge sharing']
         ],
         aiTitle: 'AI & tools',
-        ai: 'GenAI Champion, GitHub Copilot Expert Certified. AI-assisted development with Claude Code and Codex. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
+        ai: 'GenAI Champion, GitHub Copilot Expert Certified. SovBox, Capgemini’s sovereign agentic AI (Mistral AI models). AI-assisted development with Claude Code and Codex. Pre-sales for a GitHub Copilot training program for a major airline-sector client, with teams in India.',
         certifications: ['Claude Certified Associate – Foundations (Anthropic, Dec. 2026)', 'GitHub Copilot Certification', 'PSM I - Professional Scrum Master (Scrum.org)', 'Claude Code in Action'],
         educationTitle: 'Education',
         education: [

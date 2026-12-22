@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio-cache-v20261222T1939';
+const CACHE_NAME = 'portfolio-cache-v20261222T1958';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -15,7 +15,7 @@ const ASSETS_TO_CACHE = [
     './scripts/themeToggle.js',
     './scripts/dataLoader.js',
     './scripts/homeHighlights.js',
-    './scripts/formHandler.js',
+    './scripts/contact.js',
     './scripts/hamburgerMenu.js',
     './scripts/languageManager.js',
     './scripts/pageLoader.js',
@@ -84,7 +84,7 @@ self.addEventListener('activate', event => {
 
 // Fetch event
 self.addEventListener('fetch', event => {
-    // Only intercept GETs — leave POST (Formspree, etc.) to the network.
+    // Only intercept GETs — leave other methods to the network.
     if (event.request.method !== 'GET') return;
 
     const url = event.request.url;

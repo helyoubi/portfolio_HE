@@ -36,7 +36,6 @@ git push               # GitHub Pages déploie
 
 **Ne PAS cacher** :
 - `data/portfolioData.json` si l'on veut un contenu toujours frais (ou stratégie network-first)
-- Réponses Formspree
 - Réponses avec `response.redirected === true`
 
 ## Manifest checklist

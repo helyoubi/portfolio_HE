@@ -40,7 +40,7 @@ describe('monModule', () => {
 | Fichier | Couvre |
 |---|---|
 | `dataLoader.test.mjs` | Chargement et rendu des données |
-| `formHandler.test.mjs` | Formulaire de contact |
+| `contact.test.mjs` | Copie de l’adresse e-mail |
 | `hamburgerMenu.test.mjs` | Menu mobile |
 | `languageManager.test.mjs` | Switch FR/EN |
 | `main.test.mjs` | Smooth scroll, scroll-to-top |
