@@ -88,8 +88,8 @@ describe('portfolioData.json — multilingual integrity', () => {
     });
   });
 
-  test('resume path is set and points to a pdf', () => {
-    const resumePath = data.personalInfo.resume.split('?')[0];
+  test.each(['fr', 'en'])('%s resume path points to an existing pdf', language => {
+    const resumePath = data.personalInfo.resume[language].split('?')[0];
     expect(resumePath).toMatch(/\.pdf$/);
     expect(existsSync(resolve(__dirname, '..', resumePath))).toBe(true);
   });

@@ -1,7 +1,7 @@
 // howtoLoader.js - Loads and manages HowTo content
 import { getCurrentLanguage, initializeLanguageSwitcher } from './languageManager.js';
 import { initializeThemeToggle } from './themeToggle.js';
-import { initializeHamburgerMenu, updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1908';
+import { initializeHamburgerMenu, updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1916';
 
 let portfolioData = null;
 let currentTab = 'github-copilot';

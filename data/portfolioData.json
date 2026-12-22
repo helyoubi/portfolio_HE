@@ -14,8 +14,11 @@
             "fr": "Plus de 9 ans en développement logiciel depuis octobre 2017, alternance comprise, avec un rôle de Tech Lead depuis octobre 2022. Chez Capgemini, j’accompagne 6 développeurs tout en concevant et développant des applications Java, Spring Boot et Quarkus, avec Kafka, Kubernetes et Angular selon les missions. Je privilégie une architecture maintenable, la qualité du code et des livraisons fiables.",
             "en": "Over 9 years in software development since October 2017, apprenticeships included, with a Tech Lead role since October 2022. At Capgemini, I support 6 developers while designing and building Java, Spring Boot and Quarkus applications, with Kafka, Kubernetes and Angular depending on the assignment. I focus on maintainable architecture, code quality and reliable delivery."
         },
-        "resume": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20260926",
-        "profileImage": "assets/images/profile.jpg",
+        "resume": {
+            "fr": "assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf?v=20261222",
+            "en": "assets/resumes/Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf?v=20261222"
+        },
+        "profileImage": "assets/images/profile-portrait.jpg",
         "careerHighlight": {
             "images": {
                 "front": "assets/images/career-milestone/grade-c-front.webp",
@@ -28,7 +31,7 @@
                 "hint": "A personal note from the team is waiting on the back.",
                 "quote": "Congratulations on your promotion! A wonderful recognition of your talent and your contribution to the team's success. Wishing you all the best for what's next.",
                 "frontAlt": "Front of the Capgemini Make it real postcard received for the promotion",
-                "messageAlt": "Handwritten congratulations from the Capgemini team for Hamza Elyoubi's promotion",
+                "messageAlt": "Handwritten congratulations from the Capgemini team for Hamza Elyoubi's promotion, signatures blurred",
                 "revealLabel": "Read the message",
                 "hideLabel": "See the front",
                 "expandLabel": "View full size",
@@ -43,7 +46,7 @@
                 "hint": "Un mot personnel de l'équipe m'attend au verso.",
                 "quote": "Toutes mes félicitations pour ta promotion ! Une belle reconnaissance de ton talent et de ta contribution au succès de l'équipe. Je te souhaite le meilleur pour la suite.",
                 "frontAlt": "Recto de la carte Capgemini Make it real reçue pour la promotion",
-                "messageAlt": "Message manuscrit de félicitations de l'équipe Capgemini pour la promotion de Hamza Elyoubi",
+                "messageAlt": "Message manuscrit de félicitations de l'équipe Capgemini pour la promotion de Hamza Elyoubi, signatures masquées",
                 "revealLabel": "Lire le message",
                 "hideLabel": "Voir le recto",
                 "expandLabel": "Afficher en grand",
@@ -1135,7 +1138,7 @@
             },
             {
                 "name": "English",
-                "level": "Professional proficiency"
+                "level": "Professional proficiency, EF SET C2 (82/100, 2024)"
             }
         ],
         "fr": [
@@ -1149,7 +1152,7 @@
             },
             {
                 "name": "Anglais",
-                "level": "Compétence professionnelle"
+                "level": "Compétence professionnelle, EF SET C2 (82/100, 2024)"
             }
         ]
     },

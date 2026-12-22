@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio-cache-v20261222T1908';
+const CACHE_NAME = 'portfolio-cache-v20261222T1916';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -23,7 +23,7 @@ const ASSETS_TO_CACHE = [
     './scripts/howtoLoader.js',
     './scripts/veilleLoader.js',
     './data/portfolioData.json',
-    './assets/images/profile.jpg',
+    './assets/images/profile-portrait.jpg',
     './assets/images/career-milestone/grade-c-front.webp',
     './assets/images/career-milestone/grade-c-message.webp',
     './assets/icons/favicon.svg',

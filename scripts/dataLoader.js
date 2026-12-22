@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1908';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1908';
+import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20261222T1916';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T1916';
 
 export async function loadPortfolioData() {
     try {
@@ -192,7 +192,7 @@ export async function initializePortfolio(language) {
                 <p>${personalInfo.bio[language]}</p>
                 <p class="hero-location">${personalInfo.location}</p>
                 <div class="hero-cta">
-                    <a class="cta-btn cta-primary hero-resume" href="${personalInfo.resume}" target="_blank" rel="noopener noreferrer">${language === 'fr' ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}</a>
+                    <a class="cta-btn cta-primary hero-resume" href="${personalInfo.resume[language]}" target="_blank" rel="noopener noreferrer">${language === 'fr' ? 'Consulter le CV (PDF)' : 'Read résumé (PDF)'}</a>
                     <a class="cta-btn cta-secondary" href="projects.html">${language === 'fr' ? 'Voir mes projets' : 'View my projects'}</a>
                     <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-linkedin" aria-hidden="true"></i>

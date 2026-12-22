@@ -57,3 +57,8 @@ Images dans `data/projects/<slug>/`. Le rendu modal est automatique via [modal-g
 - [ ] Images placées dans le bon dossier et nommées en kebab-case
 - [ ] Test manuel : basculer FR ↔ EN, vérifier qu'aucune entrée ne disparaît
 - [ ] Si nouvelle section : voir [navigation.md](navigation.md) et [i18n.md](i18n.md)
+
+## CV
+
+- `personalInfo.resume.fr` et `.en` pointent vers les deux PDF.
+- Leur contenu se modifie dans `tools/cv/build-cv.mjs`, puis `node tools/cv/build-cv.mjs` régénère les PDF (Chrome requis, une page chacun).

@@ -21,7 +21,7 @@ export function renderQuickNav(language, page) {
                     <summary${more.some(([href]) => href === page) ? ' class="is-current"' : ''}>${fr ? 'Plus' : 'More'}</summary>
                     <div class="quick-nav__panel">${more.map(([href, label]) => `<a href="${href}"${current(href)}>${label}</a>`).join('')}</div>
                 </details>
-                <a class="quick-nav__resume" href="assets/resumes/Hamza-Elyoubi-Tech-Lead-Java-2026.pdf" target="_blank" rel="noopener noreferrer" aria-label="${fr ? 'Consulter le CV (PDF, français)' : 'Read résumé (PDF, French)'}">CV</a>
+                <a class="quick-nav__resume" href="assets/resumes/${fr ? 'Hamza-Elyoubi-Tech-Lead-Java-2026.pdf' : 'Hamza-Elyoubi-Java-Tech-Lead-2026-EN.pdf'}" target="_blank" rel="noopener noreferrer" aria-label="${fr ? 'Consulter le CV (PDF)' : 'Read résumé (PDF)'}">CV</a>
                 <a class="quick-nav__contact" href="${home}#contact">Contact</a>
             </div>`;
 }

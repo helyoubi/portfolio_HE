@@ -27,7 +27,7 @@ const homePreview = `<!-- portfolio-preview:start -->
                 <p>${escapeHtml(profile.bio.fr)}</p>
                 <p>${escapeHtml(profile.location)}</p>
                 <div class="hero-cta">
-                    <a class="cta-btn cta-primary hero-resume" href="${escapeHtml(profile.resume)}" target="_blank" rel="noopener noreferrer">Consulter le CV (PDF, français)</a>
+                    <a class="cta-btn cta-primary hero-resume" href="${escapeHtml(profile.resume.fr)}" target="_blank" rel="noopener noreferrer">Consulter le CV (PDF)</a>
                     <a class="cta-btn cta-secondary" href="projects.html">Voir mes projets</a>
                     <a class="cta-btn cta-secondary" href="https://www.linkedin.com/in/hamza-elyoubi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
