@@ -1,5 +1,7 @@
 // modalManager.js
 import { getCurrentLanguage } from './languageManager.js';
+import { escapeHtml, renderFacts, renderProjectLinks } from './projectView.js?v=20261229T1845';
+
 export class ModalManager {
     constructor() {
         this.modal = null;
@@ -12,24 +14,14 @@ export class ModalManager {
         this.scrollPosition = 0;
         this.translations = {
             'fr': {
-                projectDetails: 'Détails du projet',
-                technologies: 'Technologies :',
-                aiAssistant: 'Assistant IA :',
-                projectLink: 'Lien du projet :',
-                projectGallery: 'Galerie du projet :',
-                visitProject: 'Visiter le projet',
-                closeModal: 'Fermer la modale',
-                close: 'Fermer'
+                problem: 'Le besoin', solution: 'La réponse', challenges: 'Choix techniques', technologies: 'Technologies',
+                aiAssistant: 'Assistants IA utilisés', role: 'Mon rôle', period: 'Période', status: 'État',
+                closeModal: 'Fermer l’étude de cas', close: 'Fermer'
             },
             'en': {
-                projectDetails: 'Project Details',
-                technologies: 'Technologies:',
-                aiAssistant: 'AI Assistant:',
-                projectLink: 'Project Link:',
-                projectGallery: 'Project Gallery:',
-                visitProject: 'Visit Project',
-                closeModal: 'Close modal',
-                close: 'Close'
+                problem: 'The need', solution: 'The answer', challenges: 'Technical choices', technologies: 'Technologies',
+                aiAssistant: 'AI assistants used', role: 'My role', period: 'Period', status: 'Status',
+                closeModal: 'Close case study', close: 'Close'
             }
         };
         // Initialize after DOM is ready
@@ -174,29 +166,20 @@ export class ModalManager {
         // Update modal title
         const modalTitle = this.modal.querySelector('#modal-title');
         if (modalTitle) {
-            modalTitle.textContent = `${t.projectDetails} - ${projectData.title}`;
+            modalTitle.textContent = projectData.title;
         }
+        const category = this.modal.querySelector('#modal-category');
+        if (category) category.textContent = projectData.category;
 
-        // Update project image
-        this.updateProjectImage(projectData);
-
-        // Update project description
-        const descElement = this.modal.querySelector('#modal-project-desc');
-        if (descElement && projectData.description) {
-            descElement.textContent = projectData.description;
-        }
-
-        // Update technologies
-        this.updateTechnologies(projectData, t);
-
-        // Update AI Assistant
-        this.updateAIAssistant(projectData, t);
-
-        // Update project link
-        this.updateProjectLink(projectData, t);
+        const story = this.modal.querySelector('#modal-story');
+        if (story) story.innerHTML = this.renderStory(projectData, t);
+        const links = this.modal.querySelector('#modal-links');
+        if (links) links.innerHTML = renderProjectLinks(projectData, this.currentLanguage);
+        const body = this.modal.querySelector('.modal-body');
+        if (body) body.scrollTop = 0;
 
         // Update gallery
-        this.updateGallery(projectData, t);
+        this.updateGallery(projectData);
 
         // Update accessibility attributes
         const closeButton = this.modal.querySelector('.modal-close');
@@ -210,88 +193,53 @@ export class ModalManager {
         }
     }
 
-    updateProjectImage(projectData) {
-        const imageContainer = this.modal.querySelector('#modal-project-image');
-        if (imageContainer && projectData.image) {
-            imageContainer.innerHTML = `
-                <img src="${projectData.image}" 
-                     alt="${projectData.title}" 
-                     class="modal-project-img">
-            `;
-        } else if (imageContainer) {
-            imageContainer.innerHTML = '';
-        }
+    renderStory(project, t) {
+        const tags = items => `<ul class="project-stack">${items.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;
+        return `<div class="case-main">
+                <p class="case-summary">${escapeHtml(project.summary)}</p>
+                <h3>${t.problem}</h3>
+                <p>${escapeHtml(project.problem)}</p>
+                <h3>${t.solution}</h3>
+                <p>${escapeHtml(project.description)}</p>
+                <h3>${t.challenges}</h3>
+                <dl class="case-choices">${project.challenges.map(item => `<div><dt>${escapeHtml(item.title)}</dt><dd>${escapeHtml(item.text)}</dd></div>`).join('')}</dl>
+            </div>
+            <aside class="case-side">
+                ${renderFacts(project.facts)}
+                <dl class="case-meta">
+                    <div><dt>${t.role}</dt><dd>${escapeHtml(project.role)}</dd></div>
+                    <div><dt>${t.period}</dt><dd>${escapeHtml(project.period)}</dd></div>
+                    <div><dt>${t.status}</dt><dd>${escapeHtml(project.availability)}</dd></div>
+                </dl>
+                <h3>${t.technologies}</h3>
+                ${tags(project.technologies)}
+                <h3>${t.aiAssistant}</h3>
+                ${tags(project.AIAssistant)}
+            </aside>`;
     }
 
-    updateTechnologies(projectData, translations) {
-        const titleElement = this.modal.querySelector('#modal-technologies-title');
-        const listElement = this.modal.querySelector('#modal-technologies-list');
-        
-        if (titleElement) {
-            titleElement.textContent = translations.technologies;
-        }
-
-        if (listElement && projectData.technologies) {
-            listElement.innerHTML = projectData.technologies.map(tech => 
-                `<span class="tech-tag">${tech}</span>`
-            ).join('');
-        }
-    }
-
-    updateAIAssistant(projectData, translations) {
-        const titleElement = this.modal.querySelector('#modal-ai-title');
-        const listElement = this.modal.querySelector('#modal-ai-list');
-        
-        if (titleElement) {
-            titleElement.textContent = translations.aiAssistant;
-        }
-
-        if (listElement && projectData.AIAssistant) {
-            listElement.innerHTML = projectData.AIAssistant.map(ai => 
-                `<span class="ai-tag">${ai}</span>`
-            ).join('');
-        }
-    }
-
-    updateProjectLink(projectData, translations) {
-        const linkContainer = this.modal.querySelector('#modal-project-link-container');
-        const titleElement = this.modal.querySelector('#modal-link-title');
-        const linkElement = this.modal.querySelector('#modal-project-link');
-        const linkTextElement = this.modal.querySelector('#modal-link-text');
-
-        if (projectData.link && projectData.link.trim() !== '') {
-            if (linkContainer) linkContainer.style.display = 'block';
-            if (titleElement) titleElement.textContent = translations.projectLink;
-            if (linkElement) {
-                linkElement.href = projectData.link;
-
-
-            }
-            if (linkTextElement) linkTextElement.textContent = translations.visitProject;
-        } else {
-            if (linkContainer) linkContainer.style.display = 'none';
-        }
-    }
-
-    updateGallery(projectData, translations) {
+    updateGallery(projectData) {
         this.currentGalleryIndex = 0;
         this.currentImages = [];
         const controls = this.modal.querySelector('#gallery-controls');
         if (controls) controls.style.display = 'none';
         const galleryContainer = this.modal.querySelector('#modal-project-gallery-container');
-        const titleElement = this.modal.querySelector('#modal-gallery-title');
         const galleryElement = this.modal.querySelector('#modal-gallery');
 
         if (projectData.gallery && projectData.gallery.length > 0) {
             if (galleryContainer) galleryContainer.style.display = 'block';
-            if (titleElement) titleElement.textContent = translations.projectGallery;
             
             if (galleryElement) {
-                galleryElement.innerHTML = projectData.gallery.map((image, index) => `
-                    <button type="button" class="gallery-item" data-index="${index}" aria-label="${this.currentLanguage === 'fr' ? 'Agrandir' : 'Enlarge'} : ${projectData.title}, ${index + 1}">
-                        <img src="${image}" alt="${projectData.title} - Image ${index + 1}" class="gallery-image" loading="lazy" decoding="async" data-lightbox-index="${index}">
+                const enlarge = this.currentLanguage === 'fr' ? 'Agrandir' : 'Enlarge';
+                galleryElement.classList.toggle('project-gallery--phone', projectData.layout === 'phone');
+                galleryElement.innerHTML = projectData.gallery.map(({ src, caption, width, height }, index) => `
+                    <button type="button" class="gallery-item" style="--ratio: ${width} / ${height}" data-index="${index}" aria-label="${enlarge} : ${escapeHtml(caption)}">
+                        <img src="${escapeHtml(src)}" alt="" width="${width}" height="${height}" class="gallery-image" decoding="async"${index > 2 ? ' loading="lazy"' : ''}>
+                        <span class="gallery-caption">${escapeHtml(caption)}</span>
                     </button>
                 `).join('');
+                galleryElement.scrollLeft = 0;
+                galleryElement.onscroll = () => this.syncGalleryDot();
 
                 // Store images for lightbox
                 this.currentImages = projectData.gallery;
@@ -325,7 +273,7 @@ export class ModalManager {
         // Create dots for navigation
         if (dotsContainer) {
             dotsContainer.innerHTML = Array.from({ length: imageCount }, (_, index) => `
-                <button class="gallery-dot ${index === 0 ? 'active' : ''}" 
+                <button type="button" class="gallery-dot ${index === 0 ? 'active' : ''}"
                         data-index="${index}" 
                         aria-label="${this.currentLanguage === 'fr' ? 'Voir l’image' : 'Go to image'} ${index + 1}">
                 </button>
@@ -354,22 +302,36 @@ export class ModalManager {
 
     goToGallerySlide(index) {
         const gallery = this.modal.querySelector('#modal-gallery');
-        const dots = this.modal.querySelectorAll('.gallery-dot');
         
         if (gallery) {
-            const itemWidth = gallery.querySelector('.gallery-item').offsetWidth + 16; // Include gap
+            const items = gallery.querySelectorAll('.gallery-item');
+            this.galleryMovedAt = Date.now();
             gallery.scrollTo({
-                left: index * itemWidth,
-                behavior: 'smooth'
+                left: items[index].offsetLeft - items[0].offsetLeft,
+                behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
             });
         }
 
-        // Update active dot
-        dots.forEach((dot, dotIndex) => {
-            dot.classList.toggle('active', dotIndex === index);
-        });
+        this.setGalleryDot(index);
+    }
 
+    setGalleryDot(index) {
+        this.modal.querySelectorAll('.gallery-dot').forEach((dot, dotIndex) => {
+            dot.classList.toggle('active', dotIndex === index);
+            if (dotIndex === index) dot.setAttribute('aria-current', 'true');
+            else dot.removeAttribute('aria-current');
+        });
         this.currentGalleryIndex = index;
+    }
+
+    // Follow a swipe, but not the smooth scroll started by the buttons.
+    syncGalleryDot() {
+        if (Date.now() - (this.galleryMovedAt ?? 0) < 700) return;
+        const gallery = this.modal.querySelector('#modal-gallery');
+        const items = [...gallery.querySelectorAll('.gallery-item')];
+        const atEnd = gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 4;
+        const distances = items.map(item => Math.abs(item.offsetLeft - items[0].offsetLeft - gallery.scrollLeft));
+        this.setGalleryDot(atEnd ? items.length - 1 : distances.indexOf(Math.min(...distances)));
     }
 
     nextGallerySlide() {
@@ -498,12 +460,13 @@ export class ModalManager {
         const lightboxCounter = document.getElementById('lightbox-counter');
 
         if (lightboxImage) {
-            lightboxImage.src = this.currentImages[this.currentImageIndex];
-            lightboxImage.alt = `Image ${this.currentImageIndex + 1}`;
+            const { src, caption } = this.currentImages[this.currentImageIndex];
+            lightboxImage.src = src;
+            lightboxImage.alt = caption;
         }
 
         if (lightboxCounter) {
-            lightboxCounter.textContent = `${this.currentImageIndex + 1} / ${this.currentImages.length}`;
+            lightboxCounter.textContent = `${this.currentImages[this.currentImageIndex].caption} (${this.currentImageIndex + 1}/${this.currentImages.length})`;
         }
 
         // Show/hide navigation arrows

@@ -817,8 +817,228 @@
     "projects": {
         "en": [
             {
+                "title": "Nass Nass",
+                "category": "3D browser game",
+                "summary": "Run a neighbourhood café in Casablanca, in 3D, with nothing to install.",
+                "featured": true,
+                "live": true,
+                "availability": "Live, free to play",
+                "period": "December 2026",
+                "role": "Design, development and release",
+                "problem": "Offer a game rooted in Moroccan culture, in realistic 3D, that opens from a simple link on desktop, tablet or phone.",
+                "description": "Players take orders, prepare coffee, tea and msemen by hand, chat with regulars and grow their café. The game is written in TypeScript with Three.js, without a game engine, and is playable in Darija, French or English.",
+                "facts": [
+                    {
+                        "value": "5",
+                        "label": "cafés to open"
+                    },
+                    {
+                        "value": "33",
+                        "label": "levels"
+                    },
+                    {
+                        "value": "189",
+                        "label": "automated tests"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Staying smooth on phones",
+                        "text": "Image quality adapts to the device: resolution, shadows and detail go up or down with what it can handle."
+                    },
+                    {
+                        "title": "Releasing without disrupting players",
+                        "text": "Tests and the build block a faulty release. One command restores the previous version, and updates wait until the current game day is over."
+                    },
+                    {
+                        "title": "Measuring without tracking",
+                        "text": "The visit counter only stores daily totals: no IP address, no identifier, no device."
+                    }
+                ],
+                "technologies": [
+                    "TypeScript",
+                    "Three.js",
+                    "WebGL",
+                    "Vite",
+                    "Cloudflare Pages",
+                    "Cloudflare D1",
+                    "Puppeteer"
+                ],
+                "AIAssistant": [
+                    "Claude Code"
+                ],
+                "image": "data/projects/nass-nass/cover.webp",
+                "layout": "wide",
+                "link": "https://nassnass.pages.dev",
+                "linkLabel": "Play",
+                "extraLinks": [],
+                "gallery": [
+                    {
+                        "src": "data/projects/nass-nass/home.webp",
+                        "caption": "Home screen of the second café, in Habous",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/service.webp",
+                        "caption": "Service: orders, customer patience and the daily goal",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/latte-art.webp",
+                        "caption": "Preparing a drink at the counter, step by step",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/market.webp",
+                        "caption": "The morning market, to pick ingredients",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/levels.webp",
+                        "caption": "Progression: each level unlocks an upgrade or a café",
+                        "width": 1440,
+                        "height": 810
+                    }
+                ]
+            },
+            {
+                "title": "Jebna",
+                "category": "Community mobile app",
+                "summary": "Find, share and discuss deals in Morocco, online and in store.",
+                "featured": true,
+                "live": true,
+                "availability": "On Google Play",
+                "period": "Since July 2025",
+                "role": "Design, app, backend and publishing",
+                "problem": "Bring scattered offers together and keep them reliable: prices change, products sell out and listings can be misleading.",
+                "description": "The Flutter app combines a community feed, search by city, store and price, votes, comments and personalised alerts. Offers are reviewed before publication, and the community then reports those that are no longer valid.",
+                "facts": [
+                    {
+                        "value": "1,300+",
+                        "label": "Flutter tests"
+                    },
+                    {
+                        "value": "3",
+                        "label": "languages: French, Arabic, English"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Protecting data",
+                        "text": "Access rights are enforced in PostgreSQL, row by row, and verified by database tests."
+                    },
+                    {
+                        "title": "Working on unstable networks",
+                        "text": "The first screen does not depend on the network, the recent feed stays readable and drafts are kept on the phone."
+                    },
+                    {
+                        "title": "Moderating a community",
+                        "text": "Human review, duplicate detection, reports and user blocking are part of the product."
+                    }
+                ],
+                "technologies": [
+                    "Flutter",
+                    "Dart",
+                    "Riverpod",
+                    "Supabase",
+                    "PostgreSQL",
+                    "Firebase Cloud Messaging",
+                    "OpenStreetMap"
+                ],
+                "AIAssistant": [
+                    "rocket.new",
+                    "Claude Code",
+                    "Sora",
+                    "ChatGPT"
+                ],
+                "image": "data/projects/Jebna/discover.webp",
+                "layout": "phone",
+                "link": "https://play.google.com/store/apps/details?id=com.jebna.app",
+                "linkLabel": "View on Google Play",
+                "extraLinks": [
+                    {
+                        "label": "Website",
+                        "url": "https://jebna.ma"
+                    }
+                ],
+                "gallery": [
+                    {
+                        "src": "data/projects/Jebna/discover.webp",
+                        "caption": "The deals feed",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/details.webp",
+                        "caption": "Offer details, with the date the price was checked",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/dark-feed.webp",
+                        "caption": "Votes and favourites, in dark mode",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/share.webp",
+                        "caption": "Sharing an offer in three steps",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/search-filters.webp",
+                        "caption": "Search filters",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/alerts.webp",
+                        "caption": "An alert based on your criteria",
+                        "width": 720,
+                        "height": 1558
+                    }
+                ]
+            },
+            {
                 "title": "GitHub Showcase",
-                "description": "A visual studio to select GitHub repositories, customize 13 card templates and export HTML, JSX or PNG. Public pages and design links support account-free sharing. The project combines a React/TypeScript interface, local GitHub response caching, pre-rendered pages and server functions for sharing previews.",
+                "category": "Developer tool",
+                "summary": "Turn GitHub repositories into a showcase to share or embed.",
+                "featured": true,
+                "live": true,
+                "availability": "Live, no account needed",
+                "period": "May to September 2026",
+                "role": "Design, development and SEO",
+                "problem": "A GitHub profile shows code, but does a poor job of presenting projects to someone short on time.",
+                "description": "Enter a username, choose repositories, a template and colours, then export to HTML, JSX or PNG. A public page and design links also make the result shareable.",
+                "facts": [
+                    {
+                        "value": "13",
+                        "label": "card templates"
+                    },
+                    {
+                        "value": "3",
+                        "label": "main formats: HTML, JSX, PNG"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Exports that match the preview",
+                        "text": "Each template exists as a React component for the preview and as standalone HTML for the export, designed to look the same."
+                    },
+                    {
+                        "title": "Working within GitHub limits",
+                        "text": "API responses are kept in the browser for ten minutes to save the free quota."
+                    },
+                    {
+                        "title": "Being found and shared well",
+                        "text": "Pages are pre-rendered for search engines, and server functions create sharing previews."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "TypeScript",
@@ -832,23 +1052,66 @@
                 "AIAssistant": [
                     "Claude Code"
                 ],
-                "image": "data/projects/gh-showcase/01-landing.png",
+                "image": "data/projects/gh-showcase/studio.webp",
+                "layout": "wide",
                 "link": "https://gh-showcase.is-a.dev",
+                "linkLabel": "Try it",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/gh-showcase/01-landing.png",
-                    "data/projects/gh-showcase/02-onboard-live-preview.png",
-                    "data/projects/gh-showcase/03-select-repos.png",
-                    "data/projects/gh-showcase/04-studio-customizer.png",
-                    "data/projects/gh-showcase/05-public-page.png",
-                    "data/projects/gh-showcase/06-public-page-full.png"
-                ],
-                "category": "Developer tool",
-                "summary": "Turn GitHub repositories into a customizable, shareable showcase.",
-                "availability": "Public website"
+                    {
+                        "src": "data/projects/gh-showcase/studio.webp",
+                        "caption": "The studio: template, colours and visible elements",
+                        "width": 1424,
+                        "height": 890
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/landing.webp",
+                        "caption": "Landing page",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/select-repos.webp",
+                        "caption": "Choosing repositories",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/live-preview.webp",
+                        "caption": "Live preview",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/public-page.webp",
+                        "caption": "A generated public page",
+                        "width": 1424,
+                        "height": 890
+                    }
+                ]
             },
             {
                 "title": "Fakerni",
-                "description": "A caring reminder app with connections between loved ones, notifications and French, English and Arabic interfaces. Account-free identity uses a device identifier and secret verified by a dedicated API. The repository includes a PWA, native Capacitor Android/iOS projects and mobile journey tests. Store distribution requires release preparation.",
+                "category": "Reminders between loved ones",
+                "summary": "Create reminders and send them to loved ones, without an account.",
+                "featured": false,
+                "live": false,
+                "availability": "Demo on request",
+                "period": "March to June 2026",
+                "role": "Design, app and backend",
+                "problem": "Reminding a loved one about medicine or an appointment should not require them to create an account.",
+                "description": "Reminders are shared by link or sent to a contact, with notifications. The interface is available in French, English and Arabic. The same code produces the web app and the Android and iOS projects, which are not yet published on the stores.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Security without accounts",
+                        "text": "Each device has an identifier and a secret, checked by a dedicated API before any data access."
+                    },
+                    {
+                        "title": "Checking user journeys",
+                        "text": "Continuous integration checks the interface, the mobile journey, database permissions and the Android build."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "TypeScript",
@@ -861,56 +1124,151 @@
                     "Playwright"
                 ],
                 "AIAssistant": [
+                    "lovable.dev",
                     "Claude Code"
                 ],
                 "image": "data/projects/Fakerni/fakerni-02-home.png",
+                "layout": "phone",
                 "link": "",
+                "linkLabel": "",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/Fakerni/fakerni-01-onboarding.png",
-                    "data/projects/Fakerni/fakerni-02-home.png",
-                    "data/projects/Fakerni/fakerni-03-reminders.png",
-                    "data/projects/Fakerni/fakerni-04-create.png",
-                    "data/projects/Fakerni/fakerni-05-contact-picker.png",
-                    "data/projects/Fakerni/fakerni-06-create-filled.png",
-                    "data/projects/Fakerni/fakerni-07-connect.png",
-                    "data/projects/Fakerni/fakerni-08-settings.png"
-                ],
-                "category": "Reminders & social connection",
-                "summary": "Create reminders and share them with loved ones on web and mobile.",
-                "availability": "Walkthrough on request"
+                    {
+                        "src": "data/projects/Fakerni/fakerni-02-home.png",
+                        "caption": "The current reminder",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-03-reminders.png",
+                        "caption": "All reminders, sent and received",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-06-create-filled.png",
+                        "caption": "Creating a reminder",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-05-contact-picker.png",
+                        "caption": "Choosing a contact",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-07-connect.png",
+                        "caption": "Connecting with loved ones",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-01-onboarding.png",
+                        "caption": "First launch",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-08-settings.png",
+                        "caption": "Settings",
+                        "width": 412,
+                        "height": 915
+                    }
+                ]
             },
             {
-                "title": "Jebna",
-                "description": "A Flutter mobile app for discovering deals in Morocco: community feed, search, city and category filters, voting and comments. The project includes authentication, a Supabase backend, Firebase notifications and French and Arabic interfaces. Riverpod manages application state and GoRouter handles navigation. The public website introduces the product; source code remains private.",
+                "title": "RiftSword",
+                "category": "Gaming companion",
+                "summary": "Choose your next League of Legends champion, solo or with a partner.",
+                "featured": false,
+                "live": true,
+                "availability": "Live",
+                "period": "August 2025 to June 2026",
+                "role": "Design and development",
+                "problem": "Before a match, players must quickly pick a champion that suits their role, rank and partner.",
+                "description": "RiftSword began as a challenge generator and became a preparation tool. It suggests three champions with the reasons behind each choice, then tracks matches. Without live statistics, it uses a fallback tier list, labelled on screen.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Explained recommendations",
+                        "text": "The score combines tier, player comfort and partner synergy, and each reason is displayed."
+                    },
+                    {
+                        "title": "Protecting the Riot key",
+                        "text": "Calls to the Riot Games API go through server functions, so the key never reaches the browser."
+                    }
+                ],
                 "technologies": [
-                    "Flutter",
-                    "Dart",
-                    "Riverpod",
+                    "React",
+                    "TypeScript",
+                    "Vite",
+                    "Riot Games API",
                     "Supabase",
-                    "PostgreSQL",
-                    "Firebase Cloud Messaging",
-                    "GoRouter"
+                    "Tailwind CSS",
+                    "Radix UI",
+                    "Capacitor"
                 ],
                 "AIAssistant": [
-                    "rocket.new",
+                    "lovable.dev",
                     "Claude Code",
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/Jebna/feed.webp",
-                "link": "https://jebna.ma",
+                "image": "data/projects/RiftSword/planner.webp",
+                "layout": "wide",
+                "link": "https://riftsword.vercel.app",
+                "linkLabel": "Open website",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/Jebna/feed.webp",
-                    "data/projects/Jebna/categories.webp",
-                    "data/projects/Jebna/filters.webp"
-                ],
-                "category": "Community app",
-                "summary": "Discover, share and discuss deals from stores across Morocco.",
-                "availability": "Public website"
+                    {
+                        "src": "data/projects/RiftSword/planner.webp",
+                        "caption": "Session setup",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/RiftSword/picks.webp",
+                        "caption": "Three suggested champions, with reasons",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/RiftSword/mobile-setup.webp",
+                        "caption": "Session setup on a phone",
+                        "width": 720,
+                        "height": 1559
+                    },
+                    {
+                        "src": "data/projects/RiftSword/mobile-picks.webp",
+                        "caption": "Recommendations on a phone",
+                        "width": 720,
+                        "height": 1559
+                    }
+                ]
             },
             {
                 "title": "Absence Tracker",
-                "description": "A web prototype for tracking absences, with a calendar, team management and dashboards. The JavaScript React frontend communicates with a Node.js/Express API. A Microsoft Graph integration connects the service to Excel files on SharePoint, with Socket.IO for updates. Using this integration requires a configured Microsoft environment.",
+                "category": "Internal team tool",
+                "summary": "Read team absences in a calendar instead of a spreadsheet.",
+                "featured": false,
+                "live": false,
+                "availability": "Prototype, demo on request",
+                "period": "August 2025",
+                "role": "Design and development",
+                "problem": "An absence schedule kept in Excel becomes hard to read as the team grows.",
+                "description": "The prototype reads an Excel file, local or on SharePoint, and displays it as a filterable calendar and a dashboard. The spreadsheet remains the source, so the team keeps its habits. Screenshots use fictional data.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Interpreting a human spreadsheet",
+                        "text": "The service recognises French dates, absence codes and cell colours."
+                    },
+                    {
+                        "title": "Keeping data up to date",
+                        "text": "The file is read regularly and open screens are refreshed with Socket.IO."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "JavaScript",
@@ -927,48 +1285,251 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/absence_tracker/dd61a636-a19a-4a19-814b-8c1451edfb44.png",
+                "image": "data/projects/absence_tracker/dashboard.webp",
+                "layout": "wide",
                 "link": "",
+                "linkLabel": "",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/absence_tracker/dd61a636-a19a-4a19-814b-8c1451edfb44.png"
-                ],
-                "category": "Team management tool",
-                "summary": "View team absences in a calendar and reporting dashboards.",
-                "availability": "Walkthrough on request"
-            },
-            {
-                "title": "RiftSword",
-                "description": "A challenge generator for League of Legends players, with solo and duo modes and several play categories. The React/TypeScript interface lets players draw a challenge and bring variety to their sessions. The repository also includes Capacitor configuration for preparing mobile versions.",
-                "technologies": [
-                    "React",
-                    "TypeScript",
-                    "Vite",
-                    "Tailwind CSS",
-                    "Radix UI",
-                    "Capacitor"
-                ],
-                "AIAssistant": [
-                    "lovable.dev",
-                    "Claude Code",
-                    "Sora",
-                    "ChatGPT"
-                ],
-                "image": "data/projects/RiftSword/capture_rs1.png",
-                "link": "https://riftsword.vercel.app",
-                "gallery": [
-                    "data/projects/RiftSword/app_RR_icon.png",
-                    "data/projects/RiftSword/capture_rs1.png",
-                    "data/projects/RiftSword/capture_rs2.png"
-                ],
-                "category": "Gaming experience",
-                "summary": "Bring variety to League of Legends matches with random solo or duo challenges.",
-                "availability": "Public website"
+                    {
+                        "src": "data/projects/absence_tracker/dashboard.webp",
+                        "caption": "The dashboard",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/absence_tracker/calendar.webp",
+                        "caption": "The monthly calendar",
+                        "width": 1440,
+                        "height": 950
+                    }
+                ]
             }
         ],
         "fr": [
             {
+                "title": "Nass Nass",
+                "category": "Jeu 3D dans le navigateur",
+                "summary": "Tenir un café de quartier à Casablanca, en 3D, sans rien installer.",
+                "featured": true,
+                "live": true,
+                "availability": "En ligne, gratuit",
+                "period": "Décembre 2026",
+                "role": "Conception, développement et mise en ligne",
+                "problem": "Proposer un jeu ancré dans la culture marocaine, en 3D réaliste, qui s’ouvre avec un simple lien sur ordinateur, tablette ou téléphone.",
+                "description": "On prend les commandes, on prépare cafés, thés et msemen à la main, on discute avec les habitués, puis on agrandit son café. Le jeu est écrit en TypeScript avec Three.js, sans moteur de jeu, et se joue en darija, en français ou en anglais.",
+                "facts": [
+                    {
+                        "value": "5",
+                        "label": "cafés à ouvrir"
+                    },
+                    {
+                        "value": "33",
+                        "label": "niveaux"
+                    },
+                    {
+                        "value": "189",
+                        "label": "tests automatisés"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Rester fluide sur téléphone",
+                        "text": "La qualité d’image s’adapte à l’appareil : résolution, ombres et détails montent ou descendent selon ce qu’il supporte."
+                    },
+                    {
+                        "title": "Publier sans gêner les joueurs",
+                        "text": "Tests et compilation bloquent une mise en ligne défectueuse. Une commande remet la version précédente, et la mise à jour attend la fin de la journée en cours."
+                    },
+                    {
+                        "title": "Mesurer sans pister",
+                        "text": "Le compteur de visites n’enregistre que des totaux par jour : ni adresse IP, ni identifiant, ni appareil."
+                    }
+                ],
+                "technologies": [
+                    "TypeScript",
+                    "Three.js",
+                    "WebGL",
+                    "Vite",
+                    "Cloudflare Pages",
+                    "Cloudflare D1",
+                    "Puppeteer"
+                ],
+                "AIAssistant": [
+                    "Claude Code"
+                ],
+                "image": "data/projects/nass-nass/cover.webp",
+                "layout": "wide",
+                "link": "https://nassnass.pages.dev",
+                "linkLabel": "Jouer",
+                "extraLinks": [],
+                "gallery": [
+                    {
+                        "src": "data/projects/nass-nass/home.webp",
+                        "caption": "L’accueil du deuxième café, aux Habous",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/service.webp",
+                        "caption": "Le service : commandes, patience des clients et objectif du jour",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/latte-art.webp",
+                        "caption": "La préparation au comptoir, geste par geste",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/market.webp",
+                        "caption": "Le souk du matin, pour choisir ses produits",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/levels.webp",
+                        "caption": "Le parcours : chaque niveau ouvre un achat ou un café",
+                        "width": 1440,
+                        "height": 810
+                    }
+                ]
+            },
+            {
+                "title": "Jebna",
+                "category": "Application mobile communautaire",
+                "summary": "Trouver, partager et commenter les bons plans au Maroc, en ligne et en magasin.",
+                "featured": true,
+                "live": true,
+                "availability": "Sur Google Play",
+                "period": "Depuis juillet 2025",
+                "role": "Conception, application, backend et publication",
+                "problem": "Rassembler des offres dispersées, et garder une information fiable : un prix change, un produit disparaît, une annonce peut être trompeuse.",
+                "description": "L’application Flutter réunit un fil communautaire, la recherche par ville, magasin et prix, les votes, les commentaires et des alertes personnalisées. Les offres sont validées avant publication, puis la communauté signale celles qui ne sont plus valables.",
+                "facts": [
+                    {
+                        "value": "1 300+",
+                        "label": "tests Flutter"
+                    },
+                    {
+                        "value": "3",
+                        "label": "langues : français, arabe, anglais"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Protéger les données",
+                        "text": "Les droits d’accès sont appliqués dans PostgreSQL, ligne par ligne, et vérifiés par des tests de base de données."
+                    },
+                    {
+                        "title": "Fonctionner avec un réseau instable",
+                        "text": "Le premier écran ne dépend pas du réseau, le fil récent reste consultable et les brouillons sont gardés sur le téléphone."
+                    },
+                    {
+                        "title": "Modérer une communauté",
+                        "text": "Validation humaine, détection des doublons, signalements et blocage entre utilisateurs font partie du produit."
+                    }
+                ],
+                "technologies": [
+                    "Flutter",
+                    "Dart",
+                    "Riverpod",
+                    "Supabase",
+                    "PostgreSQL",
+                    "Firebase Cloud Messaging",
+                    "OpenStreetMap"
+                ],
+                "AIAssistant": [
+                    "rocket.new",
+                    "Claude Code",
+                    "Sora",
+                    "ChatGPT"
+                ],
+                "image": "data/projects/Jebna/discover.webp",
+                "layout": "phone",
+                "link": "https://play.google.com/store/apps/details?id=com.jebna.app",
+                "linkLabel": "Voir sur Google Play",
+                "extraLinks": [
+                    {
+                        "label": "Site web",
+                        "url": "https://jebna.ma"
+                    }
+                ],
+                "gallery": [
+                    {
+                        "src": "data/projects/Jebna/discover.webp",
+                        "caption": "Le fil des bons plans",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/details.webp",
+                        "caption": "Le détail d’une offre et la date du prix constaté",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/dark-feed.webp",
+                        "caption": "Votes et favoris, en mode sombre",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/share.webp",
+                        "caption": "Le partage d’une offre en trois étapes",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/search-filters.webp",
+                        "caption": "Les filtres de recherche",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/alerts.webp",
+                        "caption": "Une alerte selon ses critères",
+                        "width": 720,
+                        "height": 1558
+                    }
+                ]
+            },
+            {
                 "title": "GitHub Showcase",
-                "description": "Un studio visuel pour sélectionner ses dépôts GitHub, personnaliser 13 modèles de cartes et exporter le résultat en HTML, JSX ou PNG. Les pages publiques et les liens de design facilitent le partage sans compte. Le projet combine une interface React/TypeScript, un cache local des réponses GitHub, des pages pré-rendues et des fonctions serveur pour les aperçus de partage.",
+                "category": "Outil pour développeurs",
+                "summary": "Transformer ses dépôts GitHub en une vitrine à partager ou à intégrer.",
+                "featured": true,
+                "live": true,
+                "availability": "En ligne, sans compte",
+                "period": "Mai à septembre 2026",
+                "role": "Conception, développement et référencement",
+                "problem": "Un profil GitHub montre du code, mais présente mal les projets à quelqu’un qui a peu de temps.",
+                "description": "On saisit un nom d’utilisateur, on choisit ses dépôts, un modèle et des couleurs, puis on exporte en HTML, JSX ou PNG. Une page publique et des liens de design permettent aussi de partager le résultat.",
+                "facts": [
+                    {
+                        "value": "13",
+                        "label": "modèles de cartes"
+                    },
+                    {
+                        "value": "3",
+                        "label": "formats principaux : HTML, JSX, PNG"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Un export fidèle à l’aperçu",
+                        "text": "Chaque modèle existe en composant React pour l’aperçu et en HTML autonome pour l’export, avec le même rendu visé."
+                    },
+                    {
+                        "title": "Respecter les limites de GitHub",
+                        "text": "Les réponses de l’API sont gardées dix minutes dans le navigateur pour économiser le quota gratuit."
+                    },
+                    {
+                        "title": "Être trouvé et bien partagé",
+                        "text": "Les pages sont pré-rendues pour les moteurs de recherche, et des fonctions serveur créent les aperçus de partage."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "TypeScript",
@@ -982,23 +1543,66 @@
                 "AIAssistant": [
                     "Claude Code"
                 ],
-                "image": "data/projects/gh-showcase/01-landing.png",
+                "image": "data/projects/gh-showcase/studio.webp",
+                "layout": "wide",
                 "link": "https://gh-showcase.is-a.dev",
+                "linkLabel": "Essayer",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/gh-showcase/01-landing.png",
-                    "data/projects/gh-showcase/02-onboard-live-preview.png",
-                    "data/projects/gh-showcase/03-select-repos.png",
-                    "data/projects/gh-showcase/04-studio-customizer.png",
-                    "data/projects/gh-showcase/05-public-page.png",
-                    "data/projects/gh-showcase/06-public-page-full.png"
-                ],
-                "category": "Outil pour développeurs",
-                "summary": "Transformer ses dépôts GitHub en une vitrine personnalisable et partageable.",
-                "availability": "Site public"
+                    {
+                        "src": "data/projects/gh-showcase/studio.webp",
+                        "caption": "Le studio : modèle, couleurs et éléments affichés",
+                        "width": 1424,
+                        "height": 890
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/landing.webp",
+                        "caption": "L’accueil",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/select-repos.webp",
+                        "caption": "Le choix des dépôts",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/live-preview.webp",
+                        "caption": "L’aperçu en direct",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/gh-showcase/public-page.webp",
+                        "caption": "Une page publique générée",
+                        "width": 1424,
+                        "height": 890
+                    }
+                ]
             },
             {
                 "title": "Fakerni",
-                "description": "Application de rappels bienveillants avec connexion entre proches, notifications et interfaces en français, anglais et arabe. L’identité sans création de compte utilise un identifiant et un secret appareil, vérifiés par une API dédiée. Le dépôt comprend une PWA, les projets natifs Capacitor Android/iOS et des tests de parcours mobile. La distribution sur les stores nécessite une préparation de release.",
+                "category": "Rappels entre proches",
+                "summary": "Créer des rappels et les envoyer à ses proches, sans créer de compte.",
+                "featured": false,
+                "live": false,
+                "availability": "Démonstration sur demande",
+                "period": "Mars à juin 2026",
+                "role": "Conception, application et backend",
+                "problem": "Rappeler un médicament ou un rendez-vous à un proche ne devrait pas lui demander de créer un compte.",
+                "description": "Les rappels se partagent par lien ou s’envoient à un contact, avec notifications. L’interface existe en français, anglais et arabe. Le même code produit l’application web et les projets Android et iOS, qui ne sont pas encore publiés sur les stores.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Sécurité sans compte",
+                        "text": "Chaque appareil possède un identifiant et un secret, vérifiés par une API dédiée avant tout accès aux données."
+                    },
+                    {
+                        "title": "Vérifier les parcours",
+                        "text": "L’intégration continue contrôle l’interface, le parcours mobile, les droits de la base et la compilation Android."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "TypeScript",
@@ -1011,56 +1615,151 @@
                     "Playwright"
                 ],
                 "AIAssistant": [
+                    "lovable.dev",
                     "Claude Code"
                 ],
                 "image": "data/projects/Fakerni/fakerni-02-home.png",
+                "layout": "phone",
                 "link": "",
+                "linkLabel": "",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/Fakerni/fakerni-01-onboarding.png",
-                    "data/projects/Fakerni/fakerni-02-home.png",
-                    "data/projects/Fakerni/fakerni-03-reminders.png",
-                    "data/projects/Fakerni/fakerni-04-create.png",
-                    "data/projects/Fakerni/fakerni-05-contact-picker.png",
-                    "data/projects/Fakerni/fakerni-06-create-filled.png",
-                    "data/projects/Fakerni/fakerni-07-connect.png",
-                    "data/projects/Fakerni/fakerni-08-settings.png"
-                ],
-                "category": "Rappels & lien social",
-                "summary": "Créer des rappels et les partager avec ses proches, sur le web et sur mobile.",
-                "availability": "Présentation sur demande"
+                    {
+                        "src": "data/projects/Fakerni/fakerni-02-home.png",
+                        "caption": "Le rappel du moment",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-03-reminders.png",
+                        "caption": "Tous les rappels, envoyés et reçus",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-06-create-filled.png",
+                        "caption": "La création d’un rappel",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-05-contact-picker.png",
+                        "caption": "Le choix d’un proche",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-07-connect.png",
+                        "caption": "La connexion entre proches",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-01-onboarding.png",
+                        "caption": "Le premier lancement",
+                        "width": 412,
+                        "height": 915
+                    },
+                    {
+                        "src": "data/projects/Fakerni/fakerni-08-settings.png",
+                        "caption": "Les paramètres",
+                        "width": 412,
+                        "height": 915
+                    }
+                ]
             },
             {
-                "title": "Jebna",
-                "description": "Application mobile Flutter de découverte de bons plans au Maroc : fil communautaire, recherche, filtres par ville et catégorie, votes et commentaires. Le projet comprend une authentification, un backend Supabase, des notifications Firebase et des interfaces en français et en arabe. Riverpod gère l’état de l’application et GoRouter la navigation. Le site public présente le produit ; le code source reste privé.",
+                "title": "RiftSword",
+                "category": "Compagnon de jeu",
+                "summary": "Choisir son prochain champion sur League of Legends, seul ou en duo.",
+                "featured": false,
+                "live": true,
+                "availability": "En ligne",
+                "period": "Août 2025 à juin 2026",
+                "role": "Conception et développement",
+                "problem": "Avant une partie, il faut choisir vite un champion adapté à son rôle, à son niveau et à son partenaire.",
+                "description": "D’abord générateur de défis, RiftSword est devenu un outil de préparation. Il propose trois champions avec les raisons du choix, puis garde le suivi des parties. Sans statistiques en direct, il utilise un classement de secours, signalé à l’écran.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Des recommandations expliquées",
+                        "text": "Le score combine le classement, l’aisance du joueur et l’entente avec le partenaire, et chaque raison est affichée."
+                    },
+                    {
+                        "title": "Protéger la clé Riot",
+                        "text": "Les appels à l’API Riot Games passent par des fonctions serveur : la clé n’arrive jamais dans le navigateur."
+                    }
+                ],
                 "technologies": [
-                    "Flutter",
-                    "Dart",
-                    "Riverpod",
+                    "React",
+                    "TypeScript",
+                    "Vite",
+                    "Riot Games API",
                     "Supabase",
-                    "PostgreSQL",
-                    "Firebase Cloud Messaging",
-                    "GoRouter"
+                    "Tailwind CSS",
+                    "Radix UI",
+                    "Capacitor"
                 ],
                 "AIAssistant": [
-                    "rocket.new",
+                    "lovable.dev",
                     "Claude Code",
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/Jebna/feed.webp",
-                "link": "https://jebna.ma",
+                "image": "data/projects/RiftSword/planner.webp",
+                "layout": "wide",
+                "link": "https://riftsword.vercel.app",
+                "linkLabel": "Ouvrir le site",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/Jebna/feed.webp",
-                    "data/projects/Jebna/categories.webp",
-                    "data/projects/Jebna/filters.webp"
-                ],
-                "category": "Application communautaire",
-                "summary": "Découvrir, partager et commenter les bons plans des enseignes au Maroc.",
-                "availability": "Site public"
+                    {
+                        "src": "data/projects/RiftSword/planner.webp",
+                        "caption": "La préparation de la session",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/RiftSword/picks.webp",
+                        "caption": "Trois champions proposés et expliqués",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/RiftSword/mobile-setup.webp",
+                        "caption": "La préparation sur téléphone",
+                        "width": 720,
+                        "height": 1559
+                    },
+                    {
+                        "src": "data/projects/RiftSword/mobile-picks.webp",
+                        "caption": "Les recommandations sur téléphone",
+                        "width": 720,
+                        "height": 1559
+                    }
+                ]
             },
             {
                 "title": "Absence Tracker",
-                "description": "Prototype web de suivi des absences avec calendrier, gestion d’équipe et tableaux de bord. Le frontend React en JavaScript communique avec une API Node.js/Express. Une intégration Microsoft Graph relie le service aux fichiers Excel sur SharePoint, avec Socket.IO pour les mises à jour. L’utilisation de cette intégration nécessite la configuration d’un environnement Microsoft.",
+                "category": "Outil interne pour équipes",
+                "summary": "Lire les absences d’une équipe dans un calendrier plutôt que dans un tableur.",
+                "featured": false,
+                "live": false,
+                "availability": "Prototype, démonstration sur demande",
+                "period": "Août 2025",
+                "role": "Conception et développement",
+                "problem": "Un planning d’absences tenu dans Excel devient difficile à lire dès que l’équipe grandit.",
+                "description": "Le prototype lit un fichier Excel, local ou sur SharePoint, et l’affiche en calendrier filtrable et en tableau de bord. Le tableur reste la source : l’équipe garde ses habitudes. Les captures utilisent des données fictives.",
+                "facts": [],
+                "challenges": [
+                    {
+                        "title": "Interpréter un tableur humain",
+                        "text": "Le service reconnaît les dates en français, les codes d’absence et la couleur des cellules."
+                    },
+                    {
+                        "title": "Garder les données à jour",
+                        "text": "Le fichier est relu régulièrement et les écrans ouverts sont actualisés avec Socket.IO."
+                    }
+                ],
                 "technologies": [
                     "React",
                     "JavaScript",
@@ -1077,42 +1776,25 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/absence_tracker/dd61a636-a19a-4a19-814b-8c1451edfb44.png",
+                "image": "data/projects/absence_tracker/dashboard.webp",
+                "layout": "wide",
                 "link": "",
+                "linkLabel": "",
+                "extraLinks": [],
                 "gallery": [
-                    "data/projects/absence_tracker/dd61a636-a19a-4a19-814b-8c1451edfb44.png"
-                ],
-                "category": "Outil de gestion d’équipe",
-                "summary": "Visualiser les absences d’une équipe dans un calendrier et des tableaux de bord.",
-                "availability": "Présentation sur demande"
-            },
-            {
-                "title": "RiftSword",
-                "description": "Générateur de défis pour les joueurs de League of Legends, avec modes solo et duo et plusieurs catégories de jeu. L’interface React/TypeScript permet de tirer un défi et de renouveler ses sessions. Le dépôt comprend également une configuration Capacitor pour préparer des versions mobiles.",
-                "technologies": [
-                    "React",
-                    "TypeScript",
-                    "Vite",
-                    "Tailwind CSS",
-                    "Radix UI",
-                    "Capacitor"
-                ],
-                "AIAssistant": [
-                    "lovable.dev",
-                    "Claude Code",
-                    "Sora",
-                    "ChatGPT"
-                ],
-                "image": "data/projects/RiftSword/capture_rs1.png",
-                "link": "https://riftsword.vercel.app",
-                "gallery": [
-                    "data/projects/RiftSword/app_RR_icon.png",
-                    "data/projects/RiftSword/capture_rs1.png",
-                    "data/projects/RiftSword/capture_rs2.png"
-                ],
-                "category": "Expérience ludique",
-                "summary": "Renouveler ses parties de League of Legends avec des défis aléatoires, seul ou en duo.",
-                "availability": "Site public"
+                    {
+                        "src": "data/projects/absence_tracker/dashboard.webp",
+                        "caption": "Le tableau de bord",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/absence_tracker/calendar.webp",
+                        "caption": "Le calendrier du mois",
+                        "width": 1440,
+                        "height": 950
+                    }
+                ]
             }
         ]
     },
@@ -1355,13 +2037,15 @@
     "projectPage": {
         "fr": {
             "title": "Projets personnels",
-            "intro": "Des produits web et mobiles pour explorer un besoin concret, concevoir une interface et construire les services qui la font fonctionner.",
-            "note": "Les captures illustrent les interfaces développées. La disponibilité publique est indiquée pour chaque projet. Les assistants IA mentionnés accélèrent le développement ; l’architecture, la sécurité et la qualité finale restent sous contrôle humain."
+            "intro": "Des produits web et mobiles que j’ai conçus, développés et, pour quatre d’entre eux, mis en ligne.",
+            "note": "Des assistants IA accélèrent le développement. L’architecture, la sécurité et la qualité finale restent sous mon contrôle.",
+            "others": "Autres projets"
         },
         "en": {
             "title": "Personal projects",
-            "intro": "Web and mobile products built around a concrete need, from interface design to the services behind it.",
-            "note": "Screenshots show the interfaces developed. Public availability is indicated for each project. The AI assistants listed speed up development; architecture, security and final quality remain under human control."
+            "intro": "Web and mobile products I designed, built and, for four of them, released.",
+            "note": "AI assistants speed up development. Architecture, security and final quality remain under my control.",
+            "others": "Other projects"
         }
     },
     "homepage": {
@@ -1386,12 +2070,16 @@
             "viewProject": "Découvrir",
             "projects": [
                 {
-                    "title": "GitHub Showcase",
-                    "detail": "13 modèles de cartes, export HTML, JSX ou PNG et partage sans compte."
+                    "title": "Nass Nass",
+                    "detail": "Cinq cafés à ouvrir et 33 niveaux, en darija, en français ou en anglais. Une qualité d’image qui s’adapte au téléphone."
                 },
                 {
                     "title": "Jebna",
-                    "detail": "Fil communautaire, recherche par ville et catégorie, votes et commentaires. Interfaces en français et en arabe."
+                    "detail": "Fil communautaire, alertes et modération. Interfaces en français, en arabe et en anglais."
+                },
+                {
+                    "title": "GitHub Showcase",
+                    "detail": "13 modèles de cartes, export HTML, JSX ou PNG et partage sans compte."
                 }
             ],
             "currentRole": "Poste actuel",
@@ -1425,12 +2113,16 @@
             "viewProject": "Explore",
             "projects": [
                 {
-                    "title": "GitHub Showcase",
-                    "detail": "13 card templates, HTML, JSX or PNG export and account-free sharing."
+                    "title": "Nass Nass",
+                    "detail": "Five cafés to open and 33 levels, in Darija, French or English. Image quality adapts to the phone."
                 },
                 {
                     "title": "Jebna",
-                    "detail": "Community feed, city and category filters, voting and comments. French and Arabic interfaces."
+                    "detail": "Community feed, alerts and moderation. French, Arabic and English interfaces."
+                },
+                {
+                    "title": "GitHub Showcase",
+                    "detail": "13 card templates, HTML, JSX or PNG export and account-free sharing."
                 }
             ],
             "currentRole": "Current role",

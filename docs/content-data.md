@@ -17,15 +17,32 @@
 ```json
 {
   "title": "...",
-  "description": "...",
+  "category": "Application mobile",
+  "summary": "Une phrase : à quoi ça sert.",
+  "featured": true,
+  "live": true,
+  "availability": "En ligne",
+  "period": "Décembre 2026",
+  "role": "...",
+  "problem": "Le besoin",
+  "description": "La réponse",
+  "facts": [{ "value": "33", "label": "niveaux" }],
+  "challenges": [{ "title": "...", "text": "..." }],
   "technologies": ["..."],
   "AIAssistant": ["..."],
-  "image": "data/projects/<slug>/cover.jpg",
+  "image": "data/projects/<slug>/cover.webp",
+  "layout": "wide",
   "link": "https://...",
-  "gallery": ["data/projects/<slug>/01.jpg", "..."]
+  "linkLabel": "Ouvrir le site",
+  "extraLinks": [{ "label": "...", "url": "https://..." }],
+  "gallery": [{ "src": "data/projects/<slug>/home.webp", "caption": "...", "width": 1440, "height": 900 }]
 }
 ```
-Images dans `data/projects/<slug>/`. Le rendu modal est automatique via [modal-gallery.md](modal-gallery.md).
+- `layout` : `wide` (une capture) ou `phone` (les trois premières images de la galerie).
+- `featured: true` : grande carte ; les autres vont dans « Autres projets ».
+- `facts` : uniquement des chiffres vérifiés dans le dépôt du projet.
+- Après modification : `npm run update-cache`, qui régénère aussi le HTML de `projects.html`.
+- Rendu : cartes dans `scripts/projectView.js`, étude de cas dans [modal-gallery.md](modal-gallery.md).
 
 ### Formation
 ```json

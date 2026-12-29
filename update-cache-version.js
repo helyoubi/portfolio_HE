@@ -3,6 +3,7 @@
 import fs from 'fs';
 import { renderExperience, renderHomeHighlights, renderSkills } from './scripts/homeHighlights.js';
 import { renderQuickNav } from './scripts/hamburgerMenu.js';
+import { renderProjects } from './scripts/projectView.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -40,6 +41,9 @@ const homePreview = `<!-- portfolio-preview:start -->
         ${highlights.projects}
         <!-- portfolio-preview:end -->`.replace(/^[ \t]+$/gm, '');
 
+const page = data.projectPage.fr;
+const projectsPreview = `<!-- projects-preview:start -->${renderProjects(data.projects.fr, page, 'fr')}<!-- projects-preview:end -->`.replace(/^[ \t]+$/gm, '');
+
 // Generate new version timestamp
 const newVersion = new Date().toISOString().replace(/[-:]/g, '').replace(/\..+/, '').substring(0, 13);
 
@@ -56,6 +60,8 @@ const filesToUpdate = [
     'scripts/main.js',
     'scripts/dataLoader.js',
     'scripts/pageLoader.js',
+    'scripts/homeHighlights.js',
+    'scripts/modalManager.js',
     'scripts/howtoLoader.js',
     'scripts/veilleLoader.js',
     'sw.js'
@@ -71,6 +77,14 @@ filesToUpdate.forEach(file => {
             content = content.replace(/<!-- portfolio-preview:start -->[\s\S]*?<!-- portfolio-preview:end -->|<!-- Sections will be loaded dynamically -->/, homePreview);
         }
         
+        if (file === 'projects.html') {
+            content = content
+                .replace(/<!-- projects-preview:start -->[\s\S]*?<!-- projects-preview:end -->/, () => projectsPreview)
+                .replace(/(<h1[^>]*id="projectsTitle">)[^<]*/, (_, open) => open + escapeHtml(page.title))
+                .replace(/(<p id="projects-intro"[^>]*>)[^<]*/, (_, open) => open + escapeHtml(page.intro))
+                .replace(/(<p id="projects-note"[^>]*>)[^<]*/, (_, open) => open + escapeHtml(page.note));
+        }
+
         if (file.endsWith('.html')) {
             content = content.replace(/(<nav class="quick-nav"[^>]*>)[\s\S]*?<\/nav>/, (_, open) => `${open}${renderQuickNav('fr', file)}\n    </nav>`);
         }

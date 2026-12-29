@@ -29,8 +29,8 @@
 ## Ajouter un projet avec galerie
 
 1. Voir [content-data.md](content-data.md) pour la structure JSON
-2. `gallery: []` est un tableau de chemins relatifs vers les images
-3. La modal se construit automatiquement à l'ouverture
+2. `gallery: []` est un tableau d’objets `{ src, caption, width, height }` ; la légende sert aussi de texte alternatif
+3. La modal se construit automatiquement à l’ouverture : images, besoin, réponse, choix techniques, puis rôle et technologies
 
 ## Anti-patterns
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio-cache-v20261222T2022';
+const CACHE_NAME = 'portfolio-cache-v20261229T1845';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -15,6 +15,7 @@ const ASSETS_TO_CACHE = [
     './scripts/themeToggle.js',
     './scripts/dataLoader.js',
     './scripts/homeHighlights.js',
+    './scripts/projectView.js',
     './scripts/contact.js',
     './scripts/hamburgerMenu.js',
     './scripts/languageManager.js',

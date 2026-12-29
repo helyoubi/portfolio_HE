@@ -10,13 +10,13 @@ test('reopening the gallery does not duplicate next handlers, and one-image proj
   manager.modal = document.getElementById('project-modal');
   const gallery = document.getElementById('modal-gallery');
   gallery.scrollTo = jest.fn();
-  const project = { title: 'Demo', gallery: ['one.png', 'two.png', 'three.png'] };
-  manager.updateGallery(project, manager.translations.fr);
-  manager.updateGallery(project, manager.translations.fr);
+  const project = { title: 'Demo', gallery: ['one', 'two', 'three'].map(name => ({ src: `${name}.png`, caption: name, width: 16, height: 10 })) };
+  manager.updateGallery(project);
+  manager.updateGallery(project);
   document.querySelector('.gallery-next').click();
   expect(manager.currentGalleryIndex).toBe(1);
   expect(gallery.scrollTo).toHaveBeenCalledTimes(1);
-  manager.updateGallery({ title: 'Single', gallery: ['one.png'] }, manager.translations.fr);
+  manager.updateGallery({ title: 'Single', gallery: [{ src: 'one.png', caption: 'one', width: 16, height: 10 }] });
   expect(document.getElementById('gallery-controls').style.display).toBe('none');
   expect(gallery.querySelector('button').getAttribute('aria-label')).toContain('Agrandir');
 });

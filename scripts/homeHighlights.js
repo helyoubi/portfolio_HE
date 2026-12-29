@@ -1,10 +1,7 @@
 // Shared by the live page and its HTML preview to keep both in sync.
-const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-}[char]));
+import { escapeHtml, projectId, renderProjectMedia } from './projectView.js?v=20261229T1845';
 
-// Stable anchor for a project card, so the homepage can link to the right project.
-export const projectId = title => `project-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+export { projectId };
 
 const renderTags = (items, core = []) => items.map(item =>
     `<li${core.includes(item) ? ' class="is-core"' : ''}>${escapeHtml(item)}</li>`).join('');
@@ -126,7 +123,7 @@ export function renderHomeHighlights(data, language) {
             <div class="featured-work__grid">${copy.projects.map(item => {
                 const project = data.projects[language].find(project => project.title === item.title);
                 return `<article class="featured-work__card">
-                    <img class="featured-work__image" src="${escapeHtml(project.image)}" alt="${escapeHtml(project.title)}" width="800" height="500" loading="lazy" decoding="async">
+                    ${renderProjectMedia(project)}
                     <div class="featured-work__body">
                         <p class="featured-work__category">${escapeHtml(project.category)}</p>
                         <h3>${escapeHtml(project.title)}</h3>

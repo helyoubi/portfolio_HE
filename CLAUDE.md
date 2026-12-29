@@ -186,7 +186,7 @@ This is a **static portfolio website** built with vanilla HTML, CSS, and JavaScr
 
 ### Adding a New Project
 1. Add project object to both `en` and `fr` arrays in `data/portfolioData.json` under `projects`
-2. Include: `title`, `description`, `technologies[]`, `AIAssistant[]`, `image`, `link`, `gallery[]`
+2. Follow the project schema in [docs/content-data.md](docs/content-data.md) (case study fields, `facts[]`, `gallery[]` with captions and sizes), then run `npm run update-cache`
 3. Place project images in `data/projects/[project-name]/` directory
 4. Project will automatically render on projects page with modal functionality
 

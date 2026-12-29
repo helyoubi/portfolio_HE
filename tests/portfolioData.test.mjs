@@ -81,7 +81,17 @@ describe('portfolioData.json — multilingual integrity', () => {
         expect(localized.summary).toBeTruthy();
         expect(localized.category).toBeTruthy();
         expect(localized.availability).toBeTruthy();
-        for (const image of [localized.image, ...localized.gallery]) {
+        expect(localized.problem).toBeTruthy();
+        expect(localized.role).toBeTruthy();
+        expect(localized.period).toBeTruthy();
+        expect(localized.challenges.length).toBe(project.challenges.length);
+        expect(localized.facts.length).toBe(project.facts.length);
+        expect(localized.gallery.map(item => item.src)).toEqual(project.gallery.map(item => item.src));
+        localized.gallery.forEach(item => {
+          expect(item.caption).toBeTruthy();
+          expect(item.width && item.height).toBeTruthy();
+        });
+        for (const image of [localized.image, ...localized.gallery.map(item => item.src)]) {
           expect(existsSync(resolve(__dirname, '..', image))).toBe(true);
         }
       }

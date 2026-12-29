@@ -1,8 +1,8 @@
 // pageLoader.js
 import { loadPortfolioData } from './dataLoader.js';
-import { projectId } from './homeHighlights.js?v=20261222T2022';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261222T2022';
-import { modalManager } from './modalManager.js';
+import { renderProjects } from './projectView.js?v=20261229T1845';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20261229T1845';
+import { modalManager } from './modalManager.js?v=20261229T1845';
 
 // Load trainings page
 export async function loadTrainingsPage(language) {
@@ -71,8 +71,16 @@ export async function loadProjectsPage(language) {
     const projects = data.projects[language];
 
     if (projectsContainer && projects) {
-        projectsContainer.innerHTML = renderAllProjects(projects, language);
         const page = data.projectPage[language];
+        projectsContainer.innerHTML = renderProjects(projects, page, language);
+        projectsContainer.onclick = event => {
+            // The picture opens the case study too; the button stays the keyboard path.
+            const card = event.target.closest('.project-media, .project-details')?.closest('.project-card');
+            const button = card?.querySelector('.project-details');
+            if (!button) return;
+            button.focus({ preventScroll: true });
+            modalManager.openModal(projects[Number(button.dataset.projectIndex)], language);
+        };
         document.getElementById('projectsTitle').textContent = page.title;
         document.getElementById('projects-intro').textContent = page.intro;
         document.getElementById('projects-note').textContent = page.note;
@@ -110,31 +118,6 @@ function renderAllTrainings(trainings, language) {
                     <img src="${training.badgeImg}" alt="${training.title}" loading="lazy" decoding="async" style="width:70px;height:auto;margin-top:0.5rem;display:block;margin-left:auto;margin-right:auto;">
                 </a>` : ''}
         </div>
-    `).join('');
-}
-
-// Make the purpose, stack and available next steps visible without opening a modal.
-function renderAllProjects(projects, language = 'fr') {
-    const t = language === 'fr'
-        ? { details: 'Explorer le projet', site: 'Ouvrir le site', contact: 'En discuter', technologies: 'Technologies' }
-        : { details: 'Explore project', site: 'Open website', contact: 'Discuss this project', technologies: 'Technologies' };
-    return projects.map((project, index) => `
-        <article class="project-card" id="${projectId(project.title)}">
-            <img src="${project.image}" alt="${project.title}" class="project-image" width="640" height="360" loading="lazy" decoding="async">
-            <div class="project-card__body">
-                <p class="project-category">${project.category}</p>
-                <h2>${project.title}</h2>
-                <p class="project-summary">${project.summary}</p>
-                <ul class="project-stack" aria-label="${t.technologies}">
-                    ${project.technologies.map(tech => `<li>${tech}</li>`).join('')}
-                </ul>
-                <p class="project-availability">${project.availability}</p>
-                <div class="project-actions">
-                    <button type="button" class="view-details-btn" data-project-index="${index}" data-language="${language}" aria-label="${t.details} : ${project.title}" onclick="window.openProjectModal(${index}, '${language}')">${t.details}</button>
-                    ${project.link ? `<a href="${project.link}" target="_blank" rel="noopener noreferrer">${t.site}<span class="sr-only"> — ${project.title}</span></a>` : `<a href="index.html#contact">${t.contact}<span class="sr-only"> — ${project.title}</span></a>`}
-                </div>
-            </div>
-        </article>
     `).join('');
 }
 
@@ -217,25 +200,3 @@ function updatePageMeta(language, pageType) {
         sectionTitle.textContent = pageTranslations.sectionTitle;
     }
 }
-
-// Global function to open project modal
-window.openProjectModal = async function(projectIndex, language) {
-
-    try {
-        const data = await loadPortfolioData();
-        if (!data || !data.projects || !data.projects[language]) {
-            console.error('Project data not found');
-            return;
-        }
-
-        const project = data.projects[language][projectIndex];
-        if (!project) {
-            console.error(`Project at index ${projectIndex} not found`);
-            return;
-        }
-
-        modalManager.openModal(project, language);
-    } catch (error) {
-        console.error('Error opening project modal:', error);
-    }
-};

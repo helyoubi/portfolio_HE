@@ -40,6 +40,11 @@
     --text-secondary: #94a3b8;
     /* Slate 400 */
 
+    /* Project showcase */
+    --project-live: #4ade80;
+    --project-stage: #262b35;
+    --project-device: #05070a;
+
     /* Borders & UI Elements */
     --border-color: rgba(255, 255, 255, 0.08);
     --border-hover: rgba(255, 255, 255, 0.15);
@@ -109,6 +114,11 @@
     /* Slate 900 */
     --text-secondary: #475569;
     /* Slate 600 */
+
+    /* Project showcase */
+    --project-live: #15803d;
+    --project-stage: #dbe4ec;
+    --project-device: #0f172a;
 
     /* Borders & UI Elements */
     --border-color: rgba(0, 0, 0, 0.08);
