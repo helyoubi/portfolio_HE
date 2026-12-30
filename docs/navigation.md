@@ -22,17 +22,18 @@
 
 ## Ajouter un lien de navigation
 
-1. Ajouter `<a>` dans la nav de chaque page (index.html, trainings.html, projects.html, veille.html, howto.html)
-2. Ajouter l'entrée de traduction dans `updateNavigationLanguage()` (FR + EN) — voir [i18n.md](i18n.md)
-3. Si lien d'ancre (`#section`) : le smooth scroll est automatique via `main.js`
-4. Si nouvelle page : vérifier le header sticky et la cohérence visuelle
+1. Menu hamburger : ajouter `<a data-section="...">` dans la nav de chaque page (`index`, `projects`, `ai`, `trainings`, `howto`, `veille`)
+2. Ajouter la même clé dans `updateNavigationLanguage()` (FR + EN) — voir [i18n.md](i18n.md)
+3. Barre du haut : modifier `renderQuickNav()`, puis `npm run update-cache`
+4. Si lien d'ancre (`#section`) : le smooth scroll est automatique via `main.js`
+5. Si nouvelle page : suivre aussi la liste de [pwa-cache.md](pwa-cache.md), puis vérifier le header sticky
 
 ## Ajouter une nouvelle section avec ancre
 
-1. Section avec `id="ma-section"` dans le HTML
+1. Section `<section id="ma-section">` dans le rendu (`dataLoader.js` ou `homeHighlights.js`), pas dans le HTML généré
 2. Lien `<a href="#ma-section">` dans la nav
 3. Le scroll smooth + le scroll-to-top fonctionnent automatiquement
-4. Si la section doit déclencher l'animation reveal au scroll : classe attendue par `main.js`
+4. Si la section doit déclencher l'animation reveal au scroll : classe `section`, à laquelle `main.js` ajoute `visible`
 
 ## Mobile
 

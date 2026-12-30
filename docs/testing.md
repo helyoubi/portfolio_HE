@@ -14,8 +14,8 @@
 Tests **simples et utiles** plutôt qu'exhaustifs :
 - Vérifier que les modules chargent sans erreur
 - Vérifier la structure des données (`portfolioData.json`)
-- Vérifier les fonctions critiques (langue, thème, modal)
-- Pas de mock complexe — préférer des vérifications d'existence
+- Vérifier les fonctions critiques (langue, thème, modal) et le HTML produit
+- Pas de mock complexe
 
 ## Squelette d'un test
 
@@ -42,17 +42,21 @@ describe('monModule', () => {
 | `dataLoader.test.mjs` | Chargement et rendu des données |
 | `contact.test.mjs` | Copie de l’adresse e-mail |
 | `hamburgerMenu.test.mjs` | Menu mobile |
+| `homeHighlights.test.mjs` | Poste actuel, expérience, compétences, projets à la une |
 | `languageManager.test.mjs` | Switch FR/EN |
 | `main.test.mjs` | Smooth scroll, scroll-to-top |
+| `modalManager.test.mjs` | Modal projet et galerie |
 | `pageLoader.test.mjs` | Chargement pages dynamiques |
-| `portfolioData.test.mjs` | Schéma du JSON (lengths FR=EN) |
+| `portfolioData.test.mjs` | Schéma du JSON (lengths FR=EN), images et CV existants |
+| `projectView.test.mjs` | Cartes projet |
 | `themeToggle.test.mjs` | Switch thème |
 
 ## Règles invariantes
 
 1. **Si on ajoute une fonction exportée critique → un test** (au moins existence + cas nominal)
 2. **Si on modifie le schéma de `portfolioData.json`** → mettre à jour `portfolioData.test.mjs`
-3. **CI exécute `npm test`** — un test cassé bloque le merge
+3. **La CI exécute `npm test`** à chaque push : un test cassé la fait échouer. Tidy, lui, ne fait qu'afficher ses avertissements HTML
+4. **Tout fichier `.mjs` de `tests/` est exécuté comme un test** : ranger un éventuel utilitaire ailleurs
 
 ## Anti-patterns
 

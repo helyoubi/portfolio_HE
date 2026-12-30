@@ -17,7 +17,7 @@
 2. **Focus trap actif** quand la modal est ouverte (Tab/Shift+Tab restent dans la modal).
 3. **Restauration du focus** sur l'élément qui a ouvert la modal à la fermeture.
 4. **Scroll position préservée** (body lock + restore).
-5. **Escape ferme** la modal ; **flèches gauche/droite** naviguent dans la galerie.
+5. **Escape ferme** la lightbox si elle est ouverte, sinon la modal ; **flèches gauche/droite** naviguent dans la lightbox.
 6. **Dots indicators** mis à jour à chaque changement d'image.
 
 ## Patterns d'inspiration
@@ -41,7 +41,7 @@
 
 ## Tests
 
-Voir `tests/modalManager.test.mjs` si existant (sinon créer). Patterns dans [testing.md](testing.md).
+`tests/modalManager.test.mjs`. Patterns dans [testing.md](testing.md).
 
 ## Référence croisée
 

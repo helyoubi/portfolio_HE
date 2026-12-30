@@ -8,8 +8,9 @@
 2. **Source unique** : ne jamais hardcoder du contenu dans le HTML — passer par le JSON et le rendu dynamique (`scripts/dataLoader.js`).
 3. **Format des dates** :
    - EN : `"July 04, 2025"`
-   - FR : `"Juillet 04, 2025"`
-4. **Tri** : formations/certifications triées par date décroissante (plus récent en premier).
+   - FR : `"4 juillet 2025"`
+   - Jour inconnu : `"May 2022"` / `"Mai 2022"`
+4. **Tri** : formations rangées à la main par date décroissante. Le rendu suit l'ordre du JSON, sans trier.
 
 ## Schémas
 
@@ -49,7 +50,7 @@
 {
   "institution": "...",
   "title": "...",
-  "date": "Juillet 04, 2025",
+  "date": "4 juillet 2025",
   "badgeUrl": "https://...",
   "badgeImg": "assets/e-learning/<badge>.png"
 }

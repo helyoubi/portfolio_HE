@@ -24,3 +24,6 @@ Thumbs.db
 playwright-report/
 test-results/
 .playwright-mcp/
+
+# Claude Code: personal settings
+.claude/settings.local.json

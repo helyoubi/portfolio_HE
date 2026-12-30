@@ -18,7 +18,7 @@ jobs:
 
       - name: Validate every HTML page
         run: |
-          for f in index.html projects.html trainings.html howto.html veille.html; do
+          for f in index.html projects.html ai.html trainings.html howto.html veille.html; do
             echo "::group::Tidy $f"
             tidy -qe "$f" || true
             echo "::endgroup::"

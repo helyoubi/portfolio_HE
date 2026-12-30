@@ -6,28 +6,30 @@
 
 | Fichier | Rôle |
 |---|---|
-| `styles/themes.css` | Variables CSS, sélecteurs `[data-theme="light"]` / `[data-theme="dark"]` |
+| `styles/themes.css` | Variables CSS, sélecteurs `:root` (dark, par défaut) et `[data-theme="light"]` |
 | `styles/main.css` | Composants de base, utilise les variables |
 | `styles/layout.css` | Grid, flex, breakpoints responsifs |
 
 ## Règles invariantes
 
-1. **Aucune couleur hardcodée** hors de `themes.css`. Toujours passer par `var(--token)`.
-2. **Toute variable doit exister dans `light` ET `dark`** avec un fallback raisonnable : `var(--bg, #fff)`.
+1. **Aucune nouvelle couleur hardcodée** hors de `themes.css`. Toujours passer par `var(--token)`. `main.css` en contient encore quelques-unes, à remplacer à l'occasion.
+2. **Toute variable de couleur ou d'ombre existe dans les deux thèmes.** Radius et transitions sont communs, dans `:root`.
 3. **Le défaut est `dark`** (cf. `themeToggle.js`).
 4. **Le toggle persiste** dans `localStorage` clé `'theme'`.
 
 ## Convention de nommage des tokens
 
 ```
---bg-primary       /* fond global */
---bg-elevated      /* cartes, modales */
---text-primary     /* texte principal */
---text-muted       /* meta, captions */
---accent           /* couleur d'action / CTA */
---accent-contrast  /* texte sur fond accent */
---border           /* séparateurs */
+--bg-color                            /* fond global */
+--section-bg                          /* fond de section */
+--card-bg / --secondary-bg            /* cartes, modales */
+--nav-bg                              /* barre du haut */
+--text-color / --text-secondary       /* texte principal / meta, captions */
+--primary-color / --primary-hover     /* couleur d'action */
+--accent-color / --accent-color-hover
+--border-color / --border-hover       /* séparateurs */
 --shadow-sm / --shadow-md / --shadow-lg
+--hero-* / --career-* / --ai-* / --project-*   /* propres à une section */
 ```
 
 ## Ajouter un nouveau token
@@ -40,13 +42,13 @@
 ## Ajouter un composant CSS
 
 1. Mobile-first (sans media query)
-2. Media queries en `min-width` uniquement
+2. Media queries en `min-width` pour tout nouveau code (l'existant mélange `min-width` et `max-width`)
 3. Préférer Grid/Flexbox aux floats
 4. Transitions sur `color`, `background`, `border-color`, `transform`, `opacity` uniquement (perf)
 
 ## Cache busting CSS
 
-Après modification : bumper le `?v=...` dans tous les HTML qui chargent le fichier. Voir [pwa-cache.md](pwa-cache.md).
+Après modification : `npm run update-cache`. Voir [pwa-cache.md](pwa-cache.md).
 
 ## Référence croisée
 

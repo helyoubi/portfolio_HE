@@ -24,7 +24,7 @@
 |---|---|
 | Bouton hamburger | `aria-expanded`, `aria-controls`, `aria-label` |
 | Modal | `role="dialog"`, `aria-modal="true"`, `aria-labelledby` |
-| Toggle thème | `aria-pressed` ou `aria-label` mis à jour |
+| Toggle thème | `aria-label` mis à jour selon le thème et la langue |
 | Nav principale | `<nav aria-label="...">` |
 | Liens externes | `rel="noopener noreferrer"` (sécurité, pas a11y mais lié) |
 
@@ -32,7 +32,7 @@
 
 - [ ] Tab parcourt tous les éléments interactifs dans un ordre logique
 - [ ] Aucun piège au clavier (sauf modal, intentionnel)
-- [ ] Skip-link "Aller au contenu" en haut de page (recommandé)
+- [ ] Skip-link "Aller au contenu" en haut de chaque page
 - [ ] Menus/modales ferment avec Escape
 - [ ] Galerie : flèches gauche/droite naviguent
 
@@ -44,7 +44,7 @@ Outils : DevTools (onglet Accessibilité), WebAIM Contrast Checker. Tester en mo
 
 - Titres hiérarchisés (`h1` unique, puis `h2`, `h3`…) — pas de saut de niveau
 - Liens explicites : "Voir le projet X", pas "Cliquez ici"
-- Live regions (`aria-live="polite"`) pour les messages dynamiques (succès formulaire)
+- Live regions (`aria-live="polite"`) pour les messages dynamiques (copie de l'adresse e-mail)
 
 ## Anti-patterns
 

@@ -26,9 +26,11 @@ Inspiration directe des apps grand public : **Instagram, Facebook, Reddit, TikTo
 
 ## Tokens visuels (référence rapide)
 
-- **Border-radius** : 8px (cartes), 12px (modales), 999px (badges/pills, boutons CTA)
-- **Shadows** : `0 1px 2px rgba(0,0,0,.06)` (cards), `0 8px 32px rgba(0,0,0,.2)` (modales)
-- **Transitions** : `150ms ease-out` (hover), `300ms cubic-bezier(.2,.8,.2,1)` (entrée)
+Valeurs définies dans `styles/themes.css`, à utiliser via `var(...)` :
+
+- **Border-radius** : `--radius-sm` (6px), `--radius-md` (12px), `--radius-lg` (20px), `--radius-full` (pills, CTA)
+- **Shadows** : `--shadow-sm`, `--shadow-md`, `--shadow-lg`
+- **Transitions** : `--transition-fast` (0,2 s, hover), `--transition-normal` (0,3 s, entrée). `--transition-slow` (0,5 s) est trop lente pour une interaction
 - **Espacement** : multiples de 4px (4, 8, 12, 16, 24, 32, 48, 64)
 - **Touch targets** : min 44×44 px
 

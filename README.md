@@ -1,75 +1,92 @@
 # Hamza Elyoubi - Portfolio
 
-Welcome to my professional portfolio. It presents my experience as a Senior Java Software Engineer and Tech Lead, including professional AI-assisted engineering with SovBox, Capgemini's sovereign agentic AI, plus personal project practice with Codex, Claude Code, Cursor, and GitHub Copilot. The portfolio is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
+**[View the live site](https://helyoubi.github.io/portfolio_HE/)**
+
+My professional portfolio as a Senior Java Software Engineer and Tech Lead. It covers my experience, my personal projects and the way I use AI in software engineering: professionally with SovBox, Capgemini's sovereign agentic AI, and on personal projects with Codex, Claude Code, Cursor and GitHub Copilot.
 
 ## Table of Contents
 
 - [About](#about)
+- [Pages](#pages)
 - [Features](#features)
 - [Technologies Used](#technologies-used)
 - [Project Structure](#project-structure)
-- [Developer Workflows](#developer-workflows)
-- [Project Conventions](#project-conventions)
-- [Integration Points](#integration-points)
 - [Setup](#setup)
-- [Usage](#usage)
+- [Updating the Site](#updating-the-site)
 - [Contact](#contact)
 
 ## About
 
-I am Hamza Elyoubi, a Technical Leader with over 9 years of experience in software development. I am a Certified Scrum Master (PSM1) specializing in Java ecosystems, team leadership, and AI-assisted engineering. Currently, I lead technical teams at Capgemini while remaining actively involved in software delivery.
+I am Hamza Elyoubi, a Tech Lead based in Nantes, France, with over 9 years of experience in software development since October 2017, apprenticeships included. I specialize in Java ecosystems, technical leadership and AI-assisted engineering, and I am a certified Scrum Master (PSM I). At Capgemini, I support a team of 6 developers while staying hands-on in design, development and code reviews.
+
+## Pages
+
+| Page | Content |
+|---|---|
+| `index.html` | Profile, current role, experience, skills, education, featured projects and contact |
+| `projects.html` | Personal projects, each with a case study: Nass Nass, Jebna, GitHub Showcase, Fakerni, RiftSword and Absence Tracker |
+| `ai.html` | Generative AI expertise: tools, delivery workflow and engineering guardrails |
+| `trainings.html` | Courses and certifications, most recent first |
+| `howto.html` | How I use AI assistants in the development lifecycle |
+| `veille.html` | Technology watch |
 
 ## Features
 
-- **Multilingual (EN/FR)**: All content is available in English and French, with language switching.
-- **Dynamic Data Loading**: Certifications, trainings, experience, and more are loaded from `data/portfolioData.json` and rendered via JavaScript.
-- **Dark/Light Theme**: Toggle between dark and light themes, with user preference saved.
-- **Section Navigation**: Smooth navigation menu with active highlighting and jump-to-section.
-- **Paginated Trainings/Certifications**: Trainings and certifications are paginated and sorted by date (most recent first).
-- **Badge & Menu Styling**: Modern, responsive badge and menu styles for both themes.
-- **Professional Experience**: Timeline of positions and achievements.
-- **Technical Skills & Projects**: Overview of skills, frameworks, and project showcases.
-- **Generative AI Expertise**: Professional practices, tools, delivery workflow, and engineering guardrails for AI-assisted development.
-- **Direct Contact**: Email link, copy-address button, LinkedIn, GitHub and résumé.
+- **French and English**: every page switches language without reloading, and the choice is remembered.
+- **Dark and light themes**: dark by default, with the preference saved.
+- **Project case studies**: need, solution, technical choices, key facts and an image gallery with full-screen view.
+- **Mobile-first navigation**: compact top bar, plus a hamburger menu on smaller screens.
+- **Direct contact**: email link, copy-address button, LinkedIn, GitHub and résumé in both languages.
+- **Offline support**: a service worker caches the pages, and the site can be installed as an app.
+- **Accessibility**: keyboard navigation, skip link, visible focus and reduced-motion support.
 
 ## Technologies Used
 
-- **HTML5**
-- **CSS3** (with `main.css`, `themes.css`, `layout.css`)
-- **JavaScript** (modular, with `dataLoader.js`, `main.js`, `themeToggle.js`, `contact.js`)
-- **Font Awesome** (icons)
-- **Jest** (testing)
-- **GitHub Actions** (CI/CD)
+- **HTML, CSS and JavaScript** (ES modules), with no framework or bundler
+- **Font Awesome** and **Google Fonts** (Inter), loaded from a CDN
+- **Jest** with jsdom for tests
+- **GitHub Actions** for checks and **GitHub Pages** for hosting
 
 ## Project Structure
 
-- `index.html`: Main entry point, contains navigation and section anchors.
-- `data/portfolioData.json`: All portfolio data, multilingual, sorted by date.
-- `scripts/`: JS for data loading, navigation, theme, and form handling.
-- `styles/`: CSS for layout, themes, and responsiveness.
-- `assets/`: Images, badges, and certificates.
-- `tests/`: Jest test files (`.mjs` ES modules, simple existence checks).
-- `.github/workflows/test.yml`: CI/CD pipeline for lint, HTML validation, and Jest tests.
+- `data/portfolioData.json`: all the content, in French and English
+- `data/projects/`: project images
+- `scripts/`: data loading, rendering, navigation, themes, languages and project modal
+- `styles/`: components (`main.css`), theme variables (`themes.css`) and layout (`layout.css`)
+- `assets/`: icons, badges, certificates and résumés
+- `tests/`: Jest tests
+- `tools/cv/`: script that builds both résumé PDFs
+- `sw.js`, `manifest.json`: offline support and installation
+- `update-cache-version.js`: refreshes file versions and the pre-rendered HTML
+- `docs/`: development guides by topic (in French)
+- `AGENTS.md`: shared instructions for AI coding assistants
 
-## Developer Workflows
+## Setup
 
-- **Install dependencies:** `npm install` (for testing/CI only; site is static)
-- **Run tests:** `npm test` (Jest, all tests in `tests/`)
-- **No build step:** Deploy by pushing to GitHub Pages.
+The site needs an HTTP server, because browsers do not load ES modules from `file://`.
 
-## Project Conventions
+```bash
+git clone https://github.com/helyoubi/portfolio_HE.git
+cd portfolio_HE
+npx serve . -l 8000
+```
 
-- All data (certifications, trainings, etc.) must be in both `en` and `fr` arrays, with language-appropriate date formats (e.g., `April 04, 2025` for EN, `Avril 04, 2025` for FR).
-- Trainings/certifications sorted by date, most recent first.
-- Badges/certificates require both `badgeImg` and `badgeUrl`, referenced from `assets/`.
-- Tests are simple existence checks, not complex UI/event tests.
-- Use only ES module syntax in test files (`.mjs`).
+Then open <http://localhost:8000>. On Windows, `start-server.bat` does the same.
 
-## Integration Points
+To run the tests:
 
-- **Font Awesome**: Icons via CDN in `index.html`.
-- **GitHub Actions**: Workflow in `.github/workflows/test.yml` for CI/CD.
+```bash
+npm install
+npm test
+```
+
+## Updating the Site
+
+1. Edit the content in `data/portfolioData.json`, in both languages, or the code in `scripts/` and `styles/`.
+2. Run `npm run update-cache` to refresh file versions and the pre-rendered HTML.
+3. Run `npm test`.
+4. Push to `main`: GitHub Pages publishes the site.
 
 ## Contact
 
-For questions or feedback, use the contact form on the site or reach out via LinkedIn.
+Email and résumé are in the [contact section of the site](https://helyoubi.github.io/portfolio_HE/#contact), or reach me on [LinkedIn](https://www.linkedin.com/in/hamza-elyoubi/).
