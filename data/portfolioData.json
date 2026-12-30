@@ -826,18 +826,18 @@
                 "period": "December 2026",
                 "role": "Design, development and release",
                 "problem": "Offer a game rooted in Moroccan culture, in realistic 3D, that opens from a simple link on desktop, tablet or phone.",
-                "description": "Players take orders, prepare coffee, tea and msemen by hand, chat with regulars and grow their café. The game is written in TypeScript with Three.js, without a game engine, and is playable in Darija, French or English.",
+                "description": "Players take orders, prepare coffee, tea and msemen by hand, then grow their café. Regulars have their own stories, play ronda or dama with you, and a daily challenge can be shared by link. The game is written in TypeScript with Three.js, without a game engine, and is playable in Darija, French or English.",
                 "facts": [
                     {
                         "value": "5",
-                        "label": "cafés to open"
+                        "label": "cafés, each with its own layout"
                     },
                     {
                         "value": "33",
                         "label": "levels"
                     },
                     {
-                        "value": "189",
+                        "value": "253",
                         "label": "automated tests"
                     }
                 ],
@@ -875,19 +875,37 @@
                 "gallery": [
                     {
                         "src": "data/projects/nass-nass/home.webp",
-                        "caption": "Home screen of the second café, in Habous",
+                        "caption": "The Habous café and its arches",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/corniche.webp",
+                        "caption": "The Corniche café, facing the ocean",
                         "width": 1440,
                         "height": 810
                     },
                     {
                         "src": "data/projects/nass-nass/service.webp",
-                        "caption": "Service: orders, customer patience and the daily goal",
+                        "caption": "Service: orders, customers and the daily goal",
                         "width": 1440,
                         "height": 810
                     },
                     {
                         "src": "data/projects/nass-nass/latte-art.webp",
                         "caption": "Preparing a drink at the counter, step by step",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/ronda.webp",
+                        "caption": "A game of ronda against a regular",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/dama.webp",
+                        "caption": "Dama, played with bottle caps",
                         "width": 1440,
                         "height": 810
                     },
@@ -915,7 +933,7 @@
                 "period": "Since July 2025",
                 "role": "Design, app, backend and publishing",
                 "problem": "Bring scattered offers together and keep them reliable: prices change, products sell out and listings can be misleading.",
-                "description": "The Flutter app combines a community feed, search by city, store and price, votes, comments and personalised alerts. Offers are reviewed before publication, and the community then reports those that are no longer valid.",
+                "description": "The Flutter app combines a community feed, search by city, store and price, votes, comments and personalised alerts. Users can follow contributors and earn badges. In-store deals start in Casablanca, Rabat, Salé and Témara; online deals are visible everywhere.",
                 "facts": [
                     {
                         "value": "1,300+",
@@ -928,12 +946,12 @@
                 ],
                 "challenges": [
                     {
-                        "title": "Protecting data",
-                        "text": "Access rights are enforced in PostgreSQL, row by row, and verified by database tests."
+                        "title": "Keeping prices right",
+                        "text": "Every night, a check rereads merchant pages. An offer that costs more or has gone is removed, and a price drop is highlighted in the app."
                     },
                     {
-                        "title": "Working on unstable networks",
-                        "text": "The first screen does not depend on the network, the recent feed stays readable and drafts are kept on the phone."
+                        "title": "Protecting data",
+                        "text": "Access rights are enforced in PostgreSQL, row by row, and verified by database tests."
                     },
                     {
                         "title": "Moderating a community",
@@ -991,6 +1009,12 @@
                         "height": 1558
                     },
                     {
+                        "src": "data/projects/Jebna/store.webp",
+                        "caption": "An in-store offer, with the saving worked out",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
                         "src": "data/projects/Jebna/search-filters.webp",
                         "caption": "Search filters",
                         "width": 720,
@@ -999,6 +1023,12 @@
                     {
                         "src": "data/projects/Jebna/alerts.webp",
                         "caption": "An alert based on your criteria",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/badges.webp",
+                        "caption": "Contributor badges",
                         "width": 720,
                         "height": 1558
                     }
@@ -1011,18 +1041,18 @@
                 "featured": true,
                 "live": true,
                 "availability": "Live, no account needed",
-                "period": "May to September 2026",
+                "period": "May to December 2026",
                 "role": "Design, development and SEO",
                 "problem": "A GitHub profile shows code, but does a poor job of presenting projects to someone short on time.",
-                "description": "Enter a username, choose repositories, a template and colours, then export to HTML, JSX or PNG. A public page and design links also make the result shareable.",
+                "description": "Enter a username, choose repositories, a template and colours, or an image whose palette the tool picks up. The result exports as a web page, a React component or an image, and can be shared by link or on a public page.",
                 "facts": [
                     {
                         "value": "13",
                         "label": "card templates"
                     },
                     {
-                        "value": "3",
-                        "label": "main formats: HTML, JSX, PNG"
+                        "value": "7",
+                        "label": "ways to export"
                     }
                 ],
                 "challenges": [
@@ -1061,8 +1091,8 @@
                     {
                         "src": "data/projects/gh-showcase/studio.webp",
                         "caption": "The studio: template, colours and visible elements",
-                        "width": 1424,
-                        "height": 890
+                        "width": 1440,
+                        "height": 900
                     },
                     {
                         "src": "data/projects/gh-showcase/landing.webp",
@@ -1077,32 +1107,45 @@
                         "height": 900
                     },
                     {
-                        "src": "data/projects/gh-showcase/live-preview.webp",
-                        "caption": "Live preview",
+                        "src": "data/projects/gh-showcase/export.webp",
+                        "caption": "The seven ways to export the result",
                         "width": 1440,
                         "height": 900
                     },
                     {
                         "src": "data/projects/gh-showcase/public-page.webp",
                         "caption": "A generated public page",
-                        "width": 1424,
-                        "height": 890
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             },
             {
                 "title": "Fakerni",
                 "category": "Reminders between loved ones",
-                "summary": "Create reminders and send them to loved ones, without an account.",
+                "summary": "Remind a parent to take their medicine, in your own voice, and know if they answered.",
                 "featured": false,
-                "live": false,
-                "availability": "Demo on request",
-                "period": "March to June 2026",
+                "live": true,
+                "availability": "Live, no account needed",
+                "period": "March to December 2026",
                 "role": "Design, app and backend",
-                "problem": "Reminding a loved one about medicine or an appointment should not require them to create an account.",
-                "description": "Reminders are shared by link or sent to a contact, with notifications. The interface is available in French, English and Arabic. The same code produces the web app and the Android and iOS projects, which are not yet published on the stores.",
-                "facts": [],
+                "problem": "A standard reminder rings, but does not tell the family whether the parent took their medicine.",
+                "description": "Record a 30-second message and send a link. Your loved one accepts with one tap, with nothing to install, then gets a single screen with one big “Done” button. The interface is available in French, English and Arabic. The Android and iOS versions are not yet published. Screenshots use fictional data.",
+                "facts": [
+                    {
+                        "value": "30 s",
+                        "label": "voice message"
+                    },
+                    {
+                        "value": "3",
+                        "label": "languages: French, English, Arabic"
+                    }
+                ],
                 "challenges": [
+                    {
+                        "title": "Speaking up when nobody answers",
+                        "text": "A scheduler in PostgreSQL nudges the loved one once, in their local time, then tells the sender."
+                    },
                     {
                         "title": "Security without accounts",
                         "text": "Each device has an identifier and a secret, checked by a dedicated API before any data access."
@@ -1127,87 +1170,89 @@
                     "lovable.dev",
                     "Claude Code"
                 ],
-                "image": "data/projects/Fakerni/fakerni-02-home.png",
+                "image": "data/projects/Fakerni/create.webp",
                 "layout": "phone",
-                "link": "",
-                "linkLabel": "",
+                "link": "https://fakerni-six.vercel.app",
+                "linkLabel": "Open website",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/Fakerni/fakerni-02-home.png",
-                        "caption": "The current reminder",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/create.webp",
+                        "caption": "Creating a reminder, with a voice message",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-03-reminders.png",
-                        "caption": "All reminders, sent and received",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/parent.webp",
+                        "caption": "The loved one’s screen: listen, then confirm",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-06-create-filled.png",
-                        "caption": "Creating a reminder",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/activity.webp",
+                        "caption": "Follow-up: without an answer, the sender is told",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-05-contact-picker.png",
-                        "caption": "Choosing a contact",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/accept.webp",
+                        "caption": "The invitation received by link",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-07-connect.png",
-                        "caption": "Connecting with loved ones",
-                        "width": 412,
-                        "height": 915
-                    },
-                    {
-                        "src": "data/projects/Fakerni/fakerni-01-onboarding.png",
-                        "caption": "First launch",
-                        "width": 412,
-                        "height": 915
-                    },
-                    {
-                        "src": "data/projects/Fakerni/fakerni-08-settings.png",
-                        "caption": "Settings",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/home.webp",
+                        "caption": "Today’s reminders",
+                        "width": 720,
+                        "height": 1599
                     }
                 ]
             },
             {
                 "title": "RiftSword",
-                "category": "Gaming companion",
-                "summary": "Choose your next League of Legends champion, solo or with a partner.",
+                "category": "Game for friends",
+                "summary": "A bingo between two teams of friends, played on their real League of Legends matches.",
                 "featured": false,
                 "live": true,
-                "availability": "Live",
-                "period": "August 2025 to June 2026",
+                "availability": "Live, free, no account needed",
+                "period": "August 2025 to December 2026",
                 "role": "Design and development",
-                "problem": "Before a match, players must quickly pick a champion that suits their role, rank and partner.",
-                "description": "RiftSword began as a challenge generator and became a preparation tool. It suggests three champions with the reasons behind each choice, then tracks matches. Without live statistics, it uses a fallback tier list, labelled on screen.",
-                "facts": [],
-                "challenges": [
+                "problem": "Give a group of friends a reason to play together again, without changing how they play.",
+                "description": "Two teams share a board of 25 objectives. The first to achieve one takes the square, and a full line earns a bonus. Players join with a link, and the board can post to Discord or appear in a stream. Today, players tick their own squares; automatic match reading is built but not yet enabled online.",
+                "facts": [
                     {
-                        "title": "Explained recommendations",
-                        "text": "The score combines tier, player comfort and partner synergy, and each reason is displayed."
+                        "value": "54",
+                        "label": "possible objectives"
                     },
                     {
-                        "title": "Protecting the Riot key",
-                        "text": "Calls to the Riot Games API go through server functions, so the key never reaches the browser."
+                        "value": "1 to 5",
+                        "label": "players per team"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "A score that stays right",
+                        "text": "The engine rebuilds the board from the matches, so the result does not depend on the order they arrive in."
+                    },
+                    {
+                        "title": "Two players on the same square",
+                        "text": "Each write checks the board version, so simultaneous claims never erase one another."
+                    },
+                    {
+                        "title": "Keeping little data",
+                        "text": "No accounts, secrets kept on the server and boards deleted 30 days after they end."
                     }
                 ],
                 "technologies": [
                     "React",
                     "TypeScript",
                     "Vite",
+                    "PostgreSQL",
+                    "Vercel Functions",
+                    "TanStack Query",
+                    "Zod",
                     "Riot Games API",
-                    "Supabase",
-                    "Tailwind CSS",
-                    "Radix UI",
-                    "Capacitor"
+                    "Vitest"
                 ],
                 "AIAssistant": [
                     "lovable.dev",
@@ -1215,58 +1260,65 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/RiftSword/planner.webp",
+                "image": "data/projects/RiftSword/home.webp",
                 "layout": "wide",
                 "link": "https://riftsword.vercel.app",
                 "linkLabel": "Open website",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/RiftSword/planner.webp",
-                        "caption": "Session setup",
+                        "src": "data/projects/RiftSword/home.webp",
+                        "caption": "Home page and its demo board",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/RiftSword/picks.webp",
-                        "caption": "Three suggested champions, with reasons",
+                        "src": "data/projects/RiftSword/board.webp",
+                        "caption": "A match in progress between two teams",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/RiftSword/mobile-setup.webp",
-                        "caption": "Session setup on a phone",
-                        "width": 720,
-                        "height": 1559
-                    },
-                    {
-                        "src": "data/projects/RiftSword/mobile-picks.webp",
-                        "caption": "Recommendations on a phone",
-                        "width": 720,
-                        "height": 1559
+                        "src": "data/projects/RiftSword/create.webp",
+                        "caption": "Creating a board, and the rules",
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             },
             {
-                "title": "Absence Tracker",
-                "category": "Internal team tool",
-                "summary": "Read team absences in a calendar instead of a spreadsheet.",
+                "title": "Relève",
+                "category": "Team tool",
+                "summary": "See which topics will have nobody during time off, and arrange who takes over.",
                 "featured": false,
                 "live": false,
                 "availability": "Prototype, demo on request",
-                "period": "August 2025",
+                "period": "August 2025, resumed in December 2026",
                 "role": "Design and development",
-                "problem": "An absence schedule kept in Excel becomes hard to read as the team grows.",
-                "description": "The prototype reads an Excel file, local or on SharePoint, and displays it as a filterable calendar and a dashboard. The spreadsheet remains the source, so the team keeps its habits. Screenshots use fictional data.",
-                "facts": [],
-                "challenges": [
+                "problem": "A calendar says who is away, not which topics are left with nobody.",
+                "description": "First an absence calendar read from Excel, the project now answers a different question: who takes over? It helps prepare for time off, unblock a colleague during the absence and keep what was learned on return. The interface is in French, and the demo uses a fictional team.",
+                "facts": [
                     {
-                        "title": "Interpreting a human spreadsheet",
-                        "text": "The service recognises French dates, absence codes and cell colours."
+                        "value": "60",
+                        "label": "days of risks visible in advance"
                     },
                     {
-                        "title": "Keeping data up to date",
-                        "text": "The file is read regularly and open screens are refreshed with Socket.IO."
+                        "value": "4",
+                        "label": "stages: before, during, return, next"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Showing a risk at a glance",
+                        "text": "Each person is a coloured ribbon. It breaks during their time off, and a colleague fills the gap."
+                    },
+                    {
+                        "title": "Helping without monitoring",
+                        "text": "Indicators cover topics, never people, and sensitive reasons, such as illness, are not sent to the screen."
+                    },
+                    {
+                        "title": "Building on what exists",
+                        "text": "The calendar read from Excel or SharePoint is still available: the new journey was added without breaking it."
                     }
                 ],
                 "technologies": [
@@ -1274,10 +1326,10 @@
                     "JavaScript",
                     "Node.js",
                     "Express",
+                    "Tailwind CSS",
+                    "Motion",
                     "Microsoft Graph",
-                    "SharePoint",
-                    "Socket.IO",
-                    "Tailwind CSS"
+                    "Socket.IO"
                 ],
                 "AIAssistant": [
                     "rocket.new",
@@ -1285,23 +1337,35 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/absence_tracker/dashboard.webp",
+                "image": "data/projects/releve/home.webp",
                 "layout": "wide",
                 "link": "",
                 "linkLabel": "",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/absence_tracker/dashboard.webp",
-                        "caption": "The dashboard",
+                        "src": "data/projects/releve/home.webp",
+                        "caption": "Home page: Karim takes over from Marie",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/absence_tracker/calendar.webp",
-                        "caption": "The monthly calendar",
+                        "src": "data/projects/releve/risks.webp",
+                        "caption": "Topics with no backup in the next 60 days",
                         "width": 1440,
-                        "height": 950
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/releve/prepare.webp",
+                        "caption": "Preparing for time off",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/releve/blocked.webp",
+                        "caption": "A colleague stuck during the absence",
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             }
@@ -1317,18 +1381,18 @@
                 "period": "Décembre 2026",
                 "role": "Conception, développement et mise en ligne",
                 "problem": "Proposer un jeu ancré dans la culture marocaine, en 3D réaliste, qui s’ouvre avec un simple lien sur ordinateur, tablette ou téléphone.",
-                "description": "On prend les commandes, on prépare cafés, thés et msemen à la main, on discute avec les habitués, puis on agrandit son café. Le jeu est écrit en TypeScript avec Three.js, sans moteur de jeu, et se joue en darija, en français ou en anglais.",
+                "description": "On prend les commandes, on prépare cafés, thés et msemen à la main, puis on agrandit son café. Les habitués ont leur histoire, on joue à la ronda ou à la dama avec eux, et un défi quotidien se partage par lien. Le jeu est écrit en TypeScript avec Three.js, sans moteur de jeu, et se joue en darija, en français ou en anglais.",
                 "facts": [
                     {
                         "value": "5",
-                        "label": "cafés à ouvrir"
+                        "label": "cafés, chacun avec sa forme"
                     },
                     {
                         "value": "33",
                         "label": "niveaux"
                     },
                     {
-                        "value": "189",
+                        "value": "253",
                         "label": "tests automatisés"
                     }
                 ],
@@ -1366,19 +1430,37 @@
                 "gallery": [
                     {
                         "src": "data/projects/nass-nass/home.webp",
-                        "caption": "L’accueil du deuxième café, aux Habous",
+                        "caption": "Le café des Habous et ses arcades",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/corniche.webp",
+                        "caption": "Le café de la Corniche, face à l’océan",
                         "width": 1440,
                         "height": 810
                     },
                     {
                         "src": "data/projects/nass-nass/service.webp",
-                        "caption": "Le service : commandes, patience des clients et objectif du jour",
+                        "caption": "Le service : commandes, clients et objectif du jour",
                         "width": 1440,
                         "height": 810
                     },
                     {
                         "src": "data/projects/nass-nass/latte-art.webp",
                         "caption": "La préparation au comptoir, geste par geste",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/ronda.webp",
+                        "caption": "Une partie de ronda contre un habitué",
+                        "width": 1440,
+                        "height": 810
+                    },
+                    {
+                        "src": "data/projects/nass-nass/dama.webp",
+                        "caption": "La dama, jouée avec des bouchons",
                         "width": 1440,
                         "height": 810
                     },
@@ -1406,7 +1488,7 @@
                 "period": "Depuis juillet 2025",
                 "role": "Conception, application, backend et publication",
                 "problem": "Rassembler des offres dispersées, et garder une information fiable : un prix change, un produit disparaît, une annonce peut être trompeuse.",
-                "description": "L’application Flutter réunit un fil communautaire, la recherche par ville, magasin et prix, les votes, les commentaires et des alertes personnalisées. Les offres sont validées avant publication, puis la communauté signale celles qui ne sont plus valables.",
+                "description": "L’application Flutter réunit un fil communautaire, la recherche par ville, magasin et prix, les votes, les commentaires et des alertes personnalisées. On peut suivre un contributeur et gagner des badges. Les offres en magasin démarrent à Casablanca, Rabat, Salé et Témara ; les offres en ligne sont visibles partout.",
                 "facts": [
                     {
                         "value": "1 300+",
@@ -1419,12 +1501,12 @@
                 ],
                 "challenges": [
                     {
-                        "title": "Protéger les données",
-                        "text": "Les droits d’accès sont appliqués dans PostgreSQL, ligne par ligne, et vérifiés par des tests de base de données."
+                        "title": "Garder des prix justes",
+                        "text": "Chaque nuit, un contrôle relit les pages des marchands. Une offre plus chère ou disparue est retirée, une baisse est signalée dans l’application."
                     },
                     {
-                        "title": "Fonctionner avec un réseau instable",
-                        "text": "Le premier écran ne dépend pas du réseau, le fil récent reste consultable et les brouillons sont gardés sur le téléphone."
+                        "title": "Protéger les données",
+                        "text": "Les droits d’accès sont appliqués dans PostgreSQL, ligne par ligne, et vérifiés par des tests de base de données."
                     },
                     {
                         "title": "Modérer une communauté",
@@ -1482,6 +1564,12 @@
                         "height": 1558
                     },
                     {
+                        "src": "data/projects/Jebna/store.webp",
+                        "caption": "Une offre en magasin, avec l’économie calculée",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
                         "src": "data/projects/Jebna/search-filters.webp",
                         "caption": "Les filtres de recherche",
                         "width": 720,
@@ -1490,6 +1578,12 @@
                     {
                         "src": "data/projects/Jebna/alerts.webp",
                         "caption": "Une alerte selon ses critères",
+                        "width": 720,
+                        "height": 1558
+                    },
+                    {
+                        "src": "data/projects/Jebna/badges.webp",
+                        "caption": "Les badges des contributeurs",
                         "width": 720,
                         "height": 1558
                     }
@@ -1502,18 +1596,18 @@
                 "featured": true,
                 "live": true,
                 "availability": "En ligne, sans compte",
-                "period": "Mai à septembre 2026",
+                "period": "Mai à décembre 2026",
                 "role": "Conception, développement et référencement",
                 "problem": "Un profil GitHub montre du code, mais présente mal les projets à quelqu’un qui a peu de temps.",
-                "description": "On saisit un nom d’utilisateur, on choisit ses dépôts, un modèle et des couleurs, puis on exporte en HTML, JSX ou PNG. Une page publique et des liens de design permettent aussi de partager le résultat.",
+                "description": "On saisit un nom d’utilisateur, on choisit ses dépôts, un modèle et des couleurs, ou une image dont l’outil reprend les teintes. Le résultat s’exporte en page web, en composant React ou en image, et se partage par lien ou sur une page publique.",
                 "facts": [
                     {
                         "value": "13",
                         "label": "modèles de cartes"
                     },
                     {
-                        "value": "3",
-                        "label": "formats principaux : HTML, JSX, PNG"
+                        "value": "7",
+                        "label": "façons d’exporter"
                     }
                 ],
                 "challenges": [
@@ -1552,8 +1646,8 @@
                     {
                         "src": "data/projects/gh-showcase/studio.webp",
                         "caption": "Le studio : modèle, couleurs et éléments affichés",
-                        "width": 1424,
-                        "height": 890
+                        "width": 1440,
+                        "height": 900
                     },
                     {
                         "src": "data/projects/gh-showcase/landing.webp",
@@ -1568,32 +1662,45 @@
                         "height": 900
                     },
                     {
-                        "src": "data/projects/gh-showcase/live-preview.webp",
-                        "caption": "L’aperçu en direct",
+                        "src": "data/projects/gh-showcase/export.webp",
+                        "caption": "Les sept façons d’exporter le résultat",
                         "width": 1440,
                         "height": 900
                     },
                     {
                         "src": "data/projects/gh-showcase/public-page.webp",
                         "caption": "Une page publique générée",
-                        "width": 1424,
-                        "height": 890
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             },
             {
                 "title": "Fakerni",
                 "category": "Rappels entre proches",
-                "summary": "Créer des rappels et les envoyer à ses proches, sans créer de compte.",
+                "summary": "Rappeler un médicament à un parent, avec sa propre voix, et savoir s’il a répondu.",
                 "featured": false,
-                "live": false,
-                "availability": "Démonstration sur demande",
-                "period": "Mars à juin 2026",
+                "live": true,
+                "availability": "En ligne, sans compte",
+                "period": "Mars à décembre 2026",
                 "role": "Conception, application et backend",
-                "problem": "Rappeler un médicament ou un rendez-vous à un proche ne devrait pas lui demander de créer un compte.",
-                "description": "Les rappels se partagent par lien ou s’envoient à un contact, avec notifications. L’interface existe en français, anglais et arabe. Le même code produit l’application web et les projets Android et iOS, qui ne sont pas encore publiés sur les stores.",
-                "facts": [],
+                "problem": "Un rappel classique sonne, mais ne dit pas à la famille si le parent a pris son médicament.",
+                "description": "On enregistre un message de 30 secondes et on envoie un lien. Le proche accepte d’un geste, sans rien installer, puis retrouve un seul écran avec un gros bouton « C’est fait ». L’interface existe en français, anglais et arabe. Les versions Android et iOS ne sont pas encore publiées. Les captures utilisent des données fictives.",
+                "facts": [
+                    {
+                        "value": "30 s",
+                        "label": "de message vocal"
+                    },
+                    {
+                        "value": "3",
+                        "label": "langues : français, anglais, arabe"
+                    }
+                ],
                 "challenges": [
+                    {
+                        "title": "Prévenir quand personne ne répond",
+                        "text": "Un planificateur dans PostgreSQL relance le proche une fois, à son heure locale, puis prévient l’expéditeur."
+                    },
                     {
                         "title": "Sécurité sans compte",
                         "text": "Chaque appareil possède un identifiant et un secret, vérifiés par une API dédiée avant tout accès aux données."
@@ -1618,87 +1725,89 @@
                     "lovable.dev",
                     "Claude Code"
                 ],
-                "image": "data/projects/Fakerni/fakerni-02-home.png",
+                "image": "data/projects/Fakerni/create.webp",
                 "layout": "phone",
-                "link": "",
-                "linkLabel": "",
+                "link": "https://fakerni-six.vercel.app",
+                "linkLabel": "Ouvrir le site",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/Fakerni/fakerni-02-home.png",
-                        "caption": "Le rappel du moment",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/create.webp",
+                        "caption": "La création d’un rappel, avec un message vocal",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-03-reminders.png",
-                        "caption": "Tous les rappels, envoyés et reçus",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/parent.webp",
+                        "caption": "L’écran du proche : écouter, puis confirmer",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-06-create-filled.png",
-                        "caption": "La création d’un rappel",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/activity.webp",
+                        "caption": "Le suivi : sans réponse, l’expéditeur est prévenu",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-05-contact-picker.png",
-                        "caption": "Le choix d’un proche",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/accept.webp",
+                        "caption": "L’invitation reçue par lien",
+                        "width": 720,
+                        "height": 1599
                     },
                     {
-                        "src": "data/projects/Fakerni/fakerni-07-connect.png",
-                        "caption": "La connexion entre proches",
-                        "width": 412,
-                        "height": 915
-                    },
-                    {
-                        "src": "data/projects/Fakerni/fakerni-01-onboarding.png",
-                        "caption": "Le premier lancement",
-                        "width": 412,
-                        "height": 915
-                    },
-                    {
-                        "src": "data/projects/Fakerni/fakerni-08-settings.png",
-                        "caption": "Les paramètres",
-                        "width": 412,
-                        "height": 915
+                        "src": "data/projects/Fakerni/home.webp",
+                        "caption": "Les rappels du jour",
+                        "width": 720,
+                        "height": 1599
                     }
                 ]
             },
             {
                 "title": "RiftSword",
-                "category": "Compagnon de jeu",
-                "summary": "Choisir son prochain champion sur League of Legends, seul ou en duo.",
+                "category": "Jeu entre amis",
+                "summary": "Un bingo entre deux équipes d’amis, sur leurs vraies parties de League of Legends.",
                 "featured": false,
                 "live": true,
-                "availability": "En ligne",
-                "period": "Août 2025 à juin 2026",
+                "availability": "En ligne, gratuit et sans compte",
+                "period": "Août 2025 à décembre 2026",
                 "role": "Conception et développement",
-                "problem": "Avant une partie, il faut choisir vite un champion adapté à son rôle, à son niveau et à son partenaire.",
-                "description": "D’abord générateur de défis, RiftSword est devenu un outil de préparation. Il propose trois champions avec les raisons du choix, puis garde le suivi des parties. Sans statistiques en direct, il utilise un classement de secours, signalé à l’écran.",
-                "facts": [],
-                "challenges": [
+                "problem": "Donner à un groupe d’amis une raison de rejouer ensemble, sans changer leur façon de jouer.",
+                "description": "Deux équipes partagent une grille de 25 objectifs. La première qui en réussit un prend la case, et une ligne complète rapporte un bonus. On rejoint par un lien, et la grille peut s’annoncer sur Discord ou s’afficher dans un stream. Aujourd’hui, chacun coche ses cases ; la lecture automatique des parties est développée, mais pas encore activée en ligne.",
+                "facts": [
                     {
-                        "title": "Des recommandations expliquées",
-                        "text": "Le score combine le classement, l’aisance du joueur et l’entente avec le partenaire, et chaque raison est affichée."
+                        "value": "54",
+                        "label": "objectifs possibles"
                     },
                     {
-                        "title": "Protéger la clé Riot",
-                        "text": "Les appels à l’API Riot Games passent par des fonctions serveur : la clé n’arrive jamais dans le navigateur."
+                        "value": "1 à 5",
+                        "label": "joueurs par équipe"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Un score toujours juste",
+                        "text": "Le moteur recalcule la grille à partir des parties : le résultat ne dépend pas de l’ordre dans lequel elles arrivent."
+                    },
+                    {
+                        "title": "Deux joueurs sur la même case",
+                        "text": "Chaque écriture vérifie la version de la grille, pour qu’une prise simultanée n’efface pas l’autre."
+                    },
+                    {
+                        "title": "Garder peu de données",
+                        "text": "Pas de compte, des secrets gardés côté serveur et des grilles supprimées 30 jours après leur fin."
                     }
                 ],
                 "technologies": [
                     "React",
                     "TypeScript",
                     "Vite",
+                    "PostgreSQL",
+                    "Vercel Functions",
+                    "TanStack Query",
+                    "Zod",
                     "Riot Games API",
-                    "Supabase",
-                    "Tailwind CSS",
-                    "Radix UI",
-                    "Capacitor"
+                    "Vitest"
                 ],
                 "AIAssistant": [
                     "lovable.dev",
@@ -1706,58 +1815,65 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/RiftSword/planner.webp",
+                "image": "data/projects/RiftSword/home.webp",
                 "layout": "wide",
                 "link": "https://riftsword.vercel.app",
                 "linkLabel": "Ouvrir le site",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/RiftSword/planner.webp",
-                        "caption": "La préparation de la session",
+                        "src": "data/projects/RiftSword/home.webp",
+                        "caption": "L’accueil et sa grille de démonstration",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/RiftSword/picks.webp",
-                        "caption": "Trois champions proposés et expliqués",
+                        "src": "data/projects/RiftSword/board.webp",
+                        "caption": "Une partie en cours entre deux équipes",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/RiftSword/mobile-setup.webp",
-                        "caption": "La préparation sur téléphone",
-                        "width": 720,
-                        "height": 1559
-                    },
-                    {
-                        "src": "data/projects/RiftSword/mobile-picks.webp",
-                        "caption": "Les recommandations sur téléphone",
-                        "width": 720,
-                        "height": 1559
+                        "src": "data/projects/RiftSword/create.webp",
+                        "caption": "La création d’une grille et les règles",
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             },
             {
-                "title": "Absence Tracker",
-                "category": "Outil interne pour équipes",
-                "summary": "Lire les absences d’une équipe dans un calendrier plutôt que dans un tableur.",
+                "title": "Relève",
+                "category": "Outil pour équipes",
+                "summary": "Voir quels sujets n’auront plus personne pendant un congé, et organiser le relais.",
                 "featured": false,
                 "live": false,
                 "availability": "Prototype, démonstration sur demande",
-                "period": "Août 2025",
+                "period": "Août 2025, repris en décembre 2026",
                 "role": "Conception et développement",
-                "problem": "Un planning d’absences tenu dans Excel devient difficile à lire dès que l’équipe grandit.",
-                "description": "Le prototype lit un fichier Excel, local ou sur SharePoint, et l’affiche en calendrier filtrable et en tableau de bord. Le tableur reste la source : l’équipe garde ses habitudes. Les captures utilisent des données fictives.",
-                "facts": [],
-                "challenges": [
+                "problem": "Un calendrier dit qui est absent, pas quels sujets se retrouvent sans personne.",
+                "description": "D’abord calendrier d’absences lu depuis Excel, le projet répond maintenant à une autre question : qui prend le relais ? Il aide à préparer un départ, à débloquer un collègue pendant l’absence et à garder ce qui a été appris au retour. La démonstration utilise une équipe fictive.",
+                "facts": [
                     {
-                        "title": "Interpréter un tableur humain",
-                        "text": "Le service reconnaît les dates en français, les codes d’absence et la couleur des cellules."
+                        "value": "60",
+                        "label": "jours de risques visibles à l’avance"
                     },
                     {
-                        "title": "Garder les données à jour",
-                        "text": "Le fichier est relu régulièrement et les écrans ouverts sont actualisés avec Socket.IO."
+                        "value": "4",
+                        "label": "étapes : avant, pendant, retour, ensuite"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Montrer un risque d’un coup d’œil",
+                        "text": "Chaque personne est un ruban de couleur. Il se coupe pendant ses congés, et un collègue vient combler le vide."
+                    },
+                    {
+                        "title": "Aider sans surveiller",
+                        "text": "Les indicateurs portent sur les sujets, jamais sur les personnes, et les motifs sensibles, comme la maladie, ne sont pas transmis à l’écran."
+                    },
+                    {
+                        "title": "Reprendre l’existant",
+                        "text": "Le calendrier lu depuis Excel ou SharePoint reste disponible : le nouveau parcours s’ajoute sans le casser."
                     }
                 ],
                 "technologies": [
@@ -1765,10 +1881,10 @@
                     "JavaScript",
                     "Node.js",
                     "Express",
+                    "Tailwind CSS",
+                    "Motion",
                     "Microsoft Graph",
-                    "SharePoint",
-                    "Socket.IO",
-                    "Tailwind CSS"
+                    "Socket.IO"
                 ],
                 "AIAssistant": [
                     "rocket.new",
@@ -1776,23 +1892,35 @@
                     "Sora",
                     "ChatGPT"
                 ],
-                "image": "data/projects/absence_tracker/dashboard.webp",
+                "image": "data/projects/releve/home.webp",
                 "layout": "wide",
                 "link": "",
                 "linkLabel": "",
                 "extraLinks": [],
                 "gallery": [
                     {
-                        "src": "data/projects/absence_tracker/dashboard.webp",
-                        "caption": "Le tableau de bord",
+                        "src": "data/projects/releve/home.webp",
+                        "caption": "L’accueil : Karim prend le relais de Marie",
                         "width": 1440,
                         "height": 900
                     },
                     {
-                        "src": "data/projects/absence_tracker/calendar.webp",
-                        "caption": "Le calendrier du mois",
+                        "src": "data/projects/releve/risks.webp",
+                        "caption": "Les sujets sans relais dans les 60 prochains jours",
                         "width": 1440,
-                        "height": 950
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/releve/prepare.webp",
+                        "caption": "La préparation d’une absence",
+                        "width": 1440,
+                        "height": 900
+                    },
+                    {
+                        "src": "data/projects/releve/blocked.webp",
+                        "caption": "Un collègue bloqué pendant l’absence",
+                        "width": 1440,
+                        "height": 900
                     }
                 ]
             }
@@ -2037,13 +2165,13 @@
     "projectPage": {
         "fr": {
             "title": "Projets personnels",
-            "intro": "Des produits web et mobiles que j’ai conçus, développés et, pour quatre d’entre eux, mis en ligne.",
+            "intro": "Des produits web et mobiles que j’ai conçus, développés et, pour cinq d’entre eux, mis en ligne.",
             "note": "Des assistants IA accélèrent le développement. L’architecture, la sécurité et la qualité finale restent sous mon contrôle.",
             "others": "Autres projets"
         },
         "en": {
             "title": "Personal projects",
-            "intro": "Web and mobile products I designed, built and, for four of them, released.",
+            "intro": "Web and mobile products I designed, built and, for five of them, released.",
             "note": "AI assistants speed up development. Architecture, security and final quality remain under my control.",
             "others": "Other projects"
         }
@@ -2071,15 +2199,15 @@
             "projects": [
                 {
                     "title": "Nass Nass",
-                    "detail": "Cinq cafés à ouvrir et 33 niveaux, en darija, en français ou en anglais. Une qualité d’image qui s’adapte au téléphone."
+                    "detail": "Cinq cafés à ouvrir, des habitués qui ont leur histoire et un défi par jour à partager, en darija, en français ou en anglais."
                 },
                 {
                     "title": "Jebna",
-                    "detail": "Fil communautaire, alertes et modération. Interfaces en français, en arabe et en anglais."
+                    "detail": "Fil communautaire, alertes et prix recontrôlés chaque nuit. Interfaces en français, en arabe et en anglais."
                 },
                 {
                     "title": "GitHub Showcase",
-                    "detail": "13 modèles de cartes, export HTML, JSX ou PNG et partage sans compte."
+                    "detail": "13 modèles de cartes, sept façons d’exporter et un partage sans compte."
                 }
             ],
             "currentRole": "Poste actuel",
@@ -2114,15 +2242,15 @@
             "projects": [
                 {
                     "title": "Nass Nass",
-                    "detail": "Five cafés to open and 33 levels, in Darija, French or English. Image quality adapts to the phone."
+                    "detail": "Five cafés to open, regulars with their own stories and a daily challenge to share, in Darija, French or English."
                 },
                 {
                     "title": "Jebna",
-                    "detail": "Community feed, alerts and moderation. French, Arabic and English interfaces."
+                    "detail": "Community feed, alerts and prices rechecked every night. French, Arabic and English interfaces."
                 },
                 {
                     "title": "GitHub Showcase",
-                    "detail": "13 card templates, HTML, JSX or PNG export and account-free sharing."
+                    "detail": "13 card templates, seven ways to export and account-free sharing."
                 }
             ],
             "currentRole": "Current role",

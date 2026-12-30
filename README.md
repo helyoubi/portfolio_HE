@@ -24,7 +24,7 @@ I am Hamza Elyoubi, a Tech Lead based in Nantes, France, with over 9 years of ex
 | Page | Content |
 |---|---|
 | `index.html` | Profile, current role, experience, skills, education, featured projects and contact |
-| `projects.html` | Personal projects, each with a case study: Nass Nass, Jebna, GitHub Showcase, Fakerni, RiftSword and Absence Tracker |
+| `projects.html` | Personal projects, each with a case study: Nass Nass, Jebna, GitHub Showcase, Fakerni, RiftSword and Relève |
 | `ai.html` | Generative AI expertise: tools, delivery workflow and engineering guardrails |
 | `trainings.html` | Courses and certifications, most recent first |
 | `howto.html` | How I use AI assistants in the development lifecycle |

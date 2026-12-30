@@ -1,6 +1,6 @@
 // modalManager.js
 import { getCurrentLanguage } from './languageManager.js';
-import { escapeHtml, renderFacts, renderProjectLinks } from './projectView.js?v=20261229T1845';
+import { escapeHtml, renderFacts, renderProjectLinks } from './projectView.js?v=20261230T1847';
 
 export class ModalManager {
     constructor() {
@@ -113,6 +113,12 @@ export class ModalManager {
         this.modal.style.display = 'flex';
         this.activeModal = 'project-modal';
 
+        // Hidden elements cannot scroll, so start from the top once the modal is visible.
+        const body = this.modal.querySelector('.modal-body');
+        if (body) body.scrollTop = 0;
+        const gallery = this.modal.querySelector('#modal-gallery');
+        if (gallery) gallery.scrollLeft = 0;
+
         this.backgroundElements = [...document.body.children]
             .filter(element => element !== this.modal && element !== this.lightbox && !['SCRIPT', 'STYLE'].includes(element.tagName))
             .map(element => ({ element, inert: element.inert }));
@@ -175,8 +181,6 @@ export class ModalManager {
         if (story) story.innerHTML = this.renderStory(projectData, t);
         const links = this.modal.querySelector('#modal-links');
         if (links) links.innerHTML = renderProjectLinks(projectData, this.currentLanguage);
-        const body = this.modal.querySelector('.modal-body');
-        if (body) body.scrollTop = 0;
 
         // Update gallery
         this.updateGallery(projectData);
@@ -238,7 +242,6 @@ export class ModalManager {
                         <span class="gallery-caption">${escapeHtml(caption)}</span>
                     </button>
                 `).join('');
-                galleryElement.scrollLeft = 0;
                 galleryElement.onscroll = () => this.syncGalleryDot();
 
                 // Store images for lightbox

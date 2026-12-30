@@ -4,7 +4,7 @@ export const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
 }[char]));
 
 // Stable anchor for a project card, so the homepage can link to the right project.
-export const projectId = title => `project-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+export const projectId = title => `project-${title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 
 export const projectLabels = {
     fr: { caseStudy: 'Voir l’étude de cas', contact: 'En discuter', technologies: 'Technologies', newTab: 'nouvel onglet' },

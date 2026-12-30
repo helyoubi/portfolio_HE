@@ -20,3 +20,17 @@ test('reopening the gallery does not duplicate next handlers, and one-image proj
   expect(document.getElementById('gallery-controls').style.display).toBe('none');
   expect(gallery.querySelector('button').getAttribute('aria-label')).toContain('Agrandir');
 });
+
+
+test('each project opens at the top, once the modal is visible', () => {
+  document.body.innerHTML = '<div id="project-modal" style="display:none"><div class="modal-body"><div id="modal-gallery"></div></div></div>';
+  const manager = new ModalManager();
+  manager.modal = document.getElementById('project-modal');
+  manager.populateModal = jest.fn();
+  const resets = [];
+  const watch = (element, property) => Object.defineProperty(element, property, { set: value => resets.push([property, value, manager.modal.style.display]) });
+  watch(document.querySelector('.modal-body'), 'scrollTop');
+  watch(document.getElementById('modal-gallery'), 'scrollLeft');
+  manager.openModal({ title: 'Demo' }, 'fr');
+  expect(resets).toEqual([['scrollTop', 0, 'flex'], ['scrollLeft', 0, 'flex']]);
+});
