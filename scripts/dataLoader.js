@@ -1,6 +1,6 @@
 // dataLoader.js
-import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20270101T1007';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1007';
+import { renderEducation, renderExperience, renderHomeHighlights, renderSkills } from './homeHighlights.js?v=20270101T1018';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1018';
 
 export async function loadPortfolioData() {
     try {

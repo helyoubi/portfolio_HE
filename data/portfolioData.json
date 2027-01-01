@@ -1201,24 +1201,6 @@
                         "caption": "An animated chart: the length of the Harry Potter series against the film",
                         "width": 720,
                         "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/astra.webp",
-                        "caption": "A video about an AI that guesses handwriting",
-                        "width": 720,
-                        "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/post.webp",
-                        "caption": "A quoted X post, with its author and date",
-                        "width": 720,
-                        "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/illustration.webp",
-                        "caption": "An animated illustration about AI agents",
-                        "width": 720,
-                        "height": 1280
                     }
                 ]
             },
@@ -1856,24 +1838,6 @@
                     {
                         "src": "data/projects/hamza-el-tech/chart.webp",
                         "caption": "Un graphique animé : la durée de la série Harry Potter face au film",
-                        "width": 720,
-                        "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/astra.webp",
-                        "caption": "Une vidéo sur une IA qui devine l’écriture",
-                        "width": 720,
-                        "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/post.webp",
-                        "caption": "Un post X cité, avec son auteur et sa date",
-                        "width": 720,
-                        "height": 1280
-                    },
-                    {
-                        "src": "data/projects/hamza-el-tech/illustration.webp",
-                        "caption": "Une illustration animée sur les agents IA",
                         "width": 720,
                         "height": 1280
                     }

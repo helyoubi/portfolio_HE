@@ -1,7 +1,7 @@
 // veilleLoader.js - Loads and renders Veille (Tech Watch) content
 import { getCurrentLanguage, initializeLanguageSwitcher } from './languageManager.js';
 import { initializeThemeToggle } from './themeToggle.js';
-import { initializeHamburgerMenu, updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1007';
+import { initializeHamburgerMenu, updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1018';
 
 let portfolioData = null;
 

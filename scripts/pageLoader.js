@@ -1,8 +1,8 @@
 // pageLoader.js
 import { loadPortfolioData } from './dataLoader.js';
-import { renderProjects } from './projectView.js?v=20270101T1007';
-import { updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1007';
-import { modalManager } from './modalManager.js?v=20270101T1007';
+import { renderProjects } from './projectView.js?v=20270101T1018';
+import { updateNavigationLanguage } from './hamburgerMenu.js?v=20270101T1018';
+import { modalManager } from './modalManager.js?v=20270101T1018';
 
 // Load trainings page
 export async function loadTrainingsPage(language) {
