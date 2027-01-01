@@ -1121,6 +1121,108 @@
                 ]
             },
             {
+                "title": "Hamza El Tech",
+                "category": "Tech video channel for a Moroccan audience",
+                "summary": "A passion project, in my free time: explaining AI, tech and geek culture news to a Moroccan audience, in Darija, the Arabic spoken in Morocco.",
+                "featured": true,
+                "live": true,
+                "availability": "Live on four platforms",
+                "period": "Since December 2026",
+                "role": "Writing, filming, editing tools and publishing",
+                "problem": "I am passionate about these topics and want to pass them on. The channel is for people living in Morocco: it keeps them informed and explains what is new in the language they speak every day, with real sources on screen.",
+                "description": "Each video covers one topic in about a minute: a new AI, a robot, an electric car, a series. I write it and film myself. To keep up the pace alongside my job, I built my own tools: they transcribe the take, sync the subtitles to my voice, capture the sources and assemble the video. Claude Code helps me research topics and prepare the edit.",
+                "facts": [
+                    {
+                        "value": "4",
+                        "label": "publishing platforms"
+                    },
+                    {
+                        "value": "32",
+                        "label": "automated tests"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Subtitling Darija",
+                        "text": "A specialised speech recognition model finds when each word is spoken, directly on my computer. The text on screen comes from the script, corrected to match what was said."
+                    },
+                    {
+                        "title": "Describing the edit, not redoing it",
+                        "text": "Each visual is tied to a sentence and a word, not to a second. Cutting a hesitation therefore shifts nothing else."
+                    },
+                    {
+                        "title": "Citing sources",
+                        "text": "Every capture shows its origin and date. Third-party clips stay short and muted, and nothing is published without my approval."
+                    }
+                ],
+                "technologies": [
+                    "TypeScript",
+                    "Remotion",
+                    "React",
+                    "Python",
+                    "FFmpeg",
+                    "NumPy",
+                    "wav2vec2",
+                    "Whisper"
+                ],
+                "AIAssistant": [
+                    "Claude Code"
+                ],
+                "avatar": "data/projects/hamza-el-tech/avatar.webp",
+                "image": "data/projects/hamza-el-tech/optimus.webp",
+                "layout": "phone",
+                "link": "https://www.youtube.com/@hamzaeltech/shorts",
+                "linkLabel": "Watch the channel",
+                "extraLinks": [
+                    {
+                        "label": "Instagram",
+                        "url": "https://www.instagram.com/hamzaeltech/"
+                    },
+                    {
+                        "label": "TikTok",
+                        "url": "https://www.tiktok.com/@hamzaeltech"
+                    }
+                ],
+                "gallery": [
+                    {
+                        "src": "data/projects/hamza-el-tech/optimus.webp",
+                        "caption": "A video about the Optimus robot, replacing the Model S at Tesla",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/spec.webp",
+                        "caption": "A video about Spec-Driven Development: writing the spec before the code",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/chart.webp",
+                        "caption": "An animated chart: the length of the Harry Potter series against the film",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/astra.webp",
+                        "caption": "A video about an AI that guesses handwriting",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/post.webp",
+                        "caption": "A quoted X post, with its author and date",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/illustration.webp",
+                        "caption": "An animated illustration about AI agents",
+                        "width": 720,
+                        "height": 1280
+                    }
+                ]
+            },
+            {
                 "title": "Fakerni",
                 "category": "Reminders between loved ones",
                 "summary": "Remind a parent to take their medicine, in your own voice, and know if they answered.",
@@ -1676,6 +1778,108 @@
                 ]
             },
             {
+                "title": "Hamza El Tech",
+                "category": "Chaîne de vidéos tech pour le public marocain",
+                "summary": "Une passion, sur mon temps libre : expliquer l’actualité de l’IA, de la tech et de la culture geek au public marocain, en darija, l’arabe parlé au Maroc.",
+                "featured": true,
+                "live": true,
+                "availability": "En ligne, sur quatre réseaux",
+                "period": "Depuis décembre 2026",
+                "role": "Écriture, tournage, outils de montage et publication",
+                "problem": "Je suis passionné par ces sujets et je veux les transmettre. La chaîne s’adresse aux personnes qui vivent au Maroc : elle les informe et leur explique les nouveautés dans la langue qu’elles parlent tous les jours, avec de vraies sources à l’écran.",
+                "description": "Chaque vidéo présente un sujet en une minute environ : une nouvelle IA, un robot, une voiture électrique, une série. Je l’écris et je me filme. Pour tenir le rythme à côté de mon travail, j’ai développé mes propres outils : ils transcrivent la prise, calent les sous-titres sur la voix, capturent les sources et assemblent la vidéo. Claude Code m’aide à chercher les sujets et à préparer le montage.",
+                "facts": [
+                    {
+                        "value": "4",
+                        "label": "réseaux de publication"
+                    },
+                    {
+                        "value": "32",
+                        "label": "tests automatisés"
+                    }
+                ],
+                "challenges": [
+                    {
+                        "title": "Sous-titrer la darija",
+                        "text": "Un modèle de reconnaissance vocale spécialisé repère quand chaque mot est prononcé, directement sur mon ordinateur. Le texte affiché vient du script, corrigé d’après ce qui a été dit."
+                    },
+                    {
+                        "title": "Décrire le montage, pas le refaire",
+                        "text": "Chaque image est rattachée à une phrase et à un mot, pas à une seconde. Couper une hésitation ne décale donc rien."
+                    },
+                    {
+                        "title": "Citer ses sources",
+                        "text": "Chaque capture affiche son origine et sa date. Les extraits de tiers restent courts et muets, et rien n’est publié sans mon accord."
+                    }
+                ],
+                "technologies": [
+                    "TypeScript",
+                    "Remotion",
+                    "React",
+                    "Python",
+                    "FFmpeg",
+                    "NumPy",
+                    "wav2vec2",
+                    "Whisper"
+                ],
+                "AIAssistant": [
+                    "Claude Code"
+                ],
+                "avatar": "data/projects/hamza-el-tech/avatar.webp",
+                "image": "data/projects/hamza-el-tech/optimus.webp",
+                "layout": "phone",
+                "link": "https://www.youtube.com/@hamzaeltech/shorts",
+                "linkLabel": "Voir la chaîne",
+                "extraLinks": [
+                    {
+                        "label": "Instagram",
+                        "url": "https://www.instagram.com/hamzaeltech/"
+                    },
+                    {
+                        "label": "TikTok",
+                        "url": "https://www.tiktok.com/@hamzaeltech"
+                    }
+                ],
+                "gallery": [
+                    {
+                        "src": "data/projects/hamza-el-tech/optimus.webp",
+                        "caption": "Une vidéo sur le robot Optimus, qui remplace la Model S chez Tesla",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/spec.webp",
+                        "caption": "Une vidéo sur le Spec-Driven Development : écrire la spec avant le code",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/chart.webp",
+                        "caption": "Un graphique animé : la durée de la série Harry Potter face au film",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/astra.webp",
+                        "caption": "Une vidéo sur une IA qui devine l’écriture",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/post.webp",
+                        "caption": "Un post X cité, avec son auteur et sa date",
+                        "width": 720,
+                        "height": 1280
+                    },
+                    {
+                        "src": "data/projects/hamza-el-tech/illustration.webp",
+                        "caption": "Une illustration animée sur les agents IA",
+                        "width": 720,
+                        "height": 1280
+                    }
+                ]
+            },
+            {
                 "title": "Fakerni",
                 "category": "Rappels entre proches",
                 "summary": "Rappeler un médicament à un parent, avec sa propre voix, et savoir s’il a répondu.",
@@ -2165,13 +2369,13 @@
     "projectPage": {
         "fr": {
             "title": "Projets personnels",
-            "intro": "Des produits web et mobiles que j’ai conçus, développés et, pour cinq d’entre eux, mis en ligne.",
+            "intro": "Des produits web et mobiles que j’ai conçus, développés et, pour cinq d’entre eux, mis en ligne, ainsi que ma chaîne de vidéos tech.",
             "note": "Des assistants IA accélèrent le développement. L’architecture, la sécurité et la qualité finale restent sous mon contrôle.",
             "others": "Autres projets"
         },
         "en": {
             "title": "Personal projects",
-            "intro": "Web and mobile products I designed, built and, for five of them, released.",
+            "intro": "Web and mobile products I designed, built and, for five of them, released, plus my tech video channel.",
             "note": "AI assistants speed up development. Architecture, security and final quality remain under my control.",
             "others": "Other projects"
         }

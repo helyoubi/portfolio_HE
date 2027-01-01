@@ -91,7 +91,7 @@ describe('portfolioData.json — multilingual integrity', () => {
           expect(item.caption).toBeTruthy();
           expect(item.width && item.height).toBeTruthy();
         });
-        for (const image of [localized.image, ...localized.gallery.map(item => item.src)]) {
+        for (const image of [localized.image, ...(localized.avatar ? [localized.avatar] : []), ...localized.gallery.map(item => item.src)]) {
           expect(existsSync(resolve(__dirname, '..', image))).toBe(true);
         }
       }

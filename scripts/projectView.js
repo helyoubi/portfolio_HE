@@ -34,6 +34,10 @@ export function renderProjectLinks(project, language) {
 export const renderFacts = facts => facts?.length ? `<dl class="project-facts">${facts.map(fact =>
     `<div><dt>${escapeHtml(fact.label)}</dt><dd>${escapeHtml(fact.value)}</dd></div>`).join('')}</dl>` : '';
 
+// Profile picture of a project that has one, such as a channel. The name next to it says who it is.
+export const renderAvatar = (project, size) => project.avatar
+    ? `<img class="project-avatar" src="${escapeHtml(project.avatar)}" alt="" width="${size}" height="${size}" decoding="async">` : '';
+
 function renderCard(project, index, language) {
     const t = projectLabels[language];
     const heading = project.featured ? 'h2' : 'h3';
@@ -42,7 +46,7 @@ function renderCard(project, index, language) {
             ${renderProjectMedia(project, index === 0)}
             <div class="project-card__body">
                 <p class="project-status${project.live ? ' is-live' : ''}">${escapeHtml(project.availability)}</p>
-                <${heading}>${escapeHtml(project.title)}</${heading}>
+                ${project.avatar ? `<div class="project-identity">${renderAvatar(project, 64)}<${heading}>${escapeHtml(project.title)}</${heading}></div>` : `<${heading}>${escapeHtml(project.title)}</${heading}>`}
                 <p class="project-meta"><span>${escapeHtml(project.category)}</span> <span>${escapeHtml(project.period)}</span></p>
                 <p class="project-summary">${escapeHtml(project.summary)}</p>
                 ${project.featured ? renderFacts(project.facts) : ''}

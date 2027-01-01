@@ -2412,6 +2412,8 @@ main section[id], .project-card { scroll-margin-top: 140px; }
 .project-card__body { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 20px; }
 .project-card h2, .project-card h3 { font-size: 1.4rem; line-height: 1.15; letter-spacing: -.02em; }
 .project-card--featured h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); }
+.project-identity { display: flex; align-items: center; gap: 16px; }
+.project-avatar { display: block; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
 .project-status { display: flex; align-items: center; gap: 8px; color: var(--text-secondary, inherit); font-size: .9rem; font-weight: 600; }
 .project-status::before { content: ''; width: 10px; height: 10px; flex-shrink: 0; border: 2px solid currentColor; border-radius: 50%; }
 .project-status.is-live { color: var(--project-live, inherit); }
@@ -2444,13 +2446,15 @@ main section[id], .project-card { scroll-margin-top: 140px; }
 .project-modal .modal-content { width: min(94vw, 1080px); max-width: none; min-height: 0; max-height: 92vh; max-height: 92dvh; background: var(--card-bg, var(--bg-color)); }
 .modal-header { padding: 16px 24px; background: transparent; gap: 16px; }
 .modal-header h2 { font-size: 1.6rem; line-height: 1.2; }
+.modal-avatar:empty { display: none; }
+.modal-header .modal-close { margin-left: auto; }
 #modal-category { color: var(--text-secondary, inherit); }
 .modal-body { padding: 0 0 32px; }
 .modal-footer { flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 24px; border-top: 1px solid var(--border-color, currentColor); }
 .modal-action-btn { min-width: 0; min-height: 44px; padding: 0 18px; background: transparent; color: var(--text-color); border: 1px solid var(--border-hover, currentColor); border-radius: 999px; box-shadow: none; font: inherit; font-weight: 600; transition: background 150ms ease-out; }
 .modal-action-btn:hover { background: var(--primary-light, transparent); color: var(--text-color); transform: none; box-shadow: none; }
 .modal-project-gallery { padding: 20px 0 8px; background: var(--project-stage, var(--section-bg)); }
-.project-gallery { --strip: min(48vh, 420px); position: relative; display: flex; gap: 16px; padding: 4px 24px 12px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: 24px; scrollbar-width: none; }
+.project-gallery { --strip: min(48vh, 420px); position: relative; display: flex; align-items: flex-start; gap: 16px; padding: 4px 24px 12px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: 24px; scrollbar-width: none; }
 .project-gallery::-webkit-scrollbar { display: none; }
 .project-gallery--phone { --strip: min(56vh, 520px); }
 .gallery-item { flex: 0 0 auto; width: min(calc(var(--strip) * (var(--ratio))), 84vw); padding: 0; border: 0; background: none; color: var(--text-color); font: inherit; text-align: left; scroll-snap-align: start; cursor: zoom-in; }

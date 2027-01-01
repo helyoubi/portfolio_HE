@@ -1,6 +1,6 @@
 // modalManager.js
 import { getCurrentLanguage } from './languageManager.js';
-import { escapeHtml, renderFacts, renderProjectLinks } from './projectView.js?v=20261230T1847';
+import { escapeHtml, renderAvatar, renderFacts, renderProjectLinks } from './projectView.js?v=20270101T1005';
 
 export class ModalManager {
     constructor() {
@@ -174,6 +174,8 @@ export class ModalManager {
         if (modalTitle) {
             modalTitle.textContent = projectData.title;
         }
+        const avatar = this.modal.querySelector('#modal-avatar');
+        if (avatar) avatar.innerHTML = renderAvatar(projectData, 56);
         const category = this.modal.querySelector('#modal-category');
         if (category) category.textContent = projectData.category;
 

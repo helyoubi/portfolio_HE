@@ -17,6 +17,7 @@ describe.each(['fr', 'en'])('projectView.js (%s)', language => {
       const card = document.getElementById(projectId(project.title));
       expect(card.querySelector('.project-details').dataset.projectIndex).toBe(String(index));
       expect(card.querySelector('a.project-link').getAttribute('href')).toBe(project.link || 'index.html#contact');
+      expect(card.querySelector('.project-avatar')?.getAttribute('src')).toBe(project.avatar);
       expect(card.querySelector('.project-status').classList.contains('is-live')).toBe(project.live);
     });
     expect(document.body.innerHTML).not.toContain('undefined');

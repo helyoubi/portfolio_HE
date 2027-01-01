@@ -31,6 +31,7 @@
   "challenges": [{ "title": "...", "text": "..." }],
   "technologies": ["..."],
   "AIAssistant": ["..."],
+  "avatar": "data/projects/<slug>/avatar.webp",
   "image": "data/projects/<slug>/cover.webp",
   "layout": "wide",
   "link": "https://...",
@@ -40,6 +41,7 @@
 }
 ```
 - `layout` : `wide` (une capture) ou `phone` (les trois premières images de la galerie).
+- `avatar` : facultatif, photo de profil ronde affichée à côté du titre (chaîne, compte public).
 - `featured: true` : grande carte ; les autres vont dans « Autres projets ».
 - `facts` : uniquement des chiffres vérifiés dans le dépôt du projet.
 - Après modification : `npm run update-cache`, qui régénère aussi le HTML de `projects.html`.
