@@ -1,6 +1,6 @@
 // modalManager.js
 import { getCurrentLanguage } from './languageManager.js';
-import { escapeHtml, renderAvatar, renderFacts, renderProjectLinks } from './projectView.js?v=20270101T1005';
+import { escapeHtml, renderAvatar, renderFacts, renderProjectLinks } from './projectView.js?v=20270101T1007';
 
 export class ModalManager {
     constructor() {
