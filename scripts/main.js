@@ -1,6 +1,6 @@
 // main.js
-import { initializeThemeToggle } from './themeToggle.js?v=20270101T1034';
-import { initializeHamburgerMenu } from './hamburgerMenu.js?v=20270101T1034';
+import { initializeThemeToggle } from './themeToggle.js?v=20270101T1042';
+import { initializeHamburgerMenu } from './hamburgerMenu.js?v=20270101T1042';
 
 document.addEventListener('DOMContentLoaded', () => {
     initializeThemeToggle();
