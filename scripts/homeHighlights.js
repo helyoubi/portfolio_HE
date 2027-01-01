@@ -1,5 +1,5 @@
 // Shared by the live page and its HTML preview to keep both in sync.
-import { escapeHtml, projectId, renderProjectMedia } from './projectView.js?v=20270101T1018';
+import { escapeHtml, projectId, renderProjectMedia } from './projectView.js?v=20270101T1034';
 
 export { projectId };
 
